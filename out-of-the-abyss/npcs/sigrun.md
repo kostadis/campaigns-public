@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Sigrun | range: ch002-077 | draft run: 20261121T052737Z | draft sha256: 33de9949e805302e431f041ab8a8078b0f59fcc4bb28177966f2155260d234b5 | authored sha256: none | verify: pass | published sha256: 2efaf8a769cdb99d5860f1809f57284ec2314f0394c855a2ebd14bb47d16dfe7 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Sigrun | range: ch002-079 | draft run: 20261204T063452Z | draft sha256: 97097c5b4676eb714a1446ff0037f88665a9aa0e90b573f9de17061ecd833ab0 | authored sha256: none | verify: pass | published sha256: e46d54472382385a5c3ec81ee88e29db8a03d43c2f9d8148211e67bc4246ac9e -->
 ---
 subject: Sigrun
 type: npc
@@ -6,32 +6,30 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 76
-last_seen: 77
-chapters: [76, 77]
-n_entries: 2
-n_scenes: 8
-n_moments: 1
-range: ch002-077
+last_seen: 79
+chapters: [76, 77, 78, 79]
+n_entries: 4
+n_scenes: 13
+n_moments: 3
+range: ch002-079
 source_kind: delta
 ---
 
 ## Identity
 
-- Sigrun is a veteran ranger turned archivist who accompanies expeditions into the Underdark to gather information. She joined the party to map its journey and carries a survey gadget. [ch 076 / entry]
-- Lord Eravien Haund arranged her participation; she claims no faction allegiance. [ch 076 / 076.01]
-- She is physically frail but mentally sharp and capable of casting spells [ch 077 / 077.05].
+- Sigrun is a half-elf veteran ranger turned archivist. She joined the expedition to map its route and gather information, bringing a survey gadget. The GM identified her as a 13th-level ranger. [ch 076 / 076.01; ch 078 / entry; ch 078 / 078.06]
+- She claimed no faction allegiance when she joined. The Chapter 078 entry describes her as a Lords’ Alliance archivist. [ch 076 / 076.01; ch 078 / entry]
+- She is physically frail, mentally sharp, and capable of casting spells. [ch 077 / 077.05]
 
 ## Personality and Motivations
 
-- Pragmatic and fond of philosophical sayings, she favors fieldwork and frequently recalls her younger days ranging across the North. [ch 076 / entry]
-- She believes strong state power protects innocent people. [ch 076 / 076.01]
-- She explains that a map captures a place at a particular moment, reflecting her awareness that locations change. [ch 076 / 076.08]
-- She enthusiastically swims in freezing underground water and mentions her granddaughter during the encounter. [ch 076 / 076.06]
-- She remains enthusiastic about adventuring and especially wants to visit Gravenhollow. [ch 077 / 077.05]
-- She welcomes useful equipment: she praises the lizards’ convenience and carrying capacity, explaining that she could not afford them during her earlier travels. [ch 077 / 077.05]
+- She is pragmatic, favors fieldwork, and often recalls her younger days ranging across the North. She believes strong state power protects innocent people. [ch 076 / entry; ch 076 / 076.01]
+- She enjoys philosophical sayings and treats maps as records of places at a particular moment. At Mantol-Derith’s approach, she examined the switchbacks’ chisel work and estimated it was three centuries old. [ch 076 / entry; ch 076 / 076.08; ch 079 / 079.01]
+- She is excited to be adventuring again and wants to visit Gravenhollow. She values the lizard mounts for their convenience and carrying capacity, and says she could not afford them in her earlier travels. [ch 077 / 077.05]
 - She openly shares her reporting notes and invites contributions. [ch 077 / 077.05]
 
 ## History with the Party
+
 
 - Joined the expedition, demonstrated her survey gadget, and gladly accepted responsibility for mapping. Shared cartography interests immediately connected her with Thorin. [ch 076 / 076.01]
 - By the second day of the surface journey, the expedition had adjusted to her pace. [ch 076 / 076.02]
@@ -44,20 +42,25 @@ source_kind: delta
 - Showed Gyrgum her observations for Lord Eravien and the Alliance and invited something memorable to record. Her reporting prompted debate about whether she was spying; Gyrgum noted her openness. [ch 077 / 077.05]
 - Continued taking notes during subsequent travel, listening for interesting remarks. [ch 077 / 077.07]
 
+- Recognized the roper, warned about its tough armor, and connected its reach to the height of the bridge [ch 078 / 078.03].
+- Tossed Goodberries to Gyrgum and his mount after the fall and told the party that ropers are solitary [ch 078 / 078.03; ch 078 / entry].
+- On the final switchbacks to Mantol-Derith, Sigrun examined the chisel work, dated it to three centuries ago, and remarked on the footing the builders expected of travelers. [ch 079 / 079.01]
+- Rainaldus assigned Octavia to bring Sigrun, Rook, and Tuva up after the first lift group. Sigrun was still below when Rainaldus briefed Thorin, Daz, and Gyrgum. [ch 079 / 079.01; ch 079 / 079.04]
+
 ## Last Observed State
 
-Sigrun was taking notes during continued Underdark travel and listening for interesting remarks to record. [ch 077 / 077.07]
+Sigrun was still below at the Mantol-Derith lift approach during Rainaldus’s briefing. [ch 079 / 079.01; ch 079 / 079.04]
 
-Her physical frailty, mental sharpness, and ability to cast spells were explicitly affirmed during the preceding camp scene. [ch 077 / 077.05]
+Status not established in the summaries.
 
 ## Relationships
 
-- **Thorin:** Their shared interest in cartography developed into friendship over nineteen days. Their recurring philosophical sayings began to irritate others. [ch 076 / 076.08]
-- **Lord Eravien Haund:** Arranged her participation in the expedition. [ch 076 / 076.01] She openly gathers observations for him and the Alliance, showing Gyrgum her notes [ch 077 / 077.05].
-- **Lords’ Alliance:** Keeping her alive is part of the party’s obligation to the Alliance, despite her stated lack of faction allegiance. [ch 076 / 076.01; ch 076 / 076.08]
-- **Granddaughter:** Sigrun says her granddaughter would want to join the underground swim if told about it. [ch 076 / 076.06]
-- **Gyrgum:** Joined her mapping work at camp. She demonstrated her methods, shared her notes, and recorded his detailed account of the battle. [ch 077 / 077.05]
-- **Daz:** She recognized his proposed Speak with Plants spell and recalled a comparable experience. [ch 077 / 077.01]
+- **Thorin:** Their shared interest in cartography became a friendship during the nineteen-day journey. Their recurring sayings began to irritate others. [ch 076 / 076.01; ch 076 / 076.08]
+- **Lord Eravien Haund:** He arranged her participation in the expedition. She gathers observations for him and the Lords’ Alliance. [ch 076 / 076.01; ch 077 / 077.05]
+- **Lords’ Alliance:** The party is obligated to keep her alive, and she records observations for the Alliance. [ch 076 / 076.08; ch 077 / 077.05]
+- **Gyrgum:** She surveyed tunnels with him, showed him her notes, and recorded his account of the battle. She later tossed Goodberries down to him and Luthor after their fall. [ch 077 / 077.05; ch 078 / 078.03; ch 078 / entry]
+- **Daz:** She recognized his proposed use of Speak with Plants and recalled using it in a similar situation. [ch 077 / 077.01]
+- **Granddaughter:** Sigrun said her granddaughter would want to join the underground swim if told about it. [ch 076 / 076.06]
 
 ## Notable Quotes
 
@@ -69,15 +72,20 @@ Her physical frailty, mental sharpness, and ability to cast spells were explicit
 
 — Thorin [ch 076 / 076.08]
 
+> “They built it for people who don't fall.” — Sigrun [ch 079 / moment]
+
 ## Arc-Score Candidates
 
 - “Sigrun, an experienced ranger and archivist, joins the party to assist with cartography and information gathering.” [ch 076 / 076.01]
 - “Thorin reveals that he already has cartography tools and an interest in mapmaking, beginning an immediate friendship with Sigrun.” [ch 076 / 076.01]
 - “Sigrun enthusiastically goes for a swim in the freezing water, reminiscing about her younger days as a ranger.” [ch 076 / 076.06]
-- “Gyrgum brings his lizard forward on a tether. Sigrun starts to volunteer to scout, but the party is reminded that keeping her alive is part of its obligation to the Lords’ Alliance.” [ch 076 / 076.08]
+- “Sigrun starts to volunteer to scout, but the party is reminded that keeping her alive is part of its obligation to the Lords’ Alliance.” [ch 076 / 076.08]
 - “Sigrun recognizes the spell and recalls having used it in a similar situation.” [ch 077 / 077.01]
 - “Gyrgum joins Sigrun to survey the tunnels and work on maps, asking how she maintains scale.” [ch 077 / 077.05]
 - “Sigrun openly shows him her notes and concludes she has enough for Lord Eravien.” [ch 077 / 077.05]
+- “From above, Sigrun recognized the roper and understood why the bridge was set at that height.” [ch 078 / 078.03]
+- “Sigrun tossed down a bag of Goodberries, and Gyrgum fed one to his irritated mount, ate one himself, and named the lizard Luthor.” [ch 078 / 078.03]
+- “Sigrun studied the chisel work on the path and dated it to three centuries ago.” [ch 079 / 079.01]
 
 ## Secrets
 _(none authored)_

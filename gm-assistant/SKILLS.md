@@ -1,6 +1,6 @@
 # gm-assistant skills — canonical index
 
-Seventeen workspace-scoped Claude Code skills. **Canonical files** live at `gm-assistant/skills/gm-*/SKILL.md`. **Runtime symlinks** at `.claude/skills/gm-*` point back to those — Claude Code auto-discovers them when you open any project inside the campaigns repo.
+Workspace-scoped Claude Code skills. **Canonical files** live at `gm-assistant/skills/gm-*/SKILL.md`. **Runtime symlinks** at `.claude/skills/gm-*` point back to those — Claude Code auto-discovers them when you open any project inside the campaigns repo.
 
 Edit the files in `gm-assistant/skills/`. The symlinks update transparently.
 
@@ -96,6 +96,14 @@ Three modes: **convert** legacy edition (1e/2e/3.x/4e) to 5e via a 5e canonical 
 
 **Use when:** You need a *playable* creature. Unlike the prose-prep skills which deliberately suppress mechanics, this one is mechanical by design.
 
+#### `gm-fantasy-statblock` — Obsidian Fantasy Statblocks format
+
+Takes a finished 5e block and writes it as a ```statblock note for the Fantasy Statblocks Obsidian plugin, with Dice Roller inline rolls (`` `dice: 1d20+4` ``) on every to-hit and damage. It owns the **format only**; for the numbers, it defers to `gm-statblock`.
+
+**Triggers:** "make a statblock I can render in Obsidian" • "convert {block} to Fantasy Statblocks" • "add dice roller rolls to {block}" • `/gm-fantasy-statblock`
+
+**Use when:** The creature is going into the Obsidian vault and needs to render in preview.
+
 ---
 
 #### `gm-social-encounter` — wraps the flexai-social tool
@@ -143,6 +151,26 @@ Tracks each campaign's arcs (storylines with a question, possible beats, rulings
 **Triggers:** "make an arc for…" • "set up the sandbox for…" • "record last session into the arcs" • "what threads touch…" • `/gm-arc new|record|mine`
 
 **Use when:** A storyline or place needs to carry the GM's intent across several sessions, so session prep stops rediscovering it.
+
+---
+
+#### `gm-sandbox-diagrams` — schematic SVGs for a sandbox
+
+Three modes drawn by hand from a fixed recipe: `map` (a schematic location map with distances and travel), `arcs` (arcs as nodes, with the affordances that push two arcs drawn on the line between them), and `antagonists` (one time lane per antagonist from their strategy docs, with numbered collision badges and `(inference)` tags). Every label cites its source. It offers an optional review gate before drawing the collisions. Reference set: `Phandalin/docs/arcs/sandboxes/leilon-*.svg`.
+
+**Triggers:** "draw the sandbox map" • "diagram the arcs for…" • "show the antagonists' plans and collisions" • `/gm-sandbox-diagrams map|arcs|antagonists|all <place>`
+
+**Use when:** A `gm-arc` sandbox is set up and you want a glanceable picture of it for prep or the table.
+
+---
+
+#### `gm-module-monsters` — name the module's generic monsters, build the boss hierarchy
+
+Four phases: **CR table** (script lookup from the 5etools bestiary, never typed) → **scan** (faithful inventory of unnamed monsters by tribe, with line citations) → **names** (tribe names, 3–8 named individuals per group with a distinguishing feature) → **hierarchy** (each tribe's boss by CR gap: Δ < 4 NOMINAL, Δ > 4 HARD, Δ = 4 NOMINAL+). The GM rules between every phase; every invented name is a canon ruling. Ported from the Hermes `name-module-monsters` skill; reference run in `obelisk/docs/background/monsters_*.md`.
+
+**Triggers:** "name the monsters in this module" • "give the goblins a tribe" • "who's the bigger bad over…" • "monster hierarchy" • `/gm-module-monsters`
+
+**Use when:** A module's stat-block monsters should be people with names, tribes and a chain of command.
 
 ---
 
@@ -243,3 +271,13 @@ description: <when to invoke + what it produces — this doubles as the trigger 
 ```
 
 Add the new skill to this index so the roster stays canonical.
+
+---
+
+#### `prep-reading-copy` — one Markdown reading copy of a session's prep
+
+Picks the prep files for a named session, puts them in order in a `selection.json` manifest, and compiles them into a single reading copy with the bundled `scripts/compile_prep.py`, keeping source prose and status labels intact. It writes no new prep and changes no canon. Output goes to `<campaign>/notes/reading_copies/<session>/`. Only `selection.json` is committed, because the compiled `.md` can be rebuilt from it.
+
+**Triggers:** "give me all the prep in one doc" • "reading copy of the prep" • "regenerate the prep compilation" • `/prep-reading-copy`
+
+**Use when:** You want to read a session's prep straight through before running it.

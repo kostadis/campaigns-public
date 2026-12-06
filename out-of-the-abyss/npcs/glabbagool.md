@@ -1,17 +1,58 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Glabbagool | range: ch002-077 | draft run: 20261121T052737Z | draft sha256: b1354f33690d3c0715a667b591c59ca3813663377ef63c2dc32b300d25402cf1 | authored sha256: none | verify: pass | published sha256: a8eab4f8ed5560a91f74458b97c780b198201129f22a6e9785d8b612d55b1bc7 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Glabbagool | range: ch002-078 | draft run: 20261129T024601Z | draft sha256: 7e75f2b57967832eafb96914acde3de8f3139f54d9e9213282a93adafd674287 | authored sha256: none | verify: pass | published sha256: 4cd14fb6d0336eea71619e1f94ed5bf91c85191cf51443338ef2eb8c033b6e08 -->
 ---
 subject: Glabbagool
 type: npc
 global: true
 exclusion: null
-aliases_used: []
+aliases_used:
+- Glabbagool
 first_seen: 34
-last_seen: 77
-chapters: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 64, 65, 67, 68, 69, 71, 72, 73, 74, 75, 76, 77]
-n_entries: 37
-n_scenes: 112
-n_moments: 26
-range: ch002-077
+last_seen: 78
+chapters:
+- 34
+- 35
+- 36
+- 37
+- 38
+- 39
+- 40
+- 41
+- 42
+- 43
+- 44
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 53
+- 54
+- 55
+- 56
+- 57
+- 58
+- 59
+- 60
+- 61
+- 62
+- 64
+- 65
+- 67
+- 68
+- 69
+- 71
+- 72
+- 73
+- 74
+- 75
+- 76
+- 77
+- 78
+n_entries: 38
+n_scenes: 115
+n_moments: 33
+range: ch002-078
 source_kind: delta
 ---
 
@@ -35,6 +76,7 @@ source_kind: delta
 - Zalthir’s invented rivet-naming assignment immediately alarms him: he protests that he was never told about it [ch 077 / 077.06; ch 077 / moment].
 
 ## History with the Party
+
 - Glabbagool is a Gelatinous Cube that unexpectedly gained sentience, sight, and speech. He describes himself as formerly "an average garden variety gelatinous cube" that cleaned floors and decomposed debris. [ch 034 / entry; ch 034 / 034.03]
 - The party first met him in a flooding temple, where he held a drow's remains, a dark metal mace, and coins inside his body. He greeted them with "Well, hello, hello, hello." [ch 034 / 034.03]
 - Thorin invited him to join the expedition, and Glabbagool accepted. He asked whether the party would mind if he ate them after they died, and the party said they would probably be past caring if natural causes did the killing. [ch 034 / 034.03]
@@ -221,9 +263,13 @@ source_kind: delta
 - At an underground stream, Glabbagool sampled the water with a pseudopod, delivered a chemical breakdown, and concluded that it was clean. His subsequent analysis of skin from the suspicious lizard established only that she was a lizard, leaving the unusual smell unexplained [ch 076 / 076.06].
 - At camp, Glabbagool raised four eye stalks and watched Octavia spend an hour examining Zalthir’s gauntlet. When Zalthir claimed Glabbagool had been naming its rivets, he protested that he had never been told to do so; the memorable moment identifies the assignment as Zalthir’s invention [ch 077 / 077.06; ch 077 / moment].
 
+- Rode in Zalthir’s armor during the roper encounter and called himself Armored Glabbagool [ch 078 / 078.03].
+- Tuva called him gorgeous and said she had worried that he would give her away after he noticed the water [ch 078 / 078.05].
+- Described the sound of the stone within him and demonstrated for Octavia that he could break bread down and identify ingredients [ch 078 / 078.06].
+
 ## Last Observed State
 
-Glabbagool is actively accompanying the party at camp, watching Octavia inspect Zalthir’s gauntlet and protesting the supposed rivet-naming responsibility [ch 077 / 077.06].
+At the foot of the Mantol-Derith entrance rift with the expedition. He described the stone’s quiet, happy internal sound to Octavia [ch 078 / 078.06].
 
 He has absorbed Bruenor’s Ioun Stone for +1 AC. The option to grant Zalthir +1 AC while defending instead of attacking remains provisional and uses Glabbagool’s own focus points to switch roles [ch 076 / 076.01].
 

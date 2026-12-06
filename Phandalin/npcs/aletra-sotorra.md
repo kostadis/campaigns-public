@@ -1,18 +1,18 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Aletra Sotorra | range: ch002-061 | draft run: delta-ch061-20261105 | draft sha256: 220dec0f6e27946e3f2d625a0d80c894b968cdca64281085caaf59ea367d51e1 | authored sha256: none | verify: pass | published sha256: 8ce7efcf71fa70e5c11c918ffa73c75d1c542a6f0632601419e0c7bfeb45eae2 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Aletra Sotorra | range: ch002-064 | draft run: 20261204T232414Z | draft sha256: 0ceafd64366afe7140bd66cf7913f0834cb846d818f6ec6ee46eb3e931d9bbd2 | authored sha256: none | verify: pass | published sha256: f570389fd8e2cd8f8b2b964adb51991fdb78460cbf8056b5bdea262a0e375796 -->
 ---
 subject: Aletra Sotorra
 type: npc
 global: true
 exclusion: null
-aliases_used: [Aletra]
+aliases_used: []
 first_seen: 30
-last_seen: 61
-chapters: [30, 31, 32, 49, 55, 59, 60, 61]
-n_entries: 6
-n_scenes: 27
-n_moments: 45
-range: 2-61
-source_kind: summary_native_npc_link
+last_seen: 64
+chapters: [30, 31, 32, 49, 55, 59, 60, 61, 64]
+n_entries: 7
+n_scenes: 28
+n_moments: 7
+range: ch002-064
+source_kind: delta
 ---
 
 ## Identity
@@ -70,9 +70,13 @@ During captivity she remained relaxed and almost bored, repeatedly encouraged he
 - Her body remained at the warehouse when Aldus Hern arrived. He noticed the resemblance to Valphine but did not recognize the family connection [ch 060 / 060.07].
 
 - The session opened with Aletra's corpse beside the damaged machine. Valphine later requested church custody and protection against resurrection; Aldus could arrange transport, but the transfer was not shown. True Resurrection was discussed as a possibility, without a guaranteed outcome [ch 061 / 061.01; ch 061 / 061.04].
+- On the road to Leilon, Aletra spoke to the party through a translucent projection. The GM confirmed she was alive. Aletra claimed Valphine had killed her, and Valphine suggested doing it again [ch 064 / 064.07; ch 064 / moment].
+- Aletra offered Vukradin 1,000 gold pieces for both manuals through Tamsin. Vukradin held off when Valphine objected, and Aletra said Tamsin would contact him [ch 064 / 064.07].
+- Before the projection faded, Aletra gave Valphine parting advice about what the light was pointed at. Valphine recalled Aletra putting poison in her water bottle and giving her a dagger whose hilt came off when she swung it [ch 064 / 064.07].
 
 ## Last Observed State
-Dead following the warehouse interrogation, with her corpse present at the opening of this session. Valphine wants her remains protected at the church against resurrection, but completed transport is not recorded. The GM allowed that True Resurrection might work; no return to life occurred. Soma's proposed soul bond with the machine remains a hypothesis, and its precise failure mechanism remains unexplained [ch 060 / 060.05; ch 061 / 061.01; ch 061 / 061.04].
+
+Alive, as confirmed by the GM when Aletra’s projection appeared on the road to Leilon. Her physical location during the exchange was not established. She had previously died by hidden poison during the warehouse interrogation. How she returned to life remains unresolved [ch 060 / 060.05; ch 064 / entry; ch 064 / 064.07].
 
 ## Relationships
 *   **Valphine:** Valphine is Aletra’s sister. Aletra mocks Valphine’s devotion to Lathander and dismisses her as not "the sharpest tool in the shed," and she was grudgingly pleased that Valphine tried to betray her when Valphine blinded her during her escape [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 031 / 031.04; ch 031 / 031.06]. Valphine privately suspects Aletra is influencing Lord Neverember but keeps this conclusion secret from the Harpers [ch 055 / 055.02]. Valphine noted that Aletra’s possessions would pass to her as next of kin if Aletra died, prompting Vukradin to joke about an "accident" [ch 032 / 032.02; ch 032 / moment].
@@ -122,6 +126,16 @@ In the warehouse, Soma insisted on capture and delivered the non-lethal finishin
 
 > "I thought they were dead" — Harper representative [ch 055 / 055.02]
 
+> “Did she tell you she killed me? She's been dying to since we were little. I thought it's her birthday, sort of. Let her have it.” — Aletra [ch 064 / moment]
+
+> “No, we should do it again.” — Valphine [ch 064 / moment]
+
+> “Because my sister wants it.” — Valphine [ch 064 / 064.07]
+
+> “It just didn't take. That's not your fault. You've never been very good at finishing things.” — Aletra [ch 064 / moment]
+
+> “You don't need a light. You need what the light is pointed at.” — Aletra [ch 064 / moment]
+
 ## Arc-Score Candidates
 - Aletra reveals Brewbarry as a spatial anomaly to divert the Rift Weavers, treating him as a disposable decoy [ch 031 / 031.02]
 - Aletra instructs Valphine to keep Brewbarry alive as a shield, referencing a past trap involving a stuffed creature [ch 031 / 031.03]
@@ -129,6 +143,9 @@ In the warehouse, Soma insisted on capture and delivered the non-lethal finishin
 *   "replacing “iron for 500 pounds” with “Midnight Tears Crate 4, do not drop” in Undercommon" [ch 032 / entry; ch 032 / 032.02]
 *   "escaped from Axeholm through her portal before the interdimensional device collapsed" [ch 032 / entry]
 *   "possessed specialized equipment for fighting them" (Rift Weavers) [ch 032 / entry]
+
+- “The GM confirmed the apparition was a projection of a living Aletra.” [ch 064 / 064.07]
+- “She offered him a thousand gold pieces for the pair of manuals through Tamsin, up from three hundred, and challenged him on his habit of returning things to the people she said they belonged to.” [ch 064 / 064.07]
 
 ## Secrets
 _(none authored)_

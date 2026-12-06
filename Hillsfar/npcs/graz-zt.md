@@ -1,27 +1,33 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Graz'zt | range: ch001-060 | draft run: 20261122T021001Z | draft sha256: 99df873bcdf67e49fb9680c53e6ca2453f600127a49d8464e1dd2d31947fd8bd | authored sha256: none | verify: pass | published sha256: d7b3077a6af0c0a30827311205f761a99c4562fdad18c019c26affde14693c2b -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Graz'zt | range: ch001-062 | draft run: 20261127T225938Z | draft sha256: 22dcf08d3a74e7ed38e32bc045f0e12976230fbba599b89e516867d6d13c56ce | authored sha256: none | verify: pass | published sha256: 80a5ccf3ae34be415386afcf0b2d2bca127e1d1ae7f32422e41ff45d7409228d -->
 ---
 subject: Graz'zt
 type: npc
 global: true
 exclusion: null
-aliases_used: [Graz'zt, Graz’zt, Lord Graz'zt]
+aliases_used: []
 first_seen: 1
-last_seen: 58
-chapters: [1, 9, 16, 26, 33, 34, 35, 38, 39, 41, 42, 43, 50, 51, 52, 56, 58]
-n_entries: 7
-n_scenes: 35
-n_moments: 13
-range: 1-60
-source_kind: summary_native_npc_link
+last_seen: 62
+chapters: [1, 9, 16, 26, 33, 34, 35, 38, 39, 41, 42, 43, 50, 51, 52, 56, 58, 61, 62]
+n_entries: 9
+n_scenes: 38
+n_moments: 11
+range: ch001-062
+source_kind: delta
 ---
 
 ## Identity
-Graz'zt is a demon lord identified by a black six-fingered hand symbol. His influence extends through cult worship, demonic agents, and fire giants empowered with fiendish blood. [ch 009 / 009.04; ch 033 / 033.05; ch 042 / 042.02]
+
+Graz'zt is a demon lord identified by a black six-fingered hand. His influence reshaped Hillsfar's architecture and color schemes, and his symbol marks a ritual courtyard in Maerimydra. [ch 009 / 009.04; ch 016 / entry; ch 041 / 041.04; ch 042 / 042.04]
+
+Huum reports that Graz'zt has three Legendary Resistances per day and can strike twice with the Wave of Sorrow, a greatsword that cuts and burns with acid. Graz'zt can counter spells, turn invisible, and control others. In his home he can command everyone at once and turn smooth surfaces into mirrors. He can see what is truly there at a distance, speak every tongue, and make himself heard in others' minds. He resists fire, cold, and lightning and is immune to poison. The party discussed force, acid, and radiant damage as options. [ch 061 / entry; ch 061 / 061.02]
 
 ## Personality and Motivations
-Graz'zt responds to setbacks with fury and threats of personal revenge, as shown after Malkyn's defeat. His stated challenge emphasized confronting the party with his true power. [ch 034 / entry]
 
-His arrangements use intermediaries to advance destruction: Vraxen enforced an exchange of fiendish blood for the giants spreading devastation through the Underdark. He also maintained a contingency to flee to Maerimydra if the adventurers sent toward Menzoberranzan succeeded. [ch 042 / 042.02; ch 052 / entry]
+Graz'zt reacted with fury to Malkyn's defeat, threatened to confront the party in the Underdark, and challenged them to face his true power. Charles warned that Graz'zt could seek revenge against the party and destroy Hillsfar in the process. [ch 034 / entry; ch 035 / 035.04]
+
+Graz'zt granted the fire giants fiendish blood in exchange for spreading destruction through the Underdark and tasked Vraxen with enforcing the bargain. According to Alder's warning, Graz'zt planned to flee to Maerimydra if the adventurers sent toward Menzoberranzan succeeded. Huum said Graz'zt had come to stay and directed the party to ask the Drow about what was happening below. [ch 042 / 042.02; ch 052 / entry; ch 061 / 061.02]
+
+Aezguth claimed Graz'zt had withdrawn his support from the giant and come for a ritual. The GM confirmed that the party's rumor about Graz'zt's indifference had taken hold among the cambions and described the ritual as involving Hledh. Graz'zt's actual motives remain unknown. [ch 062 / entry; ch 062 / 062.04]
 
 ## History with the Party
 - In the aftermath of Ezra's release, the party learned that a temple dedicated to Waukeen secretly served Graz’zt and that his chief priest's released soul had possessed Ezra. [ch 001 / 001.01]
@@ -54,19 +60,26 @@ His arrangements use intermediaries to advance destruction: Vraxen enforced an e
 - The party warned Elanil about Graz'zt's impending arrival; she maintained that defeating the fire giants remained necessary to reach him and that the party would face him on their own inside Maerimydra. [ch 058 / 058.03]
 - Bramgrim and Felkur persuaded the Mind Flayer to agree to provide a detailed accounting of Graz'zt's known abilities. [ch 058 / 058.04]
 - A Zhentarim operative asked Felkur to capture newborn children of Graz'zt from Castle Maerimydra so the Black Network could raise them as operatives. [ch 058 / 058.06]
+- While the western forward base was being fortified, Huum briefed the party telepathically on Graz'zt's abilities and asked them to keep his involvement secret. He advised avoiding a fight if possible and, if they fought, using magic to make Graz'zt expend his three Legendary Resistances. [ch 061 / 061.02]
+- Huum explained that the coalition's assault would draw Maerimydra's defenders away while the party infiltrated the city. He said the region's faerzress prevents Graz'zt from escaping its boundary by magic, while still allowing him to teleport within the city. [ch 061 / 061.02]
+- Aezguth offered information about Graz'zt while negotiating with the party. He later identified Matliedun as the temple's overseer and said Matliedun answered to Squallocks, who answered to Graz'zt. [ch 062 / 062.03; ch 062 / 062.04]
+- Aezguth claimed that Graz'zt had withdrawn his support from the giant and come for a ritual. The GM described the ritual as involving Hledh and confirmed that the party's rumor about Graz'zt's indifference had spread among the cambions. [ch 062 / entry; ch 062 / 062.04]
+- The party discussed warning Hledh about Aezguth's claim and stopping the ritual. Bramgrim reaffirmed that Alder had tasked the party with dealing with Graz'zt while her people handled the other demons. [ch 062 / 062.04]
 
 ## Last Observed State
-Graz'zt was spoken of during the preparations at Sporedome; these scenes do not show him present. The party expected his arrival in Maerimydra and understood intercepting him there to be their role in Alder's “Plan B.” His actual location and arrival were not confirmed. Status not established in the summaries. [ch 058 / 058.01; ch 058 / 058.03]
 
-Elanil maintained that defeating the fire giants was necessary to reach him and that the party would face him without coalition support inside Maerimydra. The Mind Flayer agreed to supply an accounting of his known abilities; the scene does not provide that accounting. [ch 058 / 058.03; ch 058 / 058.04]
+Graz'zt was spoken of during the party's questioning of Aezguth. His precise whereabouts in Maerimydra remained open. Status not established in the summaries. [ch 062 / entry; ch 062 / 062.04]
 
 ## Relationships
-- **The party:** Adversaries whom Graz'zt directly threatened after they defeated Malkyn. They now have an assigned role in blocking his Maerimydra contingency. [ch 034 / entry; ch 051 / 051.02; ch 058 / 058.01]
-- **Malkyn:** Served as a conduit for his power. [ch 034 / 034.05]
-- **Vraxen and the fire giants:** Vraxen was his yugoloth agent, charged with monitoring Maerimydra and enforcing the giants' bargain for fiendish blood. [ch 039 / 039.01; ch 042 / 042.02]
-- **Rogue Thought:** Identified by the DM as blessed by Graz'zt; invoked revenge from both himself and Graz'zt before escaping. [ch 050 / 050.03]
-- **Alder:** Organized opposition to his contingency, assigning the party to intercept him in Maerimydra. [ch 051 / 051.02; ch 058 / 058.01]
-- **Zhentarim:** An operative sought the capture of newborn children identified as Graz'zt's from Castle Maerimydra, intending to raise them as Black Network operatives. This was a request, with no retrieval established. [ch 058 / 058.06]
+
+- **The party:** Graz'zt directly threatened them after Malkyn's defeat. Alder tasked them with intercepting him in Maerimydra. [ch 034 / entry; ch 051 / 051.02; ch 058 / 058.01]
+- **Malkyn Grenefeld:** She served as a conduit for his power. Maram il Vass referred to her as Graz'zt's Chosen. [ch 034 / 034.05; ch 035 / entry; ch 038 / 038.02]
+- **Vraxen:** Graz'zt's yugoloth agent monitored Maerimydra and was charged with enforcing the fire giants' bargain. He addressed a letter to Graz'zt accounting for the damage the party had caused. [ch 039 / 039.01; ch 042 / 042.02; ch 052 / 052.01]
+- **Fire giants and Hledh:** Graz'zt's blood gave the fire giants an advantage over the drow. Hledh ruled from Maerimydra's eastern castle, and the GM described a ritual that involved her. [ch 035 / entry; ch 041 / 041.06; ch 062 / 062.04]
+- **Cambions and temple command:** Brandyr and four cambions performed a ritual in Graz'zt's name. The cambions resented the giants' empowerment and took Daein's impersonation as evidence that Graz'zt had turned against them. Aezguth placed temple overseer Matliedun under Squallocks and said Squallocks answered to Graz'zt. [ch 042 / 042.04; ch 043 / 043.03; ch 062 / 062.04]
+- **Rogue Thought:** The DM identified him as blessed by Graz'zt. Before escaping, Rogue Thought threatened revenge from both himself and Graz'zt. [ch 050 / 050.03]
+- **Alder and Huum:** Alder assigned the party to block Graz'zt's contingency. Huum privately briefed them on his abilities and said faerzress blocks magical escape across the region's boundary while allowing teleportation within Maerimydra. [ch 051 / 051.02; ch 058 / 058.01; ch 061 / 061.02]
+- **Zhentarim:** An operative asked Felkur to retrieve newborn children identified as Graz'zt's from Castle Maerimydra so the Black Network could raise them as operatives. Daein raised the proposal again during Huum's briefing. [ch 058 / 058.06; ch 061 / 061.02]
 
 ## Notable Quotes
 > "the symbol of Graz'zt, the demon lord." — Bramgrim [ch 009 / 009.04]
@@ -83,18 +96,27 @@ Elanil maintained that defeating the fire giants was necessary to reach him and 
 
 > "Weren't we always alone?" — Elanil Elassidil [ch 058 / moment]
 
+> “Magic. Only magic. And make him spend his refusals first. Three a day, no more.”  
+> — Huum [ch 061 / 061.02]
+
+> “Not to fight him.”  
+> — Huum [ch 061 / 061.02]
+
+> “The prince has taken his hand off the giant. He came for the ritual, not for Hledh. Ask yourself why nothing gets enforced anymore.”  
+> — Aezguth [ch 062 / 062.04]
+
 ## Arc-Score Candidates
-- "The party defeats Malkyn and her minions." [ch 034 / 034.05]
-- "Graz'zt's current gambit is thwarted; the threat remains as long as he is on the prime material plane." [ch 034 / 034.05]
-- "The party agrees to hear the Emerald Enclave's proposal before deciding what to do, keeping the restaurant as a joking alternative." [ch 035 / 035.04]
-- "The ritual is completed while the enemies remain unaware of the hidden party." [ch 042 / 042.04]
-- “The party avoids a citywide manhunt and receives advantage on upcoming Deception, Intimidation, or Persuasion checks to incite conflict between Vraxen and Veperyd.” [ch 043 / 043.03]
+
+- “The party defeats Malkyn and her minions.” [ch 034 / 034.05]
+- “Graz'zt, who had been using Malkyn as a conduit for his power, is furious and threatens to confront the group in the Underdark.” [ch 034 / 034.05]
+- “The drow report that Graz'zt has empowered fire giants and claim to have a scheme to stop them.” [ch 035 / 035.04]
+- “The ritual is completed while the enemies remain unaware of the hidden party.” [ch 042 / 042.04]
+- “All four cambions fall to their knees, convinced Graz’zt has personally removed or smitten the unworthy giant.” [ch 043 / 043.03]
 - “Before leaving, he makes clear that the conflict is unfinished and that both he and Graz'zt will have revenge.” [ch 050 / 050.03]
-- “Graz'zt has a backup plan involving Maerimydra. The party must block that contingency so the larger operation can succeed.” [ch 051 / 051.02]
-- “Daein successfully persuades Bramgrim by arguing that the enemy of their enemy is a necessary, if temporary, ally.” [ch 056 / 056.02]
-- "The party attempts to warn Elanil Elassidil about the impending arrival of the demon lord Graz'zt, leading to a tense discussion about military priorities and the limits of their alliance." [ch 058 / 058.03]
-- "The Mind Flayer agrees to provide the party with a detailed list of Graz'zt's known abilities, giving them a significant intelligence advantage, though he reserves the right to re-evaluate further involvement as the situation unfolds." [ch 058 / 058.04]
-- "The operative specifically requests that the party capture newborn children of Graz'zt from Castle Maerimydra to be raised as operatives for the Black Network." [ch 058 / 058.06]
+- “The party is reminded that Alder's 'Plan A' involved another adventuring party working to stop the demonic destruction of the Underdark, while the party was her 'Plan B' to intercept Graz'zt in Maerimydra.” [ch 058 / 058.01]
+- “The operative specifically requests that the party capture newborn children of Graz'zt from Castle Maerimydra to be raised as operatives for the Black Network.” [ch 058 / 058.06]
+- “The mind flayer advised them to use magic and make Graz’zt spend his three Legendary Resistances.” [ch 061 / 061.02]
+- “The GM described a ritual involving Hledh and later clarified that the party’s rumor had taken hold among the cambions.” [ch 062 / 062.04]
 
 ## Secrets
 _(none authored)_

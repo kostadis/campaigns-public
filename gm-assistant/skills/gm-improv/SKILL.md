@@ -36,6 +36,8 @@ Whatever is already loaded in this Claude Code session. If the campaign context 
 
 Do not read more. Speed matters more than completeness here. If you don't know something, name what you don't know in one of the three options.
 
+**Moves, when the campaign has them.** If `docs/arcs/sandboxes/*-moves.md` exists, set `M=<workspace>/gm-assistant/skills/gm-arc/moves.py`, resolve each NPC the swerve touches with `registry_resolve_name`, and run `python3 $M who "<canonical name>"` for each (one fast call each). If `who` prints the `hint:` line, the name matched no actor cell: say so, rather than treating it as "no moves". Build options on what they are *currently doing* and what their move links to. Moves say what an NPC is doing, never what they know: their knowledge stays limited to their ledger rows and sources (no meta-gaming). No `*-moves.md`, skip this.
+
 **Villain moves still pass the Evil Overlord test** (workspace `CLAUDE.md`): any option where a BBEG acts must not depend on the villain ignoring a counter they know about, nor on the villain knowing something it has no source for (`gm-assistant/references/evil_overlord_dnd.md`). Check it in your head; don't write it up.
 
 ## Style notes for this output

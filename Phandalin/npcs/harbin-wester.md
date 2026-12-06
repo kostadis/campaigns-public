@@ -1,18 +1,18 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Harbin Wester | range: ch002-057 | draft run: 20261008T043957Z | draft sha256: b448968f851157e7d40ebdc93bd9fd8d99e771ce2a0b1ddefacea215d8f62900 | authored sha256: none | verify: pass | published sha256: 6dce29db024bd9223d722cf14fd6a1369afaa3ff3705d73703b940f6630639c0 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Harbin Wester | range: ch002-064 | draft run: 20261204T232414Z | draft sha256: 9df62d7d6546c43cab2eba38634f0b02da317999dd6b0028ab77d3e73b574182 | authored sha256: none | verify: pass | published sha256: 9bbd58428c92c34ec4f9815977eacfd4adbe50d3d41fd07adabe9663a41d3d6c -->
 ---
 subject: Harbin Wester
 type: npc
 global: true
 exclusion: null
-aliases_used: [Harbin, Harbin Wester, Townmaster, Townmaster Harbin, Townmaster Harbin Wester, Townmaster Wester]
+aliases_used: []
 first_seen: 2
-last_seen: 57
-chapters: [2, 4, 5, 6, 7, 8, 13, 17, 18, 19, 20, 25, 26, 27, 28, 29, 32, 34, 39, 40, 42, 48, 49, 57]
-n_entries: 15
-n_scenes: 44
-n_moments: 18
-range: 2-57
-source_kind: summary_native_npc_link
+last_seen: 64
+chapters: [2, 4, 5, 6, 7, 8, 13, 17, 18, 19, 20, 25, 26, 27, 28, 29, 32, 34, 39, 40, 42, 48, 49, 57, 64]
+n_entries: 16
+n_scenes: 45
+n_moments: 9
+range: ch002-064
+source_kind: delta
 ---
 
 ## Identity
@@ -70,9 +70,13 @@ Harbin is characterized by extreme caution and self-preservation, frequently ref
 - Harbin attended the town meeting where Vukradin announced UBT, and subsequently attempted to take credit for the idea by claiming the Privy Council had been considering similar measures for weeks [ch 049 / 049.03; ch 049 / moment].
 - Harbin awkwardly named Brewbarry and Soma “honorary citizens of Phandalin” to allow them to qualify for the UBT fund [ch 049 / 049.03].
 - Lord Neverember produced a written decree replacing Harbin Wester with Vukradin as the mayor of Phandalin, stating that Harbin could still handle daily administration while Vukradin provided “big picture” governance [ch 057 / 057.07; ch 057 / moment].
+- Before taking the road to Leilon, Vukradin offered Martisha ten gold pieces for a messenger and arranged for a letter and one sending stone to go to Harbin. He wanted a report on Phandalin and daily check-ins while away. [ch 064 / 064.06]
 
 ## Last Observed State
-As of Chapter 57, Harbin was removed from the position of mayor via a decree from Lord Neverember, which stated “Not according to this piece of paper” in response to questions about his continued mayoralty [ch 057 / 057.07; ch 057 / moment]. He did not appear personally in Chapter 57; his status and role change were established by the decree and Neverember’s explanation that Harbin would continue handling daily administration [ch 057 / 057.07]. Status not established in the summaries regarding his immediate reaction to the decree or his physical location during the dinner.
+
+Harbin was mentioned as the intended recipient of Vukradin’s letter and sending stone. The delivery and any reply remain unconfirmed. Lord Neverember’s decree had installed Vukradin as mayor, and Neverember expected Harbin to handle daily administration. [ch 057 / 057.07; ch 064 / entry; ch 064 / 064.06]
+
+Status not established in the summaries.
 
 ## Relationships
 **Vukradin:** Harbin views Vukradin with a mix of political necessity and annoyance, frequently stuttering over his name and attempting to take credit for his ideas [ch 049 / 049.03; ch 049 / moment]. Vukradin eventually replaced Harbin as mayor, leading a Privy Council that Harbin had initially formed [ch 019 / 019.07; ch 057 / 057.07].
@@ -135,6 +139,8 @@ As of Chapter 57, Harbin was removed from the position of mayor via a decree fro
 - Harbin Wester publicly credited Vukradin and the Privy Council for the dragon’s defeat to validate his leadership [ch 040 / 040.04].
 - Harbin attempted to take credit for the Universal Basic Treasure proposal after Vukradin’s speech [ch 049 / 049.03; ch 049 / moment].
 - Lord Neverember issued a decree replacing Harbin Wester with Vukradin as mayor of Phandalin [ch 057 / 057.07; ch 057 / moment].
+
+- “Vukradin arranged to send Harbin Wester a letter and one sending stone.” [ch 064 / 064.06]
 
 ## Secrets
 _(none authored)_

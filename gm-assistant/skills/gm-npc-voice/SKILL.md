@@ -27,6 +27,8 @@ That's it. Don't ask more — the user is waiting.
 
 Whatever's pre-warmed. If cold: read the NPC's dossier under `docs/npcs/<slug>.md` and any `notes/<slug>_strategy.md`. Skip everything else — speed matters.
 
+If the campaign has `docs/arcs/sandboxes/*-moves.md`, set `M=<workspace>/gm-assistant/skills/gm-arc/moves.py`, resolve the NPC's name with `registry_resolve_name`, and run `python3 $M who "<canonical name>"`. If it prints the `hint:` line, the name matched no actor cell: say so, rather than treating it as "no moves". Otherwise let the voice carry the NPC's current move and its links (what they are doing right now). The move shapes what they *do*; what they *know* stays limited to their ledger rows and sources, so don't put anything in their mouth they have no source for. No `*-moves.md`, skip this.
+
 If the NPC doesn't have a dossier yet, say so and offer to spin up `gm-npc-build` instead of guessing.
 
 ## Style notes

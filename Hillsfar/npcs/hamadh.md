@@ -1,27 +1,29 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Hamadh | range: ch001-060 | draft run: 20261122T021001Z | draft sha256: 996fd52ef7336cd7b5b93ccae5f341760dda7516a798f1afa90c20e4a32bc484 | authored sha256: none | verify: pass | published sha256: a59b73006019247033e351509d24251a30258a0659de4b4a17730b58c3e51c52 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Hamadh | range: ch001-063 | draft run: 20261206T065033Z | draft sha256: 26522d1264e0a12807f61a7e76b285ff60ca5867c4503a516c459aa982873ca4 | authored sha256: none | verify: pass | published sha256: 367757431c78c88d1aadce994f263f729fdb1d391bdba3d55cd7e067190c6a20 -->
 ---
 subject: Hamadh
 type: npc
 global: true
 exclusion: null
-aliases_used: [Hamadh]
+aliases_used: []
 first_seen: 55
-last_seen: 58
-chapters: [55, 57, 58]
-n_entries: 2
-n_scenes: 4
-n_moments: 2
-range: 1-60
-source_kind: summary_native_npc_link
+last_seen: 63
+chapters: [55, 57, 58, 63]
+n_entries: 3
+n_scenes: 5
+n_moments: 1
+range: ch001-063
+source_kind: delta
 ---
 
 ## Identity
-Hamadh leads the Hidden, a group of Vhaeraunite rebels, and represents the Cult of Vhaeraun in negotiations over Szith Morcane. [ch 055 / entry; ch 057 / 057.05]
+
+Hamadh leads the Hidden, a group of Vhaeraunite rebels, and represented the Cult of Vhaeraun in negotiations over Szith Morcane. He authored the Hidden’s report on the underwater route to the Lake of Blood. [ch 055 / entry; ch 057 / 057.05; ch 063 / entry]
 
 ## Personality and Motivations
-Cautious and politically alert, Hamadh values stealth and cunning over combat prowess. He scrutinizes prospective allies’ commitments before offering support. [ch 055 / entry; ch 055 / 055.02]
 
-He seeks drow control of Szith Morcane and recognition of his faction’s interests. His willingness to accept a successful mission despite its alarm and fighting shows flexibility in judging results. [ch 055 / 055.04; ch 057 / entry]
+Hamadh is cautious and values stealth and cunning. He questioned the party’s political commitments before offering support. He asked them to recover a giant-held weapon cache without a fight and accepted their success despite the alarm and skirmish. [ch 055 / entry; ch 055 / 055.02; ch 055 / 055.04]
+
+He made the Hidden’s support conditional on Dengor’s defeat and drow reclamation of Szith Morcane. During the later negotiations, he watched the party with growing suspicion and felt that his interests were being ignored. [ch 055 / 055.04; ch 057 / entry; ch 057 / 057.05]
 
 ## History with the Party
 - Bramgrim and Akritas met Hamadh, leader of the Hidden, at gnome ruins near Szith Morcane. [ch 055 / 055.02]
@@ -30,17 +32,21 @@ He seeks drow control of Szith Morcane and recognition of his faction’s intere
 - Despite the alarm and skirmish, Hamadh was impressed and pledged the Hidden's support, conditional on defeating Dengor and allowing the drow to reclaim Szith Morcane. [ch 055 / 055.04]
 - During the competing claims to Szith Morcane, Hamadh represented the Cult of Vhaeraun and watched the party with growing suspicion, feeling his interests were being ignored. [ch 057 / 057.05; ch 057 / entry]
 - Chapter 058 mentions Hamadh in the recap of the Szith Morcane dispute; it does not establish his presence at Sporedome. [ch 058 / 058.01]
+- Gelal delivered Hamadh’s written report to the party at the forward base. It described a submerged river running east to the Lake of Blood, a half-hour swim with the current and no air along the way. When questioned, Gelal said the Hidden’s knowledge extended only as far as a bend in the tunnel. [ch 063 / entry; ch 063 / 063.03]
 
 ## Last Observed State
-Hamadh was last directly observed at the negotiations in Szith Morcane, watching the party with growing suspicion and feeling that his interests were being ignored. [ch 057 / 057.05; ch 057 / entry]
 
-Chapter 058 mentions him only in the recap of that dispute; it does not establish his presence at Sporedome. Status not established in the summaries. [ch 058 / 058.01]
+Hamadh was last directly observed at the Szith Morcane negotiations, watching the party with growing suspicion. He was later credited with writing the underwater route report that Gelal delivered. [ch 057 / 057.05; ch 063 / entry; ch 063 / 063.03]
+
+Status not established in the summaries. [ch 057 / 057.05; ch 063 / 063.03]
 
 ## Relationships
-- **The Hidden / Cult of Vhaeraun:** Hamadh leads the Hidden and represents the Cult’s interests in the contested city. [ch 055 / entry; ch 057 / 057.05]
-- **The party:** A conditional ally whose initial approval has become strained by perceived neglect of his interests. His pledged support required Dengor’s defeat and drow reclamation of Szith Morcane. [ch 055 / 055.04; ch 057 / entry]
-- **Bramgrim and Akritas:** His direct contacts during the party’s approach to the Hidden; he assessed their political commitments and capabilities. [ch 055 / 055.02]
-- **Rilira and Asala:** Fellow participants in the dispute over Szith Morcane, where their competing claims formed the setting for his growing suspicion. No separate personal relationship is established. [ch 057 / 057.05]
+
+- **The Hidden and the Cult of Vhaeraun:** Hamadh leads the Hidden and represented the Cult of Vhaeraun at Szith Morcane. [ch 055 / entry; ch 057 / 057.05]
+- **The party:** Hamadh pledged conditional support and later felt slighted during the dispute over Szith Morcane. His written route report subsequently reached the party through Gelal. [ch 055 / 055.04; ch 057 / entry; ch 063 / 063.03]
+- **Bramgrim and Akritas:** They met Hamadh at the gnome ruins, where he assessed their commitments and assigned the cache mission. [ch 055 / 055.02]
+- **Gelal:** A fellow member of the Hidden who delivered Hamadh’s report. [ch 063 / 063.03]
+- **Rilira and Asala:** Fellow participants in the negotiations over Szith Morcane, where their competing claims heightened tensions as Hamadh watched. [ch 057 / 057.05]
 
 ## Notable Quotes
 > "It is good that you have not chosen sides, because if you had chosen the wrong side, the other sides would have to kill you first." — Hamadh [ch 055 / moment]
@@ -49,10 +55,13 @@ Chapter 058 mentions him only in the recap of that dispute; it does not establis
 
 > "Perhaps." — Hamadh [ch 055 / moment]
 
+
 ## Arc-Score Candidates
+
 - “Hamadh questions their motives and is satisfied to learn they have made no binding commitments to any other drow faction.” [ch 055 / 055.02]
 - “Hamadh is impressed with their performance and pledges the support of the Hidden, contingent on the party dealing with the fire giant king Dengor.” [ch 055 / 055.04]
 - “Hamadh, a member of the Cult of Vhaeraun, watches the party with growing suspicion, feeling slighted.” [ch 057 / 057.05]
+- “A Drow agent named Gelal, a member of the Hidden, a Vhaeraunite faction, arrived with a terse intelligence report written by Hamadh: the river beneath the floor ran east to the Lake of Blood, a half-hour swim with the current, with no air along the way.” [ch 063 / 063.03]
 
 ## Secrets
 _(none authored)_
