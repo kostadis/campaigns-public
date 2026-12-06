@@ -204,7 +204,9 @@ def cmd_check(a):
                 errs.append(f"NOT VERBATIM blockquote: {piece[:110]!r}")
 
     # inline "quotations" of four words or more are verbatim module text too
-    for q in re.findall(r'["\u201c]([^"\u201c\u201d\n]{8,}?)["\u201d]', "\n".join(l for l in pb.splitlines() if not l.lstrip().startswith(">"))):
+    # (headings are structure, not quotations: a template heading may name a section in quotes)
+    prose = (l for l in pb.splitlines() if not l.lstrip().startswith((">", "#")))
+    for q in re.findall(r'["\u201c]([^"\u201c\u201d\n]{8,}?)["\u201d]', "\n".join(prose)):
         if len(q.split()) >= 4 and norm(q.strip(" .,;:!?")) not in alltext:
             errs.append(f"NOT VERBATIM quote: {q[:110]!r}")
 

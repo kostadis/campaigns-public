@@ -1,34 +1,30 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Romag | range: ch000-042 | draft run: delta-ch042-20261031 | draft sha256: f05bdc910a55fb477aa96999a8b5e801d739beea44e2c4543fcfb3aa9eb120b4 | authored sha256: 6f45e3912f128cffde538ff4cb637256b873aa0e65cf7a983e45891b4934c561 | verify: pass | published sha256: 9704e283a18916da1ae224431bc22cfe629452754c4aad2c2e76762911972571 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Romag | range: ch000-044 | draft run: 20261123T030442Z | draft sha256: d01fb8d915ff2223757a266cc49ae46bdb58b425b5f17feda4101277d48bac2e | authored sha256: 6f45e3912f128cffde538ff4cb637256b873aa0e65cf7a983e45891b4934c561 | verify: pass | published sha256: 747f9d5c684d5402cc1f3679d1760b968e297b7b5562b53ddc9701881f986326 -->
 ---
 subject: Romag
 type: npc
 global: true
 exclusion: null
-aliases_used: [High Priest of the Earth Temple, Prophet Romag, Romag]
+aliases_used: []
 first_seen: 12
-last_seen: 42
-chapters: [12, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 37, 38, 40, 42]
+last_seen: 44
+chapters: [12, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 37, 38, 40, 42, 44]
 n_entries: 11
-n_scenes: 55
-n_moments: 36
-range: 0-42
-source_kind: summary_native_npc_link
+n_scenes: 56
+n_moments: 11
+range: ch000-044
+source_kind: delta
 ---
 
 ## Identity
-**Name:** Romag
-**Aliases:** High Priest of the Earth Temple, Prophet Romag, High Cleric of the Earth Temple [ch 019 / entry; ch 020 / entry; ch 021 / 021.07]
-**Role:** High Priest/Prophet of the Earth Temple, one of the four elemental cults within the Temple of Elemental Evil [ch 019 / entry; ch 020 / 020.10]
-**Status:** Deceased (Assassinated by the party) [ch 028 / entry; ch 028 / 028.05]
 
-Romag is a powerful and influential figure within the Temple of Elemental Evil, serving as the leader of the Earth Temple [ch 020 / entry]. He styles himself as the High Cleric of the Earth Temple and claims authority over the earth-based followers in the temple complex [ch 021 / 021.07]. He resides in a lavishly decorated, well-furnished chamber within the temple [ch 020 / entry; ch 021 / entry]. He was a successor to Barkinar, who was promoted to the Deep Temple, and Romag had been in the role for a relatively short time, struggling to establish his authority compared to his predecessor [ch 022 / entry; ch 026 / entry]. He claims the Temple of Elemental Evil was constructed almost 15 years ago [ch 020 / entry; ch 020 / 020.10].
+Romag was the High Priest and prophet of the Earth Temple, one of the four elemental cults within the Temple of Elemental Evil. He styled himself the High Cleric of the Earth Temple and succeeded Barkinar after Barkinar’s promotion to the Deep Temple. [ch 019 / entry; ch 020 / entry; ch 021 / 021.07; ch 022 / entry]
 
 ## Personality and Motivations
-Romag presents himself as a leader who prefers to direct others rather than fight personally, comparing himself to the "king in a game of chess" who sends others to battle while standing back to defend himself at the end [ch 027 / moment]. Hartsch describes Romag's leadership style as leading "from under the earth," implying passivity and hidden machinations [ch 027 / 027.05]. Romag advocates for a slow, erosive approach to power, invoking the teachings of the former chief Barkinar: "we must erode, not strike with earthen violence" [ch 028 / entry; ch 028 / 028.04]. He believes dust is the ultimate power [ch 028 / moment].
 
-However, Romag displays intense rage and brutality when his authority is challenged or when betrayal is discovered, demanding public sacrifices of traitors to instill fear [ch 021 / 021.07; ch 022 / 022.07]. He possesses a skewed perception of success, celebrating what is actually a defeat as a "great victory" [ch 022 / moment]. He is a micromanager who lacks the efficiency of his predecessor, often blaming others for problems he creates [ch 022 / entry; ch 022 / 022.01]. He engages in brutal rituals, using prisoners to feed gnolls, sacrifice to the elder elemental earth god, or dispose of rivals in an Otyugh he keeps in his territory [ch 025 / 025.03; ch 025 / 025.08; ch 026 / entry]. He is depicted as "kind of a clown" by the DM, having left large chunks of the dungeon empty and unused due to poor management [ch 025 / 025.06].
-
-He is secretive, withholding critical information about the temple's deeper secrets and the Orb of Golden Death unless trust is earned through acts of violence and loyalty [ch 024 / 024.02]. He frames the party's missions as "cleanup" of messes they or his predecessors created [ch 022 / 022.01].
+- Romag believed earth would eventually reduce everything to dirt. He invoked Barkinar’s teachings on the slow, erosive power of earth and compared his own command style to a chess king who sends others into battle and defends himself only at the end. [ch 024 / 024.01; ch 027 / 027.04; ch 028 / 028.04; ch 028 / moment]
+- He sought supremacy over the rival temples. He described the Orb of Golden Death as the key to the vault and a means to subdue the other factions. He withheld what lay inside until the party earned more trust. [ch 020 / 020.10; ch 024 / 024.02; ch 038 / entry]
+- He made Krell’s public sacrifice a warning against betrayal. He later required a demonstration of loyalty before granting the party higher rank and ordered Hartsch to prepare prisoners for the rite. [ch 021 / 021.07; ch 022 / 022.07; ch 026 / 026.07]
+- Earth Temple rumors described him as a new leader trying to prove himself and micromanaging his troops. He publicly hailed the outcome of the Krell affair as a victory after privately acknowledging that the losses had weakened his plans against the Fire Temple. [ch 022 / 022.01; ch 022 / 022.08; ch 022 / 022.10]
 
 ## History with the Party
 *   The party first learned of Romag through a captured cultist, who revealed that a missing chest was meant for Romag and was likely located near Gallows Corner [ch 012 / 012.01].
@@ -52,20 +48,21 @@ He is secretive, withholding critical information about the temple's deeper secr
 *   Post-death, it was revealed that the necromancer opposing the party was a former associate of Barkinar who disappeared when Romag received the promotion he wanted [ch 037 / 037.06; ch 040 / 040.05].
 
 - In Chapter 42, the party found the necromancer's notes rejecting Romag, alongside Hartsch and Calmer, as false prophets. The writer claimed to be the true prophet and insisted that a ritual victim must be willing [ch 042 / 042.04].
+- During the fight in the Earth Temple Crypt, Muskin Silvu demanded a willing sacrifice and accused Calmer and Romag of coercion in their rituals. Romag was mentioned in the accusation. [ch 044 / 044.01]
 
 ## Last Observed State
-Romag is dead. He was assassinated in Chapter 028 [ch 028 / entry; ch 028 / 028.05]. At the moment of his death, he was in his private chambers, believing he was holding a meeting with the party and Hartsch. He was killed by a combination of physical damage and necrotic magic, withering and dying after failing a Wisdom save against *Toll the Dead* [ch 028 / 028.05]. His body was left in his chamber, and Hartsch used his blood to mark his hands before declaring himself Supreme Prophet [ch 028 / 028.05].
+
+**Deceased.** The party assassinated Romag in his private chambers. After Zinnia and Sequoia struck him, he failed his save against Calmer’s *Toll the Dead*, withered, and died. Hartsch marked his hands with Romag’s blood and declared himself Supreme Prophet. [ch 028 / entry; ch 028 / 028.05]
 
 ## Relationships
-**Hartsch:** Romag's sub-general who outwardly flattered him while inwardly despising his "passive" leadership style [ch 027 / 027.05; ch 028 / 028.04]. Hartsch signaled to the party that he wanted Romag removed and succeeded him after the assassination [ch 027 / 027.05; ch 028 / 028.05].
-**Dick Rentsch:** Romag's agent/handler who recruited the party and mediated their interactions with Romag, often taking blame for intelligence failures [ch 019 / 019.10; ch 021 / 021.04].
-**The Party (Zephyr, Zinnia, Sequoia, Calmer):** Romag's "new recruits" and later elite agents ("Obsidian Edge" under Hartsch, but formerly loyal to Romag). He trusted them enough to grant them territory and missions but remained suspicious of their loyalty until they proved their ruthlessness [ch 020 / 020.10; ch 022 / 022.10; ch 028 / 028.07].
-**Barkinar:** The former leader of the Earth Temple who was promoted to the Deep Temple, leaving Romag in charge. Romag invoked Barkinar's teachings to justify his erosive strategy [ch 022 / entry; ch 028 / 028.04].
-**Lieutenant Krell:** A traitor within Romag's ranks whom Romag had kept under watch but failed to prevent from betraying the party. Romag sacrificed him publicly [ch 021 / 021.07; ch 022 / 022.07].
-**Alrrem:** The Prophet of the Fire Temple. Romag viewed him as a rival and sought to destroy him, claiming Alrrem was weak after losing monsters and money [ch 027 / 027.04].
-**The Necromancer:** A former associate of Barkinar who disappeared when Romag took the leadership position, implying Romag's appointment displaced this rival [ch 037 / 037.06; ch 040 / 040.05].
 
-**The Necromancer (Chapter 42 notes):** Rejects Romag's prophetic authority, treating him, Hartsch and Calmer as false prophets. This is the note writer's claim, learned after Romag's death; it does not establish a new meeting or change his deceased status [ch 042 / 042.04].
+- **Barkinar** was Romag’s predecessor. Romag invoked his teachings on erosion, and Barkinar later commended the party for eliminating Romag and the other fallen prophets. [ch 022 / entry; ch 028 / 028.04; ch 031 / 031.06]
+- **Hartsch** served under Romag and criticized his passivity in private. He signaled interest in taking command if the position opened, stood down during the assassination, and took power afterward. [ch 027 / 027.05; ch 028 / 028.05]
+- **Dick Rentsch** tested the party on Romag’s behalf and arranged their audience. Romag later challenged him over his prior knowledge of Alrrem’s werewolves. [ch 019 / 019.10; ch 020 / 020.02; ch 021 / 021.04]
+- **Zephyr, Zinnia, Sequoia, and Calmer** gained Romag’s trust as recruits and received badges, territory, and written permission to explore. They later killed him and pledged their support to Hartsch. [ch 021 / 021.04; ch 022 / 022.10; ch 028 / 028.05]
+- **Lieutenant Krell** was a Fire Temple spy whom Romag said he had kept under watch. Romag ordered the party to bring him in alive and presided over his public sacrifice. [ch 021 / 021.07; ch 022 / 022.01; ch 022 / 022.07]
+- **Alrrem** led the rival Fire Temple. Romag ordered the party to strike him after the loss of his werewolves and chimera. [ch 020 / 020.09; ch 027 / 027.04]
+- **Muskin Silvu** contested Romag’s religious authority. Varek Solain reported that the necromancer had served under Barkinar and disappeared after Romag got the position. The necromancer’s notes called Romag, Hartsch, and Calmer false prophets and insisted on willing victims. Muskin later accused Romag and Calmer of coercion. [ch 038 / 038.02; ch 040 / 040.05; ch 042 / 042.04; ch 044 / 044.01]
 
 ## Notable Quotes
 > "Are you so foolish? Do you understand not the power of the Temple of Elemental Evil?" — Romag [ch 020 / moment]
@@ -106,11 +103,16 @@ Romag is dead. He was assassinated in Chapter 028 [ch 028 / entry; ch 028 / 028.
 
 > "It is the slow, erosive power that crumbles everything into dust, and dust is the ultimate power." — Romag [ch 028 / moment]
 
+> “None of this coercion that you and Romag practiced.” — Muskin [ch 044 / 044.01]
+
 ## Arc-Score Candidates
-*   "You have done the Earth Temple a great service." [ch 020 / 020.10]
-*   "Since you created this mess." [ch 022 / 022.01]
-*   "Romag thinks you're heroes." [ch 023 / 023.05]
-*   "I am like the king in a game of chess. I send out my enemies to defeat them." [ch 027 / moment]
+
+- “Romag accepts the chest” [ch 020 / 020.10]
+- “Romag handed the party badges of the Earth Temple.” [ch 021 / 021.04]
+- “The party brings an unconscious and bloodied Lieutenant Krell to Romag.” [ch 022 / 022.07]
+- “Romag scribbles a note granting the party permission to go where they please and how they please, warning them not to betray his trust.” [ch 022 / 022.10]
+- “The party successfully brings the Broken Blades back to the temple.” [ch 024 / 024.10]
+- “Romag is dead.” [ch 028 / 028.05]
 
 ## Secrets
 _(none authored)_

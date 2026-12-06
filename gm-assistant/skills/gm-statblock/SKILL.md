@@ -93,33 +93,65 @@ When in doubt, *keep the damage type* and only change the *description*. ("The T
 
 ## Output shape
 
-For **quick mode** (mid-session):
+**Filed blocks use the Fantasy Statblocks format** (GM 2026-11-24). The campaign's `notes/` folder is an Obsidian vault with the *Fantasy Statblocks* plugin, and auto-parse is on. Every file in `notes/statblocks/` holds its numbers in a fenced `statblock` YAML block, and its frontmatter is `statblock: inline`, so the plugin adds the creature to its bestiary (`monster: {Name}` in any note pulls it in). Prose (header notes, How to play, How they fight, Tactics, Tells, Treasure, CR calibration, Source) stays plain markdown around the block. Model: `Phandalin/notes/statblocks/lim.md`.
 
+Rules for the block:
+- **The plugin registers only the first `statblock` block in a file.** When a file has several creatures, put the one the GM will look up first, and give the others their own blocks under `###` headings.
+- **Don't write modifiers or XP.** The plugin works out ability modifiers from `stats` and XP from `cr`.
+- `saves` and `skillsaves` take numbers only (`- dexterity: 6`). When a skill line carries a note (expertise marked in bold, a `[RULED]` tag, "(he won't use it)"), keep the whole line as markdown directly under the block instead of losing the note.
+- Trait and action `desc` fields render markdown, so ruling tags, *italics* and the reflavored-from parenthetical go in them unchanged. Put the reflavored parenthetical in `name` (`name: "Tidal Mercy *(reflavored Cure Wounds)*"`).
+- Quote any value that contains `:` `#` `` ` `` `[` `*` or a leading `+`, and use `|` block style for a multi-line `desc` (for example spell lists).
+- Quick mode printed to chat mid-session may stay as plain markdown, which reads better in a terminal. Anything filed uses the block.
+
+For **quick mode**:
+
+````
+---
+statblock: inline
+---
+# {Name}: stat block
+
+*{Provenance line: mode, date, the prep it was built for, chassis, GM rulings.}*
+
+**{Name}**: {one-line concept: "Tired water-cult administrator, level-7 cleric chassis"}
+
+```statblock
+layout: Basic 5e Layout
+name: {Name}
+size: {Medium}
+type: {humanoid}
+subtype: {human}
+alignment: {lawful evil}
+ac: {N}
+ac_class: {source}
+hp: {N}
+hit_dice: {XdY + Z}
+speed: {N} ft.
+stats: [{STR}, {DEX}, {CON}, {INT}, {WIS}, {CHA}]
+saves:
+  - {dexterity}: {N}
+skillsaves:
+  - {perception}: {N}
+damage_resistances: {as relevant}
+damage_immunities: {as relevant}
+condition_immunities: {as relevant}
+senses: {darkvision 60 ft., passive Perception N}
+languages: {as relevant}
+cr: "{N}"
+traits:
+  - name: "{Trait name} *(reflavored {underlying}, if applicable)*"
+    desc: "{Short description.}"
+actions:
+  - name: Multiattack
+    desc: "{Description.}"
+  - name: "{Attack name}"
+    desc: "*Melee Weapon Attack:* +{N} to hit, reach {N} ft., one target. *Hit:* {N} ({dice}) {damage type} damage."
+  - name: "{Spell-like ability} *(reflavored {underlying spell}, {level} level slot)*"
+    desc: "{Short description.} {Effect line.}"
 ```
-**{Name}** — {one-line concept: "Tired water-cult administrator, level-7 cleric chassis"}
-
-**AC** {N} ({source}) | **HP** {N} ({avg}) | **Speed** {N} ft.
-**STR** {N} ({mod}) **DEX** {N} ({mod}) **CON** {N} ({mod}) **INT** {N} ({mod}) **WIS** {N} ({mod}) **CHA** {N} ({mod})
-**Saves:** {as relevant}
-**Skills:** {as relevant}
-**Senses:** {passive Perception, darkvision, etc.}
-**Languages:** {as relevant}
-**CR** {N} ({XP} XP)
-
-***{Trait name}*** *(reflavored {underlying}, if applicable)*. {Short description.}
-
-**Actions**
-
-***Multiattack.*** {Description.}
-
-***{Attack name}.*** *(Melee/Ranged Weapon Attack):* +{N} to hit, reach {N} ft., one target. *Hit:* {N} ({dice}) {damage type} damage.
-
-***{Spell-cast / spell-like ability}.*** *(reflavored {underlying spell}, {level} level slot)*. {Short description.} {Effect line.}
-
-***{1-2 more actions as needed.}***
 
 **How they fight:** {2-3 sentences. Their tactical preference. When they break and run.}
-```
+````
 
 For **full mode**, the file **opens with How to play them**, above the quick block. The GM reads this first at the table; the numbers are for lookup. (GM 2026-10-27: mechanics bury structure, so the playing guide comes before the math. Model: `Phandalin/notes/statblocks/aletra-sotorra.md`.)
 
@@ -146,30 +178,39 @@ For **full mode**, the file **opens with How to play them**, above the quick blo
 **If a player works it out:** {what the GM does when a player names the tell or the plan.}
 ```
 
-Then, after the quick block, add:
+Then add the full-mode mechanics **inside the same `statblock` block**:
 
 ```
-**Reactions**
+reactions:
+  - name: "{Reaction name} *(reflavored {underlying}, if applicable)*"
+    desc: "{Trigger.} {Effect.}"
+legendary_description: "{N} per round"        # bosses only
+legendary_actions:
+  - name: "{Action}"
+    desc: "{Effect.}"
+lair_actions:                                  # only if leader / boss / has a defended area
+  - name: Lair Actions
+    desc: |
+      On initiative count 20, the {creature} can take one of the following lair actions; it cannot use the same lair action two rounds in a row.
+      - {Action 1.}
+      - {Action 2.}
+      - {Action 3.}
+```
 
-***{Reaction name}.*** *(reflavored {underlying}, if applicable)*. {Trigger.} {Effect.}
+Spellcasting goes in `traits`, as one entry with a `|` block `desc`:
 
-**Spellcasting (Spell Slots: {1st-1 2nd-2 3rd-3 ...})**
+```
+  - name: "Spellcasting"
+    desc: |
+      The {creature} is a {level} caster. Spellcasting ability is {Stat} (spell save DC {N}, +{N} to hit with spell attacks). Spell slots: {1st-1 2nd-2 3rd-3 ...}.
+      - **Cantrips:** *{Spellname 1}* (reflavored *X*), *{Spellname 2}* (reflavored *Y*), ...
+      - **1st level ({N} slots):** *...*
+      - **{etc}**
+```
 
-The {creature} is a {level} caster. Spellcasting ability is {Stat} (spell save DC {N}, +{N} to hit with spell attacks).
+After the block, as markdown:
 
-- **Cantrips:** *{Spellname 1}* (reflavored *X*), *{Spellname 2}* (reflavored *Y*), ...
-- **1st level ({N} slots):** *...*
-- **2nd level ({N} slots):** *...*
-- **{etc}**
-
-**Lair Actions** *(only if leader / boss / has a defended area)*
-
-On initiative count 20, the {creature} can take one of the following lair actions; it cannot use the same lair action two rounds in a row.
-
-- {Action 1.}
-- {Action 2.}
-- {Action 3.}
-
+```
 **Tactics**
 
 {1-2 paragraphs. How this creature actually plays the fight. Opening move, mid-fight pivot, escape condition. The "when they break and run" line is load-bearing.}
@@ -203,7 +244,7 @@ This block uses {published 5e block, e.g., "Priest (MM p348)"} as its mathematic
 4. Once chassis is confirmed, produce the stat block in the requested mode.
 5. Save the result depending on context:
    - Quick mode mid-session: just print to chat; do not file.
-   - Anything built before the session, quick or full: save to `notes/statblocks/{npc-slug}.md` (create the dir if needed). A full-mode file opens with **How to play them**. **Link it from the prep it was built for** ("Open alongside", and the scene it appears in) in the same step, or ask the GM which prep. A session prep never copies the numbers into the scene (`gm-session-prep`, step 10). *Failure this fixes: at the machine-room session (Phandalin, played 2026-10-28), Bimble's quick block had been filed but was linked from nothing. The GM said "I thought I had created a stat block" and had to hunt for the numbers mid-combat.*
+   - Anything built before the session, quick or full: save to `notes/statblocks/{npc-slug}.md` (create the dir if needed), in the Fantasy Statblocks format above (`statblock: inline` frontmatter plus a `statblock` block). A full-mode file opens with **How to play them**. **Link it from the prep it was built for** ("Open alongside", and the scene it appears in) in the same step, or ask the GM which prep. A session prep never copies the numbers into the scene (`gm-session-prep`, step 10). *Failure this fixes: at the machine-room session (Phandalin, played 2026-10-28), Bimble's quick block had been filed but was linked from nothing. The GM said "I thought I had created a stat block" and had to hunt for the numbers mid-combat.*
 6. End with the CR calibration line and source/chassis line, so the user can re-derive at the table if something feels off.
 
 ## Common pitfalls to avoid
@@ -222,3 +263,4 @@ This block uses {published 5e block, e.g., "Priest (MM p348)"} as its mathematic
 - Pre-session prep at the scene-design level (use `gm-session-prep`)
 - Mid-session voice grab (use `gm-npc-voice`)
 - Mid-session "what should happen next" (use `gm-improv`)
+- Formatting a finished block as an Obsidian Fantasy Statblocks note with Dice Roller rolls (use `gm-fantasy-statblock` on this skill's output)

@@ -212,7 +212,7 @@ The GM rules on all of it.*
 ## The leads            which leads are fragile, and a backup route to each answer
 ## The big scene        how to stage the climax (positions, who acts when, how to keep it readable)
 ## The companions       what the expedition NPCs do here
-## Answers to "the module doesn't say"  one proposal per open question, each for the GM to rule
+## Answers to the open questions  one proposal per open question, each for the GM to rule
 ## What to cut, what never to cut  the load-bearing parts vs the optional ones
 ## Pitfalls             how this chapter usually goes wrong at the table
 ```

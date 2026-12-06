@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Vurakhal | range: ch000-043 | draft run: 20261109T053008Z | draft sha256: dd859eac7c44967264c17c1cdfb51954ddd70aad5e6dfa3dbca90ee1bff5a202 | authored sha256: none | verify: pass | published sha256: 630b464a6a54187db7e31e3ae5442d700a9d49c6135601f48f05d3aba5c7a549 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Vurakhal | range: ch000-044 | draft run: 20261123T030442Z | draft sha256: 8909c4088ed43ca6d3df1374b32189827e52311beb15826757e048097bcab38e | authored sha256: none | verify: pass | published sha256: 7289860a9a0fc3c9619a657008352c61a16d5b92bbde1a7779990a59172e1209 -->
 ---
 subject: Vurakhal
 type: npc
@@ -6,28 +6,30 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 33
-last_seen: 43
-chapters: [33, 36, 37, 38, 43]
-n_entries: 5
-n_scenes: 11
+last_seen: 44
+chapters: [33, 36, 37, 38, 43, 44]
+n_entries: 6
+n_scenes: 12
 n_moments: 2
-range: ch000-043
+range: ch000-044
 source_kind: delta
 ---
 
 ## Identity
-Vurakhal is a fire salamander and former Fire Temple guardian, now bound by a magical service contract to the party. He formerly held Frostbrand prisoner. [ch 033 / entry; ch 043 / entry]
 
-He does not speak Common; the party initially used mime and later relied on Frostbrand to translate. He does not speak Abyssal. [ch 033 / 033.02; ch 036 / 036.02; ch 037 / entry]
+Vurakhal is a fire salamander bound by a magical service contract to the party. He served as a Fire Temple guardian and agreed to continue guarding it under the contract. He formerly held the sentient sword Frostbrand prisoner. [ch 033 / entry; ch 033 / 033.02; ch 043 / entry]
 
-His heat burns creatures touching him, and he fights with a flaming spear and a constricting tail. [ch 033 / entry; ch 036 / 036.04; ch 043 / 043.04]
+He speaks neither Common nor Abyssal. The party first negotiated with him by mime and later used Frostbrand as an interpreter. [ch 033 / 033.02; ch 036 / 036.02; ch 037 / entry]
+
+His heat burns on contact and can prevent trolls from regenerating. He fights with a flaming spear and uses his tail to constrict and drag enemies. [ch 033 / entry; ch 036 / 036.04; ch 043 / 043.04; ch 044 / 044.01]
 
 ## Personality and Motivations
-Vurakhal treats service as a business arrangement: he surrendered when the cause appeared lost, accepted amendments removing soul-claiming clauses, and offered Greater Temple information if the relationship improved. [ch 033 / 033.02]
 
-He carefully clarifies his obligations and was pleased that the party’s authority exempted him from reporting the troll mission to Fire Temple leadership. [ch 036 / 036.02]
+Vurakhal approached his surrender as a business negotiation. He accepted the removal of clauses that would have claimed part of the signer’s soul and offered to share what he knew about the Greater Temple if the relationship proved fruitful. [ch 033 / 033.02]
 
-He shows enthusiasm for combat and bored irritation toward Frostbrand’s speeches, including eye-rolling and retaliatory swats. [ch 036 / 036.04; ch 033 / 033.03]
+He sought clarity about whom he served and was pleased to learn that he did not have to report the troll hunt to Fire Temple leadership. He joined the fight eagerly. [ch 036 / 036.02; ch 036 / 036.04]
+
+He rolled his eyes during Frostbrand’s speech and swatted at the sword after it muttered an insult. [ch 033 / 033.03]
 
 ## History with the Party
 *   Vurakhal surrendered to the party after seeing the tide of battle turn at the Fire Temple and presented a magical contract to serve as a sentry and informant. [ch 033 / entry]
@@ -46,16 +48,20 @@ He shows enthusiasm for combat and bored irritation toward Frostbrand’s speech
 - Vurakhal arrived with Maeris Dorn to support the assault on the necromancer’s forces. Zephyr supplied his token to establish Dren’s authority to summon him. [ch 043 / 043.02]
 - He received Bless from Maeris before the assault. [ch 043 / 043.03]
 - He constricted a mummy priest with his tail and dragged it out of the passage, burning it through continued contact. The priest escaped and subsequently died to Calmer’s magic. [ch 043 / 043.04]
+- Muskin hit Vurakhal for 27 damage as the crypt battle resumed. Vurakhal’s first grapple failed, but his second let him drag a mummy aside and deal bludgeoning and fire damage. He also saved against a legendary action from the Exalted Hierophant. [ch 044 / 044.01]
+- With the melee too crowded for him to advance, Vurakhal reached Muskin with his spear and dealt 20 combined piercing and fire damage. [ch 044 / 044.01]
 
 ## Last Observed State
-Vurakhal was actively fighting alongside the party in the Earth Temple crypts. His most recent recorded action was burning the priest held in his tail; it escaped before Calmer’s magic killed it. The battle remained unresolved when play stopped. [ch 043 / 043.04]
+
+Vurakhal’s last recorded action was his spear hit on Muskin from the edge of the crowded melee in the Earth Temple crypt. The fight was still in progress when play paused. Status not established in the summaries. [ch 044 / 044.01]
 
 ## Relationships
-- **Zephyr and the party:** His contractual employers. Zephyr signed the amended contract, and Vurakhal later clarified that he worked for Zephyr while temporarily reporting to Fire Temple leadership. [ch 033 / 033.02; ch 036 / 036.02]
-- **Frostbrand:** Former prisoner, hostile sparring partner, and translator between Vurakhal and the party. [ch 033 / 033.03; ch 036 / 036.02]
-- **Captain Varek Solain:** His temporary reporting authority under the arrangement clarified before the troll hunt. [ch 036 / 036.02]
-- **Maeris Dorn:** Identified to him as the Fire Temple’s new head; she later arrived with him for the crypt assault and gave him Bless. [ch 036 / 036.02; ch 043 / 043.02; ch 043 / 043.03]
-- **Dren:** Authorized to summon Vurakhal through the token Zephyr provided. [ch 043 / 043.02]
+
+- **Zephyr and the party.** Zephyr signed the amended contract in blood. Vurakhal agreed to guard the Fire Temple and fight any Water Temple survivors, and later confirmed that he worked for Zephyr while reporting temporarily to Fire Temple leadership. [ch 033 / 033.02; ch 036 / 036.02]
+- **Frostbrand.** Vurakhal’s former prisoner and later interpreter. They exchanged hostile words in the salamander tongue, and Zephyr helped broker a grudging peace. [ch 033 / 033.03; ch 036 / 036.02]
+- **Captain Varek Solain.** Vurakhal temporarily reported to him under the arrangement clarified before the troll hunt. [ch 036 / 036.02]
+- **Maeris Dorn.** Vurakhal knew her as the Fire Temple’s new head. She arrived with him for the crypt assault and cast Bless on him. [ch 036 / 036.02; ch 043 / 043.02; ch 043 / 043.03]
+- **Dren.** Zephyr provided Vurakhal’s token to establish Dren’s authority to summon him on the party’s behalf. [ch 043 / entry; ch 043 / 043.02]
 
 ## Notable Quotes
 > "I demand satisfaction."
@@ -71,11 +77,14 @@ Vurakhal was actively fighting alongside the party in the Earth Temple crypts. H
 > — Vurakhal [ch 036 / moment]
 
 ## Arc-Score Candidates
+
 - “The amended terms were accepted.” [ch 033 / 033.02]
 - “Vurakhal concludes that, since the party is the ruling authority, he doesn't have to tell the Fire Temple about this operation” [ch 036 / 036.02]
 - “His heat aura deals 7 damage to each troll and prevents them from regenerating for the round.” [ch 036 / 036.04]
 - “Zephyr had handed over the creature’s token to establish Dren’s authority to summon it.” [ch 043 / 043.02]
 - “Rather than simply filling the doorway, the salamander uses its tail to constrict a priest and drag it outward.” [ch 043 / 043.04]
+- “Vurakhal dragged the mummy aside and dealt 11 bludgeoning damage and two instances of 14 fire damage.” [ch 044 / 044.01]
+- “The room was too crowded for Vurakhal to advance, but he could reach Muskin with his spear.” [ch 044 / 044.01]
 
 ## Secrets
 _(none authored)_

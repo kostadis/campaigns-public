@@ -1,17 +1,22 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Morista Malkin | range: ch002-076 | draft run: 20261111T185138Z | draft sha256: 23a32c38edfc9feaa17c3e1e7af40448336186143492093a94dd45d3bf3109dd | authored sha256: none | verify: pass | published sha256: 56034c187735e6914e6d33b059eee5fcc50a84ae6cde5985f92c1fe8261928d1 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Morista Malkin | range: ch002-078 | draft run: 20261129T024601Z | draft sha256: f76783a9321cea4b47564ea7a82fa925ebda3387a4bd45a1fe3c7cddeb7110b0 | authored sha256: none | verify: pass | published sha256: 7aac92830524e55e0580ed6af3eb8b7dc7a5ce8d23f6ecbfd9ea5b36e920a826 -->
 ---
 subject: Morista Malkin
 type: npc
 global: true
 exclusion: null
-aliases_used: []
+aliases_used:
+- Morista
 first_seen: 74
-last_seen: 76
-chapters: [74, 75, 76]
-n_entries: 2
-n_scenes: 6
+last_seen: 78
+chapters:
+- 74
+- 75
+- 76
+- 78
+n_entries: 3
+n_scenes: 7
 n_moments: 1
-range: ch002-076
+range: ch002-078
 source_kind: delta
 ---
 
@@ -22,6 +27,7 @@ Morista Malkin is a dwarven representative of the Emerald Enclave who attended B
 She is deeply concerned about the spreading fungal outbreak and seeks reports on water, growth, settlements, and sickness. She asks the party to respect the Underdark’s ecosystem and spare those who did not choose the fight. Her allegiance within the Enclave’s interventionist–naturalist dispute remains uncertain [ch 075 / entry; ch 075 / 075.02].
 
 ## History with the Party
+
 - In ch 074, when the runner arrived with news of the corrupted wells, she immediately moved toward him [ch 074 / 074.05].
 
 - In ch 075 she came from questioning the runner and joined the party between Zalthir and Daz. She offered protection for one named fungal crossing, requiring one day of preparation and lasting long enough to cross; it does not stop attacks, cure an existing infection, or protect them from the source if it is present [ch 075 / 075.02; ch 075 / entry].
@@ -29,6 +35,8 @@ She is deeply concerned about the spreading fungal outbreak and seeks reports on
 - She requested reports about water, growth, settlements and sickness, and asked the party to spare those who had not chosen the conflict. The party accepted both offers; her own position in the Enclave’s internal dispute was not established [ch 075 / 075.02].
 - Before departure, Morista explained that the giant lizards awaited the party at the Underdark entrance and were better suited to underground travel [ch 076 / 076.01].
 - The party found saddled giant lizards waiting inside the cave entrance. Rainaldus identified the equipment as Morista’s and said Davra had mentioned a favor being called in [ch 076 / 076.03].
+
+- Tuva reports that some in the Enclave suspected Morista of being an interventionist and wondered what the expedition was sent to do. The party’s restraint in the fungal cavern convinced Tuva to join openly. She chose to stay to learn why Morista backed the mission and to see how the party would treat the Underdark [ch 078 / 078.05].
 
 ## Last Observed State
 Morista last directly speaks during the party’s preparations to leave Gauntlgrym, explaining where its mounts await. At the cave entrance, Rainaldus mentions her equipment; this does not establish her presence there [ch 076 / 076.01; ch 076 / 076.03].

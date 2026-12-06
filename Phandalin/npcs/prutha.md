@@ -1,18 +1,18 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Prutha | range: ch002-057 | draft run: 20261008T044003Z | draft sha256: ebdfe251127dbac70644672286109173b7ff3cc11cf34cf376f80f518dfb4c9d | authored sha256: none | verify: pass | published sha256: d805e0880a266b1481407ac9c08922cfb0dbb5379e10561761558132f5b9316b -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Prutha | range: ch002-064 | draft run: 20261204T232414Z | draft sha256: 1017a8bcac7d92de96bacbbd3232a26aee2fbda228a33f7547611bd00fcbe167 | authored sha256: none | verify: pass | published sha256: 2477f3fe628c67cef7bd58ff6e88d3fd8267c450d5d73cdbf3001b70774b60cf -->
 ---
 subject: Prutha
 type: npc
 global: true
 exclusion: null
-aliases_used: [Prutha]
+aliases_used: []
 first_seen: 43
-last_seen: 50
-chapters: [43, 44, 45, 46, 47, 48, 49, 50]
-n_entries: 8
-n_scenes: 23
-n_moments: 21
-range: 2-57
-source_kind: summary_native_npc_link
+last_seen: 64
+chapters: [43, 44, 45, 46, 47, 48, 49, 50, 64]
+n_entries: 9
+n_scenes: 24
+n_moments: 4
+range: ch002-064
+source_kind: delta
 ---
 
 ## Identity
@@ -46,9 +46,11 @@ Prutha’s conversion was pragmatic and driven by a recognition of power; he con
 - Under the influence of Valphine’s Zone of Truth, Prutha attempted to be evasive about looted items by producing rocks from his pockets and walking out of the spell’s radius; he had discreetly slipped Valphine a 25-gold candelabra and admitted to taking a bathrobe he claimed came from the Falcon. [ch 048 / 048.05]
 - At Icepire Hold, Valphine experienced a divine revelation and named her new order “Lathander’s Searing Light”; she tasked Prutha with building a church and converting other orc tribes in the mountains to Lathander’s cause, with five other orcs joining his mission. [ch 048 / entry; ch 048 / 048.07]
 - Prutha parted ways with the party at Icespire Hold to begin his missionary campaign to convert Vorga’s orcs to Valphine’s version of Lathander worship. [ch 049 / entry; ch 049 / 049.01]
+- Tarbin told a story he had heard from the east about an orc in the hills past Phandalin carrying a bone whistle, burning Talos shrines, and invoking the Drow Bishop’s name. Soma recognized the description as Prutha, and Valphine wanted to hear more about her former companion. [ch 064 / entry; ch 064 / 064.05]
 
 ## Last Observed State
-Prutha is currently absent from the party. He departed from the group at Icespire Hold in Chapter 49 to lead five orc followers in a missionary campaign to convert Vorga’s orcs to Valphine’s specific interpretation of Lathander worship [ch 049 / entry; ch 049 / 049.01]. In Chapter 50, the DM notes that Prutha is no longer with the group and is on this crusade, warning ominously that his actions “will have consequences” [ch 050 / entry; ch 050 / 050.01]. His specific physical condition or location beyond Icespire Hold is not established in the summaries.
+
+Prutha parted ways with the party at Icespire Hold with five orc converts, intending to spread Valphine’s teachings among Vorga’s orcs. Chapter 050 confirms his departure on the mission. The later account of shrine burnings beyond Phandalin comes from Tarbin’s hearsay and Soma’s identification. Status not established in the summaries. [ch 049 / 049.01; ch 050 / 050.01; ch 064 / 064.05]
 
 ## Relationships
 *   **Valphine:** Prutha is her devoted follower. He declared himself a follower of the “Drow Cleric of Lathander” and later affirmed his loyalty to her as the “true prophet” [ch 043 / 043.04; ch 043 / moment; ch 047 / entry]. He acts as her physical guardian, making things safe for the Cleric of Lathander, and discreetly offers her loot, such as a 25-gold candelabra [ch 047 / 047.06; ch 048 / 048.05].
@@ -56,6 +58,8 @@ Prutha is currently absent from the party. He departed from the group at Icespir
 *   **Brewbarry:** Prutha and Brewbarry both took bathrobes from Falcon’s Lodge; Prutha claimed his came from the Falcon to distinguish it from items taken from the Woodland Manse [ch 048 / 048.05].
 *   **Vorga:** Prutha departed to convert the orcs of Vorga’s tribe, who were located at Icespire Hold [ch 049 / 049.01].
 *   **Sun and Stone Clan:** Prutha recognized the banners at Falcon’s Hunting Lodge as belonging to his own family’s clan, performing a dawn-bow to secure safe passage for the party [ch 045 / entry; ch 045 / 045.03].
+
+- **Soma.** Soma recognized Prutha from Tarbin’s account of the orc with the bone whistle. [ch 064 / entry; ch 064 / 064.05]
 
 ## Notable Quotes
 > “Give me money and I let you live.” — Prutha [ch 043 / moment]
@@ -112,6 +116,8 @@ Prutha is currently absent from the party. He departed from the group at Icespir
 - Valphine tasks Prutha with building a church and converting orc tribes; Prutha and five orcs resolve to go on a missionary crusade. [ch 048 / 048.07]
 - Prutha parts ways with the party at Icespire Hold to convert Vorga’s orcs. [ch 049 / 049.01]
 - The DM notes Prutha’s departure on a crusade to convert the orcs “will have consequences.” [ch 050 / 050.01]
+
+- “Soma rolled a 22 on Insight and recognized Prutha.” [ch 064 / 064.05]
 
 ## Secrets
 _(none authored)_

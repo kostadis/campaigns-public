@@ -98,6 +98,41 @@ arcs: [<arc-slug>]
 - [<Title>](../<arc-slug>.md) — <one-line status>
 ```
 
+## Sandbox moves — `docs/arcs/sandboxes/<place-slug>-moves.md`
+
+One GM-owned origin file per sandbox. `moves.py` reads it and never writes it. Design: `gm-assistant/working/arc-tracking/MOVES-DESIGN.md`.
+
+```markdown
+# <Place> — actor moves
+
+## Places
+
+| slug | place | stage |
+|---|---|---|
+| <place-slug> | <Place name> | <stage row it belongs to> |
+
+## Party choices
+
+| slug | choice | status | source |
+|---|---|---|---|
+| rescue-solom | The party goes for Solom | open | — |
+
+## Moves
+
+| id | actor | move | aim | where | trigger | default | present | elsewhere | reacts_to | outcomes | knows | commit | state | tag |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| maerimydra.mother.1 | Mother | Mother's force storms the breach | Break the coalition from behind | <place-slug> | day:3 & after:maerimydra.elanil.1=rally | DDEX316A-208-surprise-visit-from-mother §208.1, §208.30 | As the playbook | — | maerimydra.elanil.1 | derro-beaten · rested | grazzt_strategy#L4 | ask | pending | [OVERLAY import DDEX316A-208-surprise-visit-from-mother] |
+```
+
+- **id**: `<sandbox>.<actor-slug>.<n>`, unique across the campaign and never reused. **actor** is the canonical name; **move** is one sentence.
+- **aim** is required: what the move is really for. **where** is a place slug from `## Places`, or `<sandbox>:<place>` for another sandbox's.
+- **trigger**: `day:<N>`, `after:<id>`, `after:<id>=<token>`, `party:<choice-slug>` or `when:<condition>`, joined by ` & `. No Parts.
+- **default** is `<playbook-stem> §<unit>[, §<unit>]` or `—` for the GM's own invention. A bare `§<unit>` belongs to the last stem before it in the cell. **present** and **elsewhere** say what happens with the party there or not; `elsewhere` stays `—` until ruled.
+- **reacts_to** (move ids, comma-separated), **outcomes** (tokens split by `·`, only on a move that forks; they are this move's own forks, never the token its trigger consumes) and **knows** (`<strategy-stem>#<ledger id>` ledger rows, e.g. `grazzt_strategy#L4`, `velasta_strategy#VL2`) take `—`, `-`, `--` or blank for none.
+- **commit** is `ask` or `committed [GM date]`, and only once `present` and `elsewhere` are both ruled. **state**: `pending`, `fired Ch. N [token] — prose`, `fired offscreen Day N [token] — prose [GM date]`, `held [GM date] — why`, `changed [GM date] — why` or `dead (why)`. A fired state on a move that forks carries one of its `outcomes` as `[token]`. `held` and `changed` always carry the `[GM date]` stamp; a `held` move stays live and is asked again whenever its trigger holds.
+- Write a literal pipe in a cell as `\|`; an unescaped one shifts the cells and `check` reports the row.
+- Strategy docs, arc beats and clocks point here with `→ move <id>` (or `-> move <id>`).
+
 ## Sandbox tables — `docs/arcs/sandboxes/<place-slug>-tables.md`
 
 Roadside tables for the sandbox: random colour, sound, ground and non-fight encounters the GM rolls when the pace needs breaking (GM ruling, 2026-11-14).
@@ -153,7 +188,9 @@ The method: use dates the table or the bible already gave, estimate the rest fro
 > Anchor: <event>, <date> [GM yyyy-mm-dd]
 > Backfill: <from Ch. N on | open clocks only | every chapter> [GM yyyy-mm-dd]
 
-**Today (end of Ch. N):** <date> (±N days)
+**Today (end of Ch. N):** Day <N> = <date> (±N days)
+
+**Party at:** <place slug>
 
 ## Chapters
 
@@ -181,7 +218,8 @@ The method: use dates the table or the bible already gave, estimate the rest fro
 - **How dated**, strongest first. `stated`: the table or the bible gives the date, such as a chapter header (Phandalin's bible stamps `01-02-Tarsakh 1495`, day–tenday–month) or a line like "Deadwinter's Eve". `counted`: days counted from a stated date using time markers in the summary ("the next morning", "three days on the road"). `travel`: estimated from the Travel table. `?`: nothing to go on, so ask. Never let a `travel` estimate quietly become `stated`.
 - **Basis** quotes the summary lines the count rests on. "No time markers" is a valid basis, and the GM's ruling is still needed.
 - **Travel** carries the distances and paces the estimates use (Phandalin's are road 24 mi/day, forest 15, rough 12). Distances come from the module or the map. When an estimate later meets a stated date, check the table against it.
-- **Today** carries a ± range until a stated date pins it. Widen the range as `travel` and `?` rows pile up.
+- **Today** carries a ± range until a stated date pins it. Widen the range as `travel` and `?` rows pile up. `Day <N>` is the campaign day number that `day:<N>` triggers count against.
+- **Party at** is a place slug from the sandbox stage (`<sandbox>:<place>` for another sandbox's): where the party ended the latest chapter. It is ruled with each chapter row, and the `due` command compares each move's `where` with it.
 - **What comes next** lists dated expectations: a clock's `Due`, an NPC's arrival, a festival. Prep reads it as "in motion".
 - **Harptos** (Forgotten Realms): twelve months of 30 days, three tendays each: Hammer, Alturiak, Ches, Tarsakh, Mirtul, Kythorn, Flamerule, Eleasis, Eleint, Marpenoth, Uktar, Nightal. Festival days fall between months and belong to neither: Midwinter (after 30 Hammer; Deadwinter Day in the North), Greengrass (after 30 Tarsakh), Midsummer (after 30 Flamerule), Shieldmeet (after Midsummer, in years divisible by 4), Highharvestide (after 30 Eleint), the Feast of the Moon (after 30 Uktar).
 - **Other systems** (ToEE uses Greyhawk's Common Year, e.g. "Planting 15, 579"): write the month list and festival weeks under the System line the first time the file is made, and have the GM confirm them.

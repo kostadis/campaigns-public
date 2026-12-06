@@ -23,7 +23,7 @@ On an evening before the stream crossing, the Shield Guardian traveling with the
 
 Around the seventh day underground, a clear stream crossed their route, its water carrying pale glowing fish and its air smelling clean for the first time in days. Sigrun immediately went swimming, delighted by the chill water and asking that her granddaughter not be told. Gyrgum tested the temperature, declined to swim, and let his lizard drink. Octavia discovered that she had left her testing tool at the cave, so Glabbagool sampled the stream with a pseudopod. After offering a detailed chemical analysis that bewildered his listeners, he reduced his conclusion to a single word: “clean.”
 
-On the ninth night, Octavia introduced the name Khalessa Draga while stirring the camp pot. Khalessa was a merchant associated with Mantol-Derith’s Zhentarim trading circles, a name heard wherever deals were made. Rainaldus appeared uncomfortable with the disclosure and qualified how much her reputation established about her actual whereabouts. Questions about the massacre brought Octavia back to her insistence that the Black Road was supposed to be safe. The party also confirmed that the Iron Mandate letter should be presented at Mantol-Derith; they had not yet arrived.
+On the ninth night, Octavia introduced the name Khelessa Draga while stirring the camp pot. Khelessa was a merchant associated with Mantol-Derith’s Zhentarim trading circles, a name heard wherever deals were made. Rainaldus appeared uncomfortable with the disclosure and qualified how much her reputation established about her actual whereabouts. Questions about the massacre brought Octavia back to her insistence that the Black Road was supposed to be safe. The party also confirmed that the Iron Mandate letter should be presented at Mantol-Derith; they had not yet arrived.
 
 On the nineteenth day underground, the expedition reached a cavern filled with waist-high pale fungus and thick stalks. Octavia again protested that the obstacle should not be there. Rainaldus reminded her that reality did not always follow the book, while Sigrun and Thorin returned to their shared observations about maps and changing places.
 
@@ -168,7 +168,7 @@ The party considered flying over the roughly sixty-foot fungal field, dashing th
 
 ### Gossip on the Black Road
 #### While camping on the ninth day underground, the party's guides share information about a mysterious trader.
-- Octavia mentions a trader named Khalessa Draga, a merchant known in rooms where deals are done, associated with Zhentarim trading circles in Mantol-Derith.
+- Octavia mentions a trader named Khelessa Draga, a merchant known in rooms where deals are done, associated with Zhentarim trading circles in Mantol-Derith.
 - She introduces the name while stirring the cooking pot and says she had promised to provide it. The DM clarifies that this is the first time the party has heard the name.
 - Rainaldus attempts to quiet Octavia, suggesting the trader’s presence is often more rumor than confirmed reality.
 - His explanation is:
@@ -177,7 +177,7 @@ The party considered flying over the roughly sixty-foot fungal field, dashing th
 
   > “Whether she's there is another question.”
 
-- Although the transcript renders the word as “traitor,” the table explicitly clarifies that Khalessa is a trader in the sense of a merchant.
+- Although the transcript renders the word as “traitor,” the table explicitly clarifies that Khelessa is a trader in the sense of a merchant.
 - The party questions the guides about the safety of the road following the discovery of the massacre earlier in the trip.
 - Octavia insists the Black Road is supposed to be safe, struggling to reconcile the evidence of the slaughtered camp with her expectations.
 - Gyrgum points out the frustration of repeatedly hearing how things should be when the dead bodies demonstrate otherwise.
@@ -240,7 +240,7 @@ A young gnome and Zhentarim trainee serving as a guide to Mantol-Derith. She is 
 
 She loses a pouch on the first morning of the overland journey and finds it on the third, then later discovers that she left a water-testing tool at the cave. She admires the giant lizards’ saddle stitching, recognizes the Shield Guardian’s control amulet, and enthusiastically proposes using the construct to test traps.
 
-Her disclosure of Khalessa Draga’s name makes Rainaldus uncomfortable. Both the slaughtered camp and the fungal cavern challenge her repeated expectation that the Black Road should be safe and predictable.
+Her disclosure of Khelessa Draga’s name makes Rainaldus uncomfortable. Both the slaughtered camp and the fungal cavern challenge her repeated expectation that the Black Road should be safe and predictable.
 
 ### Rainaldus
 A senior Zhentarim guide who is experienced, somewhat cynical, and protective of his trainee Octavia. He manages the group’s passage through checkpoints, reads at every halt, and is gruffly reluctant to ride a lizard rather than walk.
@@ -256,7 +256,7 @@ The Guardian accompanies the party through the Harpers. It carries a chessboard 
 
 Its response to Daz’s first command reveals an overly literal interpretation of “reveal yourself,” leading to an aborted attempt to remove its armor.
 
-### Khalessa Draga
+### Khelessa Draga
 A merchant and trader mentioned by Octavia, known by name in rooms where deals are done. She is associated with Zhentarim trading circles in Mantol-Derith, though Rainaldus implies her actual presence is often uncertain.
 
 Octavia introduces her while preparing the ninth night’s meal. This is the party’s first confirmed introduction to the name, despite an initial suggestion that they might already know it.

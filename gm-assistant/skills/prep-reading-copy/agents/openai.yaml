@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prep Reading Copy"
+  short_description: "Collect session prep into one Markdown reading copy"
+  default_prompt: "Use $prep-reading-copy to gather the relevant session prep and compile one Markdown reading copy."
