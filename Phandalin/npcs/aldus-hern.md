@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Aldus Hern | range: ch002-063 | draft run: 20261121T181833Z | draft sha256: 754be45c6dccf345160c0b63516a55ee2fb387133f45913b543bec7638f37e05 | authored sha256: none | verify: pass | published sha256: db499d2a6317618b61acf65ba1846244f8bbd7274ba8715047fdcfa4eb3695bc -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Aldus Hern | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: e53e3509a9c131eabdb755e713c3ea73fc10227bf017b4a41b6b311f19769dd7 | authored sha256: none | verify: pass | published sha256: e9d9383d2cb7858faa878818e35bd980558b85aa008fbe8a822cc68f9324f1ca -->
 ---
 subject: Aldus Hern
 type: npc
@@ -6,12 +6,12 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 50
-last_seen: 63
-chapters: [50, 52, 54, 57, 58, 60, 61, 63]
+last_seen: 65
+chapters: [50, 52, 54, 57, 58, 60, 61, 63, 65]
 n_entries: 7
-n_scenes: 10
+n_scenes: 11
 n_moments: 3
-range: ch002-063
+range: ch002-065
 source_kind: delta
 ---
 
@@ -47,11 +47,13 @@ He is careful and cautious, often apologizing immediately after delivering blunt
 - Aldus again urged the party to stop delaying and head for Leilon. The GM reported that he and Neverember were handling the aftermath and that he could arrange transport for Aletra's body [ch 061 / 061.01; ch 061 / 061.04].
 - Aldus sent word during the party’s journey that the Eastern Quay was operating normally, its clerk had returned, House Margaster had filed no complaint, and the Lord Protector wanted to know why they had visited [ch 063 / 063.03].
 - The party replied that it had broken into the contract archive and discovered a restriction allowing only someone unsigned with House Margaster to repair the machine. The reply identified Bimbo as ineligible because of his signature; Aldus sent no further message [ch 063 / 063.03].
+- Outside Leilon, officials told the party that Aldus had assured the settlers their protection extended to Leilon. They described his understanding of the arrangement as local mayors governing their towns while the heroes protected the wider area and redistributed treasure. Vukradin said nobody had explained that wider responsibility to him. Valphine verified the decree was genuine [ch 065 / 065.01].
 
 ## Last Observed State
-Aldus’s latest recorded action is a magical message reporting conditions at the Eastern Quay and relaying the Lord Protector’s question. No further reply follows the party’s candid account of the archive break-in [ch 063 / entry; ch 063 / 063.03].
 
-His last direct presence is at the machine warehouse, urging the party toward Leilon. He was subsequently reported to be handling the aftermath with Neverember and able to arrange transport of Aletra’s body; completed transport is not recorded in that account [ch 061 / 061.01; ch 061 / 061.04].
+Aldus was last physically present at the machine warehouse, urging the party to leave for Leilon. His last direct contact was a magical message asking why they had visited the Eastern Quay. Vukradin disclosed the archive break-in and the repair restriction, and Aldus sent no further reply [ch 061 / 061.01; ch 063 / 063.03].
+
+Near Leilon, officials spoke of Aldus’s earlier assurance to the settlers. Status not established in the summaries. [ch 065 / 065.01]
 
 ## Relationships
 **Lord Dagult Neverember:** Aldus serves as the Lord Protector’s steward, scheduler, and financial auditor. He facilitates the Lord Protector’s meetings and ensures that administrative data, such as the economics of Universal Basic Treasure, aligns with Neverember’s intentions [ch 050 / entry; ch 057 / entry; ch 057 / 057.07].
@@ -63,6 +65,8 @@ His last direct presence is at the machine warehouse, urging the party toward Le
 **Brewbarry:** Aldus endured Brewbarry’s heckling regarding the Lord Protector’s beverages and bathrobes during the initial summons, maintaining strained composure throughout [ch 050 / entry; ch 050 / 050.07].
 
 **The party:** He heard their account of a Drow attack and agreed to pass on their explanation for the machine's breakdown. Although he noticed Valphine's resemblance to Aletra, he did not identify them as sisters [ch 060 / 060.07].
+
+- **Leilon’s settlers.** Aldus conveyed the promise of the heroes’ protection. Neverember recruited settlers on the strength of that protection and the prospect of a share in Universal Basic Treasure [ch 065 / 065.01].
 
 ## Notable Quotes
 > “I must say, I am quite the fan” — Aldus [ch 050 / 050.07]
@@ -85,6 +89,8 @@ His last direct presence is at the machine warehouse, urging the party toward Le
 *   “Aldus, he explained, had confirmed that the numbers supported what Neverember already intended to decide” [ch 057 / 057.07]
 
 - “Aldus sends no further message.” [ch 063 / 063.03]
+
+- “Aldus Hern had told the settlers that the heroes’ protection extended to Leilon.” [ch 065 / 065.01]
 
 ## Secrets
 _(none authored)_

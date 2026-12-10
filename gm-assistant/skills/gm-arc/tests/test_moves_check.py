@@ -3,6 +3,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -26,6 +27,9 @@ class CheckBase(unittest.TestCase):
         self._tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self._tmp.cleanup)
         self.root = Path(self._tmp.name)
+        env = mock.patch.dict(os.environ, {"GM_PLAYBOOKS_DIR": str(self.root / "playbooks")})
+        env.start()
+        self.addCleanup(env.stop)
         self.sb = self.root / "docs" / "arcs" / "sandboxes"
         self.sb.mkdir(parents=True)
 
@@ -93,7 +97,7 @@ class CheckTests(CheckBase):
 
     def test_default_cite_must_resolve(self):
         stem = "DDEX316A-208-surprise-visit-from-mother"
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True)
         (pb / f"{stem}.source.json").write_text(json.dumps({"units": [{"id": "208.1"}]}))
         self.moves_file(rows=[move_row(default=f"{stem} §208.1")])
@@ -231,7 +235,7 @@ class DraftTests(CheckBase):
         self.assertEqual(sorted(c.moves), ["m.a.1", "m.b.1"])
 
     def test_coverage_counts_draft_defaults(self):
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True)
         (pb / "pb.md").write_text(
             "## Running order\n\n### 1. Step one [§208.5]\n\nx\n\n## Easy to miss\n", encoding="utf-8")
@@ -243,7 +247,7 @@ class DraftTests(CheckBase):
 
     def test_cli_draft_flag_writes_nothing(self):
         self.moves_file(rows=[move_row(id="m.a.1")])
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True)
         (pb / "pb.md").write_text("## Running order\n\n### 1. S [§208.5]\n\nx\n", encoding="utf-8")
         d = self.draft(rows=[move_row(id="m.a.1", where="nowhere", default="pb §208.5")])

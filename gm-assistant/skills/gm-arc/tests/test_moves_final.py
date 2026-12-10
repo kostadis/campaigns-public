@@ -24,7 +24,7 @@ def run_cli(*argv):
 
 class CitedUnitsTests(CheckBase):
     def playbook(self, units=("208.31",)):
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True, exist_ok=True)
         (pb / f"{STEM}.source.json").write_text(json.dumps({"units": [{"id": u} for u in units]}))
         return pb
@@ -188,7 +188,7 @@ class DraftReadTests(CheckBase):
         self.assertTrue(any("dir.md: cannot read (" in e for e in errs), errs)
 
     def test_coverage_missing_draft(self):
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True)
         (pb / "pb.md").write_text("## Running order\n\n### 1. S [§1.1]\n", encoding="utf-8")
         missing = str(self.root / "nope-moves.md")

@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Dagult Neverember | range: ch002-063 | draft run: 20261121T181833Z | draft sha256: f1579c8486008f7a9a871b15e05c009dbd219cb55fcb1cf0feb2a229c4a11820 | authored sha256: none | verify: pass | published sha256: 87faf4c5ed865dc955ddd0c7ed771742d48a8a7c9b4c89f66f6510d1d4347c4b -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Dagult Neverember | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: b1fa1705e4c4a0d45801fd01df7ab132bffb1581f3f974ecc13184fd82b4a72a | authored sha256: none | verify: pass | published sha256: 6c614f70363d79e3aa6177345ca3216ab9d8a345599de9b280947771758a803f -->
 ---
 subject: Dagult Neverember
 type: npc
@@ -6,12 +6,12 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 2
-last_seen: 63
-chapters: [2, 4, 6, 8, 16, 17, 19, 27, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 61, 63]
+last_seen: 65
+chapters: [2, 4, 6, 8, 16, 17, 19, 27, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 61, 63, 65]
 n_entries: 11
-n_scenes: 44
+n_scenes: 45
 n_moments: 9
-range: ch002-063
+range: ch002-065
 source_kind: delta
 ---
 
@@ -81,14 +81,14 @@ Neverember is pragmatic, fiscally oriented, and focused on maintaining control o
 
 - In discussion of the Margaster threat, the GM described Neverember as governing a city battered by two wars, balancing powerful constituencies and paying adventurers to address problems his armies would normally handle. The party's belief that he was a puppet remained unsupported. Later, the GM reported that Neverember and Aldus were handling the warehouse aftermath [ch 061 / 061.02; ch 061 / 061.04].
 - Aldus relayed that the Eastern Quay was operating normally, its clerk had returned, House Margaster had filed no complaint, and the Lord Protector wanted to know why the party had visited. The party replied that it had broken into the contract archive and learned that only someone without a House Margaster contract could repair the machine. Aldus sent no further message. [ch 063 / 063.03]
+- Outside Leilon, Merrygold Brightshine recognized Bishop Valphine and reported that Neverember’s people had told the settlers to expect the heroes of Cryovain and the great barbarian. The prospect of protection and a share in Universal Basic Treasure had helped draw settlers to the rebuilding effort. [ch 065 / 065.01]
+- Grizzelda Copperwraught showed Vukradin the boundaries on a map. The officials explained Aldus Hern’s understanding of the arrangement: local mayors would run their towns, while the party would protect the wider area and redistribute treasure. Valphine verified the decree was genuine. Vukradin said no one had told him the assignment extended that far, and Soma questioned whether the party had signed it. [ch 065 / 065.01]
 
 ## Last Observed State
 
-The latest report comes through Aldus, who conveys the Lord Protector’s question about the party’s Eastern Quay visit; Neverember does not appear directly in that scene. [ch 063 / 063.03]
+Neverember was spoken of outside Leilon. His recruitment promises had reached the settlers, and local officials expected the party to protect the area. The party’s latest direct contact with him was at his estate, where he granted Marrow and Sons temporary harbor relief and instructed Aldus to draft a Commission introduction. Aldus later relayed his question about the party’s Eastern Quay visit. [ch 058 / 058.01; ch 063 / 063.03; ch 065 / 065.01]
 
-His most recent direct encounter is the continuation of dinner, when he orders a Commission introduction and grants Marrow and Sons temporary harbor relief. [ch 058 / 058.01]
-
-
+Status not established in the summaries. [ch 065 / 065.01]
 
 ## Relationships
 *   **The Party:** Neverember hires them as contractors, allowing them to keep found treasure [ch 002 / entry]. He follows their economic and cultural impact with interest [ch 050 / entry]. He views Valphine as a potential ally for "direct action" and praised her patriotic approach to the manifold issue [ch 052 / 052.03; ch 057 / 057.07]. He appointed Vukradin mayor to counter Waterdeep’s influence and tasked him with "big picture" governance [ch 057 / 057.07]. He was visibly annoyed by the party’s poor hygiene and Brewbarry’s destructive dining habits [ch 057 / 057.07].
@@ -144,6 +144,9 @@ His most recent direct encounter is the continuation of dinner, when he orders a
 
 > “Eastern Quay, open as usual. Clerk back at his desk. Margaster files no complaint about its clerk. Lord Protector asks why you went.” — Aldus [ch 063 / 063.03]
 
+> “Where's our signature on it?”
+> — Soma [ch 065 / 065.01]
+
 ## Arc-Score Candidates
 *   "Lord Neverember would be appalled" [ch 008 / 008.12]
 *   "Lord Neverember would treat it as an attack on his authority and send troops" [ch 019 / 019.07]
@@ -151,6 +154,8 @@ His most recent direct encounter is the continuation of dinner, when he orders a
 *   "The Lord Protector has an interest in Neverwinter’s cultural future, and separately an interest in the economic questions recently raised by the Candlekeep report regarding adventuring parties and the circulation of wealth." — Aldus [ch 050 / 050.07]
 
 - “Eastern Quay, open as usual. Clerk back at his desk. Margaster files no complaint about its clerk. Lord Protector asks why you went.” [ch 063 / 063.03]
+
+- “Neverember had recruited people for the rebuilding effort on the strength of both protection and Universal Basic Treasure.” [ch 065 / 065.01]
 
 ## Secrets
 _(none authored)_

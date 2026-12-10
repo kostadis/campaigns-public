@@ -13,7 +13,7 @@ because the prep didn't mention it.
 paragraph the GM missed: Bruenor's Plan read-aloud (OotA 339), the speech that names
 the Zhentarim, Mantol-Derith, Ghazrim DuLoc and the map to Gravenhollow. A prep is built
 from the overlays; a paragraph the overlays never touched is invisible in it. First
-playbook: `out-of-the-abyss/notes/module_playbooks/OotA-339-events-in-gauntlgrym.md`.*
+playbook: `~/src/homebrew-private/playbooks/OotA/OotA-339-events-in-gauntlgrym.md`.*
 
 *Why the intent section (GM, 2026-11-03): a running order says what to do, but not what
 the chapter was for, so the GM can't tell which parts carry the design and which can bend.
@@ -73,11 +73,23 @@ silently.
 
 ```bash
 P=<workspace>/gm-assistant/skills/gm-module-playbook/module_source.py
-OUT=notes/module_playbooks/<source>-<firstid>-<slug>
+PB=~/src/homebrew-private/playbooks/<SOURCE>      # one folder per module; mkdir -p it
+OUT=$PB/<source>-<firstid>-<slug>
 python3 $P extract --source <SOURCE> <id> [<id> ...] --campaign-dir . -o $OUT.source.json
 ```
 
-Run it from the campaign directory. It finds the module JSON in the campaign's 5etools
+**Playbooks live outside every campaign**, in the private `homebrew-private` repo, one folder
+per module (`playbooks/PaBTSO/`, `playbooks/OotA/`, …). A playbook is module-only, so one
+copy serves every campaign that runs that module. Before extracting, look in `$PB` for an
+existing playbook of the same section: update it instead of writing a second one.
+
+**Campaigns read playbooks through the 5etools MCP**: `list_playbooks`, `get_playbook`
+(playbook, take, source or context, paged) and `search_playbooks`. Each campaign sees only
+the modules listed under `playbooks:` in its `config/refs.yaml`; a new module's folder must
+be added there (quote a numeric name) before the campaign can read it, and the 5etools
+server restarted. Read a playbook in a campaign session through these tools, not by path.
+
+Run it from a campaign directory that has the module in its 5etools runtime. It finds the module JSON in the campaign's 5etools
 runtime (`~/.5etools-mcp-runtime/<campaign>/`); pass `--file <adventure.json>` to override.
 It reads the raw JSON, so nothing is truncated (the MCP's `get_section` cuts at 10,000
 characters) and read-aloud boxes, sidebars and tables stay separate units. It writes
@@ -210,6 +222,7 @@ The GM rules on all of it.*
 ## Keeping them moving  signposts, pressure, who to put in front of a stuck party
 ## The clock, made concrete  a proposed GM-side timeline for events the book leaves untimed
 ## The leads            which leads are fragile, and a backup route to each answer
+## Single-roll gates    every lead, door, exit or reveal that rests on one roll, and a way around each
 ## The big scene        how to stage the climax (positions, who acts when, how to keep it readable)
 ## The companions       what the expedition NPCs do here
 ## Answers to the open questions  one proposal per open question, each for the GM to rule
@@ -226,6 +239,19 @@ Rules for the take:
 - **No campaign.** Still module-only; how the campaign differs is step 8.
 - **Every proposal is the GM's to accept.** Present the take as options with reasons,
   never as rulings, and never apply any of it to prep or canon.
+- **No single-roll gates.** List every place where one failed roll, with nothing the
+  players can do about it, blocks a lead, a door, an exit or a reveal the chapter needs,
+  or causes a heavy cost they couldn't see coming. Cite the unit and the check as printed.
+  For each, propose a way around it: another clue or NPC, a spell or item, a slower or
+  costlier route, or a failure that still moves forward (the party gets through, but
+  something worse happens). A roll the book already backs with another route is not a
+  gate; name the route instead. Each proposal is tagged `[INVENTED]`, or starts with
+  **Change:** when it alters the book.
+
+*Why (GM, 2026-12-07): "anything that depends on a single die roll that the players have no
+way to work around is not fun." The chapter 5–8 rulings on PaBTSO already fixed several:
+the trip home through B1 no longer needs the Arcana check, and the gravel method is learned
+by more than one route.*
 
 Check it: `python3 $P check $OUT.source.json $OUT.gm-take.md --advice --context …`
 (citations valid, quotes verbatim, no untagged DC). Then give it to the GM.
@@ -235,24 +261,55 @@ to run it. A Gemini summary that did give that intuition also mixed in invented
 instructions with no way to tell them apart. The take gives the intuition and keeps the
 seams visible.*
 
+### 7b. Optional: a table copy
+
+When the GM wants to run a chapter from one page. `/gm-table-copy` (its `chapter` mode)
+builds a standalone HTML file: the chapter's playbooks in running order, and under each
+line a closed **From the book** fold with the module units it cites, word for word
+(read-aloud already in a quote box is not repeated). Open all / Close all, a contents
+panel, fold state remembered across reloads, and print keeps only the open folds. It opens
+in any browser, offline; no server. Needs markdown-it-py
+(`~/.venv/bin/python -m pip install markdown-it-py`).
+
+```bash
+T=<workspace>/gm-assistant/skills/gm-table-copy/table_copy.py
+~/.venv/bin/python $T chapter --title "Chapter 7: Rifts in Reality" $PB/<pb1>.md $PB/<pb2>.md … \
+    -o $PB/<SOURCE>-ch<N>-<slug>.table.html
+```
+
+The `.table.html` sits beside the playbooks in homebrew-private. It is a replica: after a
+playbook changes (a step 6 fix, a re-extract), rebuild it; never edit it. It can also be
+published as an artifact when the GM wants a link.
+
+*Why (GM, 2026-12-07): "I want the chapter … to have the module sections in line … to be
+able to open or close that part", and "something I can load in an html browser, not just a
+cloud artifact."*
+
 ### 8. Optional: compare with the prep
 
 Only if the GM asks, and only after step 6. Read tonight's prep and list, per beat, where
 the prep differs from the module: changed, dropped, or added. List them; don't resolve them.
 A module paragraph the prep never mentions is the finding that matters most. Write this in
-a separate file (`$OUT.vs-prep.md`), so the playbook itself stays overlay-free.
+a separate file in the **campaign**, `<campaign>/notes/module_vs_prep/<stem>.vs-prep.md`,
+because it is the one output tied to a campaign; the playbook itself stays overlay-free.
 
 ### 9. Corpus
 
-`notes/module_playbooks/` holds published module text, which stays outside the palace. The
-first time the folder is created, run `/corpus-gaps` and recommend the GM rule the folder
-out (published modules are reached through the 5etools MCP). The GM rules; you don't.
+Playbooks hold published module text and live in `homebrew-private`, outside every
+campaign and so outside every palace (published modules are reached through the 5etools
+MCP). Nothing to rule. Only a `module_vs_prep/` folder lives in a campaign; the first time
+one is created, run `/corpus-gaps` so the GM rules on it.
+
+*Why (GM, 2026-12-07): "the module playbooks are not tied to a campaign, they should be in
+homebrew-private/playbooks." All 473 files moved there from six campaigns that day.*
 
 ## Output
 
-- `notes/module_playbooks/<source>-<id>-<slug>.md`: the playbook (origin, checked).
+- `~/src/homebrew-private/playbooks/<SOURCE>/<source>-<id>-<slug>.md`: the playbook (origin, checked).
 - `….source.json` and `….source.md`: the extracted module text (replicas, re-extract to update).
 - `….gm-take.md`: only when step 7 runs (advice, checked with `--advice`).
-- `….vs-prep.md`: only when step 8 runs.
+- `<SOURCE>-ch<N>-<slug>.table.html`: only when step 7b runs (`gm-table-copy/table_copy.py chapter`; a replica of the playbooks; rebuild, never edit).
+- `<campaign>/notes/module_vs_prep/<stem>.vs-prep.md`: only when step 8 runs.
 
-Commit only when the user asks, one campaign per commit.
+Commit only when the user asks: playbooks to `homebrew-private`, a vs-prep file to its
+campaign (one campaign per commit).

@@ -1,79 +1,33 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Glabbagool | range: ch002-078 | draft run: 20261129T024601Z | draft sha256: 7e75f2b57967832eafb96914acde3de8f3139f54d9e9213282a93adafd674287 | authored sha256: none | verify: pass | published sha256: 4cd14fb6d0336eea71619e1f94ed5bf91c85191cf51443338ef2eb8c033b6e08 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Glabbagool | range: ch002-080 | draft run: 20261209T004417Z | draft sha256: db318ebebd2173492e99d8e9ba348eb0d123e2c9e3370459c474b60a651f51ef | authored sha256: none | verify: pass | published sha256: 7d4ebd5f2a4111d1ef71f3449ca28b4dd74611d46693f5485eaeeb1daca85a2c -->
 ---
 subject: Glabbagool
 type: npc
 global: true
 exclusion: null
-aliases_used:
-- Glabbagool
+aliases_used: []
 first_seen: 34
-last_seen: 78
-chapters:
-- 34
-- 35
-- 36
-- 37
-- 38
-- 39
-- 40
-- 41
-- 42
-- 43
-- 44
-- 46
-- 47
-- 48
-- 49
-- 50
-- 51
-- 53
-- 54
-- 55
-- 56
-- 57
-- 58
-- 59
-- 60
-- 61
-- 62
-- 64
-- 65
-- 67
-- 68
-- 69
-- 71
-- 72
-- 73
-- 74
-- 75
-- 76
-- 77
-- 78
-n_entries: 38
-n_scenes: 115
-n_moments: 33
-range: ch002-078
+last_seen: 80
+chapters: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 64, 65, 67, 68, 69, 71, 72, 73, 74, 75, 76, 77, 78, 80]
+n_entries: 39
+n_scenes: 117
+n_moments: 27
+range: ch002-080
 source_kind: delta
 ---
 
 ## Identity
 
-- Glabbagool is an intelligent grey ooze and party companion, formerly a gelatinous cube that unexpectedly gained thought, sight, and speech; the cause was unknown to him [ch 034 / 034.03; ch 076 / entry].
-- During the Pudding King battle, they swapped bodies. Glabbagool retained the King’s ooze body, while his former cube body dissolved with the defeated King [ch 047 / 047.06; ch 047 / 047.08].
-- His googly eyes are deliberate affectations intended to make others friendlier toward him. He can manifest multiple pseudo-eyes and control his viscosity [ch 054 / 054.06; ch 056 / entry; ch 047 / 047.10].
-- He became an eighth-level sidekick bonded to Zalthir at the Whispering Dome. His demonstrated abilities include Shadow Step, flurries of blows, acidic shadow-ki, and Corrosive Embrace against targets grappled or restrained by Zalthir [ch 059 / 059.06].
-- He can taste and chemically analyze substances, but cannot reassemble their constituents. His stream assessment demonstrates this ability beyond food [ch 074 / 074.06; ch 076 / 076.06].
-- King Bruenor’s absorbed Ioun Stone grants him +1 AC. For the prophecy’s count of four, he is counted together with Zalthir [ch 076 / 076.01].
+- Glabbagool is a sentient grey ooze, a full member of the Ember Vanguard, and Zalthir’s Shadow Apprentice. He first gained thought, sight, and speech as a ten-foot gelatinous cube. He could describe the change but could not explain its cause. [ch 034 / entry; ch 035 / 035.04; ch 075 / entry; ch 080 / entry]
+- Glabbagool and the Pudding King exchanged bodies when Zalthir dragged the King through him. The King died in Glabbagool’s original cube body, which dissolved. Glabbagool continued in the King’s grey ooze body. The smaller, nonspeaking cube he once left behind out of loneliness was his offspring. [ch 035 / 035.04; ch 047 / 047.05; ch 047 / 047.06; ch 047 / 047.08; ch 047 / 047.10]
+- He controls his viscosity and shapes pseudopods into eyes. He adopted the googly eyes because people found him friendlier that way. He communicates telepathically at close range and can identify the constituents of substances he tastes, including food and water. [ch 047 / 047.10; ch 054 / 054.06; ch 056 / entry; ch 074 / 074.01; ch 074 / 074.06; ch 076 / 076.06]
+- His trial at the Whispering Dome established him as Zalthir’s eighth-level sidekick. He can Shadow Step between dim or dark locations, deliver a flurry of blows, and use Corrosive Embrace against a foe Zalthir grapples or restrains. Alaundo’s prophecy counts the pair together. [ch 059 / 059.06; ch 076 / 076.01]
 
 ## Personality and Motivations
 
-- **Seeks friendship and belonging.** He wanted friends rather than material payment and delighted in the prospect of useful work and a role in society [ch 038 / 038.01; ch 038 / 038.02].
-- **Loyal and protective.** He rejected the hostile oozes’ invitation, promised to resist attempts to hurt his friends, and guarded the unconscious Zalthir [ch 038 / 038.04; ch 046 / 046.08; ch 064 / 064.04].
-- **Earnest, curious, and talkative.** His questions concern unfamiliar creatures, social customs, and his own progress; even learning silence prompted questions about whether he was doing it correctly [ch 041 / 041.03; ch 050 / 050.01; ch 060 / moment].
-- **Committed to monk training.** He persistently sought Zalthir’s instruction, treated prisoner-watching as pre-monk practice, and completed the Whispering Dome contemplation [ch 055 / entry; ch 056 / 056.04; ch 059 / 059.06].
-- **Enjoys cheese and detailed analysis.** Rothé cheese drew his enthusiastic attention during negotiations; his chemical critique surprised Eravien. At the stream, he simplified an elaborate analysis when his listeners could not follow it [ch 074 / 074.01; ch 074 / 074.06; ch 076 / 076.06].
-- **Takes responsibility seriously.** Guarding the spy and safeguarding a High Tower key visibly mattered to him [ch 054 / 054.05; ch 065 / 065.03].
-- Zalthir’s invented rivet-naming assignment immediately alarms him: he protests that he was never told about it [ch 077 / 077.06; ch 077 / moment].
+- **Friendship and useful work.** Asked what he wanted as payment, Glabbagool chose friends. After clearing a passage for the deep gnomes, he imagined the pleasure of getting up each morning to find people waiting for his help. At Mantol-Derith, remembering the gnomes who knew him as a cube helped him decide whose appeal to support. [ch 038 / 038.01; ch 038 / 038.02; ch 080 / 080.02]
+- **Loyalty.** He wanted to meet another speaking ooze, yet declined the gathered oozes’ invitation when he sensed something wrong. When A'lai felled Zalthir, Glabbagool settled over his mentor to protect him. [ch 038 / 038.03; ch 038 / 038.04; ch 064 / 064.04]
+- **Earnest practice.** Glabbagool took guarding a prisoner seriously once Zalthir called it pre-monk training. Even after learning silence, he wanted feedback on whether his silence was too loud. He recognizes something familiar in Zalthir’s technique: as a cube, he already knew how to move unseen and surprise prey. [ch 056 / 056.04; ch 060 / moment; ch 080 / entry]
+- **Curiosity and appetite.** His first wheel of cheese prompted a question about dairy. By Gauntlgrym he could savor Rothé cheese on the tip of a pseudopod and explain its flavor in chemical detail to Lord Eravien. [ch 055 / 055.04; ch 074 / 074.02; ch 074 / 074.06]
 
 ## History with the Party
 
@@ -266,10 +220,13 @@ source_kind: delta
 - Rode in Zalthir’s armor during the roper encounter and called himself Armored Glabbagool [ch 078 / 078.03].
 - Tuva called him gorgeous and said she had worried that he would give her away after he noticed the water [ch 078 / 078.05].
 - Described the sound of the stone within him and demonstrated for Octavia that he could break bread down and identify ingredients [ch 078 / 078.06].
+- At Mantol-Derith, Tork Mossbuckle’s eyes widened at the sight of Glabbagool, and Nibbet Shalecrumb recognized the heroes of Blingdenstone. When the party weighed helping the deep gnomes against pressing on to Ghazrim, Glabbagool spoke for the gnomes who remembered him from his cube days. The party went to the besieged enclave. [ch 080 / 080.02]
+- Glabbagool conceded Gyrgum’s point that a cube is a kind of ooze. He explained that his cube body could clean the sides and ceiling of a corridor in one pass and that Zalthir’s stealth reminded him of his own experience taking prey by surprise. When Gyrgum questioned how an ooze could punch, Glabbagool raised all four pseudopods, then held still in a monk pose. [ch 080 / entry; ch 080 / 080.02]
+- During the lull outside the enclave doors, Zalthir asked Glabbagool to taste for enemies. The check revealed nothing before concealed Duergar attacked from the stalls. Glabbagool rode on Zalthir during Daz’s sculpted Fireball, and the GM counted them as one creature for the spell. [ch 080 / 080.04]
 
 ## Last Observed State
 
-At the foot of the Mantol-Derith entrance rift with the expedition. He described the stone’s quiet, happy internal sound to Octavia [ch 078 / 078.06].
+Glabbagool was riding on Zalthir outside the deep gnome enclave in Mantol-Derith when Daz shaped his Fireball around them. The remaining attackers fell, and a gnome opened the battered doors from inside. Yantha Coaxrock’s rescue was still outstanding elsewhere in the market. [ch 080 / 080.04]
 
 He has absorbed Bruenor’s Ioun Stone for +1 AC. The option to grant Zalthir +1 AC while defending instead of attacking remains provisional and uses Glabbagool’s own focus points to switch roles [ch 076 / 076.01].
 
@@ -277,17 +234,14 @@ The drow spy is now in dwarven custody at Gauntlgrym. Continued custody of the H
 
 ## Relationships
 
-- **Zalthir:** Mentor and bonded combat partner. Glabbagool completed his apprenticeship trial, fights through their grapple-and-acid combination, and protected Zalthir when he fell unconscious. The new defensive ruling extends this partnership, provisionally [ch 059 / 059.06; ch 062 / 062.06; ch 064 / 064.04; ch 076 / 076.01]. At camp, Zalthir invents a rivet-naming assignment that Glabbagool worries he has failed [ch 077 / moment].
-- **Thorin:** Invited him into the expedition, nicknamed him Roomba, and publicly defended his rights in Waterdeep [ch 034 / 034.03; ch 039 / 039.02; ch 055 / 055.08].
-- **Gyrgum:** Gave him the lucky foot, assigned him secretarial duties, and prompted public recognition of sentient oozes at the Gauntlgrym feast [ch 034 / 034.03; ch 061 / 061.01; ch 073 / 073.06].
-- **Daz:** Received Glabbagool’s earnest encouragement after poor combat performance and later positioned a Fireball to spare him [ch 044 / moment; ch 051 / 051.04].
-- **King Bruenor:** Promised him a place of honor and personally supplied the Ioun Stone that Glabbagool absorbed [ch 074 / 074.01; ch 076 / 076.01].
-- **Lord Eravien Haund:** Used special food, including cheese, to attract the party’s attention; Glabbagool’s sophisticated critique surprised him [ch 074 / 074.06; ch 076 / 076.01].
-- **Jimjar / Callarduran Smoothhands:** Jimjar’s bone briefly enabled Glabbagool to calm the ooze horde. Glabbagool retained no ongoing link; Khell-Vire later identified the bone as a divine marker [ch 048 / 048.05; ch 072 / 072.06].
-- **Spanner and the Modrons:** Studied his movement and symmetry. His carefully restrained grapple produced Dust of Mechanus without killing the volunteer Modron [ch 072 / 072.04].
-- **The drow spy:** Former prisoner under his supervision, whom he described as a friend despite her attacks and protests. She has since been left with Gauntlgrym’s dwarves [ch 056 / 056.04; ch 076 / 076.03].
-- **Pudding King:** Enemy whose body Glabbagool acquired during their unexplained swap [ch 047 / 047.06; ch 047 / 047.10].
-- **Octavia:** Glabbagool watches her examine Zalthir’s gauntlet with four eye stalks [ch 077 / 077.06].
+- **Zalthir** is his mentor and bonded combat partner. Zalthir defended his intelligence at Candlekeep, holds opponents for his Corrosive Embrace, and trusts his senses enough to ask him to check for hidden enemies. Glabbagool credits Zalthir’s silent approach and surprise strikes with helping him recognize his own calling. [ch 056 / 056.05; ch 059 / 059.06; ch 062 / 062.06; ch 080 / entry; ch 080 / 080.04]
+- **Thorin and Dawnbringer** defended his rights when a Waterdeep guard demanded to inspect his bag. Thorin had invited him into the expedition and later made sure he had a scholar’s question of his own at Candlekeep. [ch 034 / 034.03; ch 054 / 054.05; ch 055 / 055.08]
+- **Gyrgum** welcomed him with a lucky foot and later prompted the Gauntlgrym veterans to include sentient oozes in their tribute. **Daz** received Glabbagool’s encouragement after a poor fight and took care to spare him when casting Fireball. [ch 034 / 034.03; ch 044 / moment; ch 051 / 051.04; ch 073 / 073.06; ch 080 / 080.04]
+- **The deep gnomes of Blingdenstone** initially feared him during the infestation. His rubble-clearing drew an offer of mining work, and with Jimjar’s bone die he calmed the ooze horde. That telepathic link ended when the oozes dispersed. Brother Khell-Vire later identified Jimjar as Callarduran Smoothhands. [ch 035 / 035.04; ch 038 / 038.02; ch 048 / 048.05; ch 072 / 072.06]
+- **Spanner and the Modrons** studied his movements with Zalthir. Glabbagool restrained his acid while grappling a volunteer, allowing Spanner to collect Dust of Mechanus from its faceplate without killing it. [ch 072 / 072.04]
+- **King Bruenor** offered him a place of honor and personally gave him the Ioun Stone. **Lord Eravien Haund** served him cheese and received a more precise account of its flavor than he had expected from an ooze. [ch 074 / 074.01; ch 074 / 074.06; ch 076 / 076.01]
+- **The House T'sarran spy** was his former prisoner. Glabbagool described their conversations and his attempts to teach her meditation as friendship. The party later left her with the dwarves of Gauntlgrym. [ch 056 / 056.04; ch 076 / 076.03]
+- **Octavia** asked about the sound of the stone inside him and gave him sourdough to analyze. **Tuva Proudlager** recalled worrying that his detection of a watery smell would reveal her presence. Calling him gorgeous delighted him. [ch 078 / 078.05; ch 078 / 078.06]
 
 ## Notable Quotes
 > "Well, hello, hello, hello." — Glabbagool [ch 034 / 034.03]
@@ -448,23 +402,20 @@ The drow spy is now in dwarven custody at Gauntlgrym. Continued custody of the H
 
 > "With cheese?" — Glabbagool [ch 074 / moment]
 
-— King Bruenor [ch 076 / moment]
-
-— Gyrgum [ch 076 / moment]
-
-— Zalthir [ch 076 / moment]
-
-— Glabbagool [ch 076 / 076.06]
+> “Does it taste like there are enemies around?” — Zalthir [ch 080 / 080.04]
 
 ## Arc-Score Candidates
 
 - “The party insists that any employer negotiate directly with Glabbagool because he is his own person, not someone they hire out.” [ch 038 / 038.02]
+- “Glabbagool briefly connects with the entire ooze horde telepathically, telling them to calm down, leading the mass of jellies and puddings to slither away into the stonework.” [ch 048 / 048.05]
 - “Glabbagool becomes an eighth-level sidekick bonded to Zalthir.” [ch 059 / 059.06]
 - “Glabbagool remains on top of the fallen Zalthir, able to guard and stabilize him.” [ch 064 / 064.04]
 - “Glabbagool successfully grapples the volunteer while restraining his acid.” [ch 072 / 072.04]
 - “King Bruenor presents Glabbagool with a magical Ioun Stone, which the ooze promptly absorbs, acknowledging the ooze’s role in the prophecy of the Anvil.” [ch 076 / 076.01]
 - “Glabbagool uses his unique physiology to analyze the water, delivering a lengthy chemical breakdown before simply concluding it is clean.” [ch 076 / 076.06]
 - “Zalthir invents an assignment, and Glabbagool immediately worries about failing it.” [ch 077 / moment]
+- “Glabbagool favored helping people who remembered him as a gelatinous cube.” [ch 080 / 080.02]
+- “When Gyrgum questioned an ooze’s capacity for hitting things, all four pseudopods went up.” [ch 080 / 080.02]
 
 ## Secrets
 _(none authored)_

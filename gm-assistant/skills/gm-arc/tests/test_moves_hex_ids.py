@@ -20,7 +20,7 @@ STEM = "OotA-34e-mantol-derith"
 
 class HexUnitIdTests(CheckBase):
     def playbook(self, units=("34e.16", "34e.29", "0a9.3")):
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True, exist_ok=True)
         (pb / f"{STEM}.source.json").write_text(json.dumps({"units": [{"id": u} for u in units]}))
         return pb

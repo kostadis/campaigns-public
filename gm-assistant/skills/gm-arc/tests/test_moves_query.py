@@ -148,7 +148,7 @@ No ids.
 
 class CoverageTests(QueryBase):
     def write_pb(self, text=PLAYBOOK):
-        d = self.root / "notes" / "module_playbooks"
+        d = self.root / "playbooks"
         d.mkdir(parents=True, exist_ok=True)
         (d / "pb.md").write_text(text, encoding="utf-8")
 
@@ -166,9 +166,26 @@ class CoverageTests(QueryBase):
                        move_row(id="x.a.2", default="bare §208.31")])
         self.assertIn(("2. Hold: stuff", ["208.31", "208.37"]), moves.coverage(c, "pb"))
 
+    def test_found_in_a_module_folder(self):
+        d = self.root / "playbooks" / "MOD"
+        d.mkdir(parents=True)
+        (d / "pb.md").write_text(PLAYBOOK, encoding="utf-8")
+        c = self.load([move_row(default="see pb §208.31")])
+        self.assertEqual(len(moves.coverage(c, "pb")), 3)
+
+    def test_same_stem_in_two_module_folders_is_refused(self):
+        for mod in ("A", "B"):
+            d = self.root / "playbooks" / mod
+            d.mkdir(parents=True)
+            (d / "pb.md").write_text(PLAYBOOK, encoding="utf-8")
+        self.load([move_row(default="see pb §208.31")])
+        rc, _, err = self.run_cli("coverage", "pb")
+        self.assertEqual(rc, 2)
+        self.assertIn("ambiguous playbook pb.md", err)
+
     def test_non_utf8_playbook(self):
         self.write_pb()
-        (self.root / "notes" / "module_playbooks" / "pb.md").write_bytes(b"\xff\xfe\xff")
+        (self.root / "playbooks" / "pb.md").write_bytes(b"\xff\xfe\xff")
         rc, _, err = self.run_cli("coverage", "pb")
         self.assertEqual(rc, 2)
         self.assertIn("(not UTF-8)", err)

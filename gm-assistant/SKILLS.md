@@ -62,6 +62,16 @@ Output is the Kostadis name+tic+anchor pattern (Eden "Gleeful" Gleeson + manserv
 
 ---
 
+#### `gm-map-art` — photoreal mood art from a battle map
+
+Turns a campaign's player battle map (PNG) into photorealistic overhead mood art with codex-cli image generation. Mood art only: no grid, layout approximate, never for tactical play.
+
+**Triggers:** "photoreal version of the map" • "make map art" • "render the {location} map" • `/gm-map-art [map-png ...]`
+
+**Use when:** You want an evocative picture of a place to show the players, not a map to fight on.
+
+---
+
 ### At-the-table cluster
 
 #### `gm-improv` — mid-session escape hatch
@@ -81,6 +91,16 @@ Three verbatim lines + one tic + one thing the NPC would never say + one physica
 **Triggers:** "voice {NPC} for me" • "I'm about to play {NPC}" • "what does {NPC} sound like" • `/gm-npc-voice`
 
 **Use when:** You're about to play an NPC in 30 seconds and need their voice in your ear.
+
+---
+
+#### `gm-roll-gates` — no single-roll gates
+
+Finds places where one failed die roll the players can't work around blocks a lead, door, exit or reveal, or springs a heavy cost they couldn't see coming, and proposes a way around each. Live mode gives three ways forward in 20 seconds of reading; prep mode scans a document and lists every gate for the GM to rule. Carries the GM's precedents (a way to learn is enough; every dangerous creature needs an echo; failure is real, character death is not).
+
+**Triggers:** "they failed the roll" • "we're stuck on a check" • "is anything here hanging on one roll" • "check this for roll gates" • `/gm-roll-gates`
+
+**Use when:** A check just failed at the table and the story can't stall on it, or before a session to clear the prep of rolls that decide too much.
 
 ---
 
@@ -181,6 +201,26 @@ Turns a published-module section into a table playbook: what to say and when, in
 **Triggers:** "how does the module run this" • "what does the book say to do here" • "play it straight" • "no overlays" • `/gm-module-playbook [source] [section]`
 
 **Use when:** Before a session that touches a module section, and you want the book's version with no campaign overlays.
+
+---
+
+#### `gm-table-copy` — one folding page to run from
+
+Renders Markdown into a standalone, offline HTML page where cited module text and linked material fold open in place: Open all / Close all, a contents strip, fold state remembered across reloads, print keeps only the open folds. Mode `chapter` builds a module chapter's table copy from its playbooks (`gm-module-playbook` step 7b); mode `view` renders a `gm-prep-view` reading version. Needs markdown-it-py in `~/.venv`. The page is a replica: rebuild it, never edit it.
+
+**Triggers:** "table copy of chapter N" • "one page I can run the chapter from" • "rebuild the table copy" • `/gm-table-copy chapter --title T <playbook.md …> -o OUT`
+
+**Use when:** The GM wants to run a chapter (or a session's reading version) from one page, with the book text a click away.
+
+---
+
+#### `gm-prep-view` — a reading copy of tonight's prep
+
+Reads the session's master prep and builds a reading version to run the table from: the first screen, one file per scene with tonight's changes worked into the cards' beats, earlier sessions' already-played beats folded shut, and the reference sections. Merged scenes are drafted by the model and replace nothing until the GM approves each one. Rendered through `gm-table-copy` into one offline page, `index.table.html`. Separate from `/gm-session-prep`, which writes the master and is untouched. The reading version is a replica: fix the master, then rebuild. Needs markdown-it-py in `~/.venv`.
+
+**Triggers:** "reading copy of tonight's prep" • "prep view" • "make the prep easier to run" • `/gm-prep-view <master.md>`
+
+**Use when:** The master prep is written and the GM wants a version that is easy to read and run at the table.
 
 ---
 
