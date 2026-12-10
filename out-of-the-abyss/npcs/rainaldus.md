@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Rainaldus | range: ch002-079 | draft run: 20261204T063452Z | draft sha256: 0515e7391429b2ddec75c161101673122dc2ebf04b159e1a97e91d05586bbfbe | authored sha256: none | verify: pass | published sha256: ecc3909c7eb625f4462e6ae4f3cbc41313d1e0071114d07386c99a8523f9a29e -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Rainaldus | range: ch002-080 | draft run: 20261209T004417Z | draft sha256: 6c8891c788d920ccb88f098b982f8d9da92ae91eba6a17956002d4b120edae61 | authored sha256: none | verify: pass | published sha256: ab9caacbb47ab350d178428f47cc3de3655c0de576d9074a3a43ed7470dba096 -->
 ---
 subject: Rainaldus
 type: npc
@@ -6,24 +6,24 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 76
-last_seen: 79
-chapters: [76, 77, 78, 79]
-n_entries: 4
-n_scenes: 21
+last_seen: 80
+chapters: [76, 77, 78, 79, 80]
+n_entries: 5
+n_scenes: 24
 n_moments: 3
-range: ch002-079
+range: ch002-080
 source_kind: delta
 ---
 
 ## Identity
 
-Rainaldus is a senior Zhentarim guide employed by Davra. He and his trainee, Octavia, were assigned to bring the party safely to Mantol-Derith. They introduced themselves as Davra’s employees without openly advertising their Zhentarim affiliation. [ch 076 / 076.02]
+Rainaldus is Davra’s senior Zhentarim guide and fixer. Davra assigned him and his trainee, Octavia, to bring the party safely to Mantol-Derith. They introduced themselves as Davra’s employees without openly advertising their Zhentarim affiliation. His work in Mantol-Derith also included investigating the disruption of the market. [ch 076 / 076.02; ch 080 / entry]
 
 ## Personality and Motivations
 
-- Experienced, somewhat cynical, and protective of Octavia. He reads at every halt, takes notes during travel, and cautions her about forgotten equipment, indiscreet conversation, and trusting written accounts of the route. [ch 076 / entry; ch 077 / 077.07]
-- Offers practical advice in unfamiliar terrain. He proposed a tight formation at the fungal cavern, recognized the Keepers as Hooked Horrors, and warned the party about their blindsight. At the unfamiliar rope bridge, he trusted Zhentarim maintenance and later crossed by the bridge himself. [ch 077 / 077.01; ch 077 / 077.02; ch 077 / 077.04; ch 078 / 078.01; ch 078 / 078.04]
-- Takes pride in Mantol-Derith’s food, trade, and record of peace. Open fighting stunned him and prompted him to draw his sword. He paused at Gyrgum’s urging and backed helping the Deep Gnomes escape, citing the Duergar’s history of causing trouble for the Zhentarim. [ch 079 / entry; ch 079 / 079.02; ch 079 / 079.03]
+- Somewhat cynical and protective of Octavia, Rainaldus reads at every halt and takes notes on the road. He reminds Octavia to keep a list of her tools and to trust what she sees when a route differs from its written description. [ch 076 / entry; ch 076 / 076.06; ch 076 / 076.08; ch 077 / 077.07]
+- He trusts Zhentarim maintenance. Although he had never seen the rope bridge on their assigned route, he judged it likely to hold and crossed it himself after the ravine floor was clear. [ch 078 / 078.01; ch 078 / 078.04]
+- Rainaldus takes pride in Mantol-Derith’s food, trade, and long peace. Open fighting shocked him enough to draw his sword, but he heard Gyrgum out. He later urged the party to speak with Ghazrim DuLoc because he thought that conversation might settle the wider crisis. [ch 079 / 079.01; ch 079 / 079.02; ch 080 / 080.02]
 
 ## History with the Party
 
@@ -46,20 +46,19 @@ Rainaldus is a senior Zhentarim guide employed by Davra. He and his trainee, Oct
 - Drew his sword when he saw two Duergar pursuing two Deep Gnomes. Gyrgum persuaded him to pause, and Rainaldus agreed to help the gnomes escape. Zalthir carried them down into the trench. Rainaldus was visibly pleased after Daz killed both pursuers. [ch 079 / 079.02; ch 079 / 079.03]
 - Explained Davra’s control of stalls, taxes, caravan priority, and market security. He relayed her instructions to identify who broke the peace, recover the envoy sent to question Ghazrim DuLoc, and make the market safe for trade again. He said restoring business would earn the party Black Network family rates. [ch 079 / 079.04]
 - Pointed out the faction enclaves and judged the shuttered stalls to look more permanently closed. [ch 079 / 079.05]
+- Supplied the party’s overview map of Mantol-Derith. When Nibbet Shalecrumb and Tork Mossbuckle asked for help, Rainaldus took the Vanguard aside and urged them to reach Ghazrim DuLoc before a rescue delayed the investigation. [ch 080 / entry; ch 080 / 080.02]
+- Hung back with the escort when the Vanguard took the lead on the approach to the deep gnome enclave. He caught up after the fighting, as the battered doors opened from inside. [ch 080 / 080.03; ch 080 / 080.04]
 
 ## Last Observed State
 
-Rainaldus was at Mantol-Derith, pointing out the faction enclaves to the party after the skirmish. [ch 079 / 079.05]
-
-Status not established in the summaries.
+Rainaldus had rejoined the Vanguard outside the deep gnome enclave in Mantol-Derith. The attackers had fallen, and a gnome appeared in the doorway. Status not established in the summaries. [ch 080 / entry; ch 080 / 080.04]
 
 ## Relationships
 
-- **Octavia:** His trainee. He corrects her lapses in preparation and discretion, and entrusted her with the second lift group at Mantol-Derith. [ch 076 / entry; ch 079 / 079.01]
-- **Davra:** His employer. He used her authorization at the checkpoint and later conveyed her instructions to recover the envoy and restore order to the market. [ch 076 / 076.02; ch 076 / 076.03; ch 079 / 079.04]
-- **Zhentarim:** An experienced agent who handles checkpoint procedures and knows the passwords and lift on the faction’s private approach to Mantol-Derith. [ch 076 / 076.02; ch 076 / 076.03; ch 079 / 079.01]
-- **The party:** A traveling ally who provides route and tactical advice. At the market, he heard Gyrgum out before backing the gnomes’ escape. [ch 077 / entry; ch 079 / 079.02; ch 079 / 079.03]
-- **Ghazrim DuLoc:** The Zhentarim chief negotiator Rainaldus named as the party’s contact for Gravenhollow. Rainaldus suspected Ghazrim was either in trouble or involved in the disruption after Davra’s envoy went to question him and failed to return. [ch 079 / 079.01; ch 079 / 079.04]
+- **Octavia.** Rainaldus supervises her preparation and cautions her about disclosing information. He trusted her to bring Sigrun, Rook, and Tuva up the lift on the private Zhentarim approach. [ch 076 / entry; ch 076 / 076.07; ch 079 / 079.01]
+- **Davra and the Zhentarim.** Rainaldus used Davra’s papers to secure passage at the checkpoint. At Mantol-Derith, he explained how her income depended on merchants trusting the market and relayed her instructions to recover her envoy, identify who broke the peace, and restore safe trade. [ch 076 / 076.03; ch 079 / 079.04]
+- **The Vanguard.** His advice ranges from identifying Hooked Horrors and warning of their blindsight to explaining faction interests. Gyrgum persuaded him to pause during the market chase. Later, when the Vanguard chose to aid the enclave despite his preference for pressing on, Rainaldus let them lead. [ch 077 / 077.02; ch 077 / 077.04; ch 079 / 079.02; ch 080 / 080.02; ch 080 / 080.03]
+- **Ghazrim DuLoc.** Rainaldus identified the Zhentarim chief negotiator as the party’s contact for the route to Gravenhollow. After Davra’s envoy failed to return from questioning Ghazrim, Rainaldus considered him either in trouble or involved. He still expected Ghazrim could be reasoned with. [ch 079 / 079.01; ch 079 / 079.04; ch 080 / entry]
 
 ## Notable Quotes
 
@@ -107,6 +106,8 @@ Status not established in the summaries.
 - “Rainaldus had drawn his sword. Gyrgum’s Persuasion check of 11 got him to pause.” [ch 079 / moment]
 - “He eventually said the Duergar had caused the Zhentarim more trouble, and he was willing to help the gnomes escape and take down their pursuers.” [ch 079 / 079.03]
 - “Rainaldus now told the party to find who broke the peace, recover the envoy sent to question Ghazrim, and make the market safe for business.” [ch 079 / 079.04]
+- “Rainaldus pulled the party aside. He thought the rescue would delay the conversation with Ghazrim that might settle the wider crisis.” [ch 080 / 080.02]
+- “Rainaldus and the rest of the escort left the lead to the Vanguard.” [ch 080 / 080.03]
 
 ## Secrets
 _(none authored)_

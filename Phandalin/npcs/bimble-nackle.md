@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Bimble Nackle | range: ch002-063 | draft run: 20261121T181833Z | draft sha256: 9a0630de448ef16d7e928d740d0ec28f1ad6b67e6243762f4bfbc940d2acc1f3 | authored sha256: none | verify: pass | published sha256: 5bffe1072b4e2daad604319d7b1aff0c565e48c6eff93a4984662331fa9baa37 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Bimble Nackle | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: 87465d93f45738f730e1279fe10a2f58bf975e33f5178bc654a2887f737f3410 | authored sha256: none | verify: pass | published sha256: d699cc5088f5ed70eb5d0e0fcf9ebcf11cd637d402e8a77d027d6761b2cc53e5 -->
 ---
 subject: Bimble Nackle
 type: npc
@@ -6,12 +6,12 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 52
-last_seen: 63
-chapters: [52, 53, 55, 56, 57, 58, 59, 60, 61, 62, 63]
-n_entries: 10
-n_scenes: 33
+last_seen: 65
+chapters: [52, 53, 55, 56, 57, 58, 59, 60, 61, 62, 63, 65]
+n_entries: 11
+n_scenes: 34
 n_moments: 7
-range: ch002-063
+range: ch002-065
 source_kind: delta
 ---
 
@@ -65,12 +65,13 @@ Chapter 62 adds no directly depicted conduct by Bimble from which to infer a cha
 - In the records room, the party found his contract with its NDA provisions still blacked out. The readable restoration contract exposed a possible alternative: someone who had never signed with House Margaster could perform the repair using a component outside its specified supply. The party proposed taking Bimble for expertise while doing the work themselves, but whether his guidance would preserve that loophole remained unconfirmed [ch 062 / 062.08].
 - Bimble accompanied the party when they left town that evening; the journey included an encounter with kobolds hired by House Margaster [ch 063 / 063.02].
 - Vukradin reported to Aldus that their contract-archive investigation showed Bimble’s Margaster signature made him ineligible to perform the repair under the discovered loophole. Aldus sent no further reply [ch 063 / 063.03].
+- On the High Road, Bimble fought alongside the party when the Dark Tide Knights charged toward the evacuees. After Valphine hit Knight 1 with Guiding Bolt, Bimble fired a Fire Bolt through his arcane firearm. It dealt 15 damage and left the knight at 14 HP. [ch 065 / 065.04]
 
 ## Last Observed State
 
-Bimble is traveling with the party after their evening departure from town [ch 063 / 063.02].
+Bimble was with the party in the High Road fight. His last recorded action was the hit on Knight 1. Combat paused after Soma’s subsequent turn, when her Moonbeam shattered the wagon. Bimble’s combat entry lists AC 17 and 45 HP. [ch 065 / entry; ch 065 / 065.04]
 
-His archived contract’s NDA provisions remained blacked out during the records search. Subsequently, the party described his Margaster signature as disqualifying him from performing the repair; whether he could advise an unsigned repairer without compromising the loophole remains unconfirmed [ch 062 / 062.08; ch 063 / 063.03].
+His signature prevents him from personally performing a repair outside House Margaster’s claim. The party identified a possible route using a repairer who had never signed with the house and a component outside its manifests. Whether Bimble can guide that repair without bringing it under the contract remains unresolved. [ch 062 / 062.08; ch 063 / 063.03]
 
 ## Relationships
 
@@ -134,6 +135,8 @@ No new direct speech attributed to Bimble appears in the supplied Chapter 62 [ch
 - “The party proposes letting Bimbo explain the work while someone else performs it. Whether that assistance satisfies the loophole remains unconfirmed.” [ch 062 / 062.08]
 
 - “The party chooses to leave that evening rather than wait until morning. Bimbo travels with them.” [ch 063 / 063.02]
+
+- “Bimble fired through his arcane firearm and hit Knight 1 with a 21.” [ch 065 / 065.04]
 
 ## Secrets
 _(none authored)_

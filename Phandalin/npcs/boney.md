@@ -1,18 +1,18 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-057 | draft run: 20261008T041935Z | draft sha256: 78f3b4363c58d136ad54985461bbe9f4385b24683cfab18eff0ad9f64c504c1f | authored sha256: none | verify: pass | published sha256: 1bb762661282b7cd83a95e9bf70d2ef2351b1608d86dc4068fc485df1399280c -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: 68a464de8718913d701392c7b8d8148e7fb884ff810e90124b03df2a3ff83630 | authored sha256: none | verify: pass | published sha256: 5d5a5d7da31e2e79d5d6f9ea56184b834ddb95451063d16634bb4bcefcc0448a -->
 ---
 subject: Boney
 type: npc
 global: true
 exclusion: null
-aliases_used: [Boney]
+aliases_used: []
 first_seen: 35
-last_seen: 57
-chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57]
-n_entries: 14
-n_scenes: 34
-n_moments: 18
-range: 2-57
-source_kind: summary_native_npc_link
+last_seen: 65
+chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57, 65]
+n_entries: 15
+n_scenes: 35
+n_moments: 9
+range: ch002-065
+source_kind: delta
 ---
 
 ## Identity
@@ -44,9 +44,11 @@ He prioritizes social etiquette and proper presentation over tactical advantage,
 *   While wearing Lady Alagondar’s tackle in the Protector’s Enclave, Boney was mistaken for another skeletal horse, leading a passerby to speculate about Boney’s siblings or children; Boney answered the man’s questions directly, confirming he had “been grazing all over the place.” [ch 053 / 053.02]
 *   Boney acts as the party’s meticulous record keeper and insists on the dignity of his role, correcting others who label him a “butler horse” by declaring, “I’m not a butler horse. I’m a proud member of the livery staff.” [ch 056 / entry; ch 056 / 056.06]
 *   Upon discovering the party’s sewer-caked appearance after leaving a temple, Boney expressed disdain in the manner of a pompous butler and questioned whether they had arranged for clean clothes, prompting Vukradin to use the *prestidigitation* cantrip to clean their attire. [ch 057 / 057.06; ch 057 / moment]
+- On the High Road, Boney dashed into range of the archers accompanying the Dark Tide Knights. Knight 2 struck him for 9 damage. Knight 1 missed once, then hit him for 13. [ch 065 / 065.04]
 
 ## Last Observed State
-In Chapter 057, Boney traveled with the party through Neverwinter’s sewers and to a temple [ch 057 / 057.06]. He expressed disdain at the party’s sewer-caked appearance in the manner of a pompous butler, asking if they had secured clean clothes [ch 057 / 057.06; ch 057 / moment]. Following this interaction, Vukradin used the *prestidigitation* cantrip to clean the party’s attire [ch 057 / 057.06]. Boney was present with the party as they departed the temple, with Valphine noting to Aldus that they were walking and lacked horses at that specific moment, though Boney’s physical location relative to that remark is not explicitly detailed beyond his presence in the scene [ch 057 / 057.06]. Status not established in the summaries.
+
+Boney, Soma’s skeletal horse companion, had **23 HP** when combat paused on the High Road immediately after Soma’s turn. Soma had shattered the archers’ wagon with *Moonbeam*. The water horse pulling it was unaffected. [ch 065 / 065.04]
 
 ## Relationships
 *   **Soma:** Soma convinced Boney she was the reincarnation of Lady Alagondar, leading him to refer to her as “your ladyship” and bond with her [ch 035 / entry; ch 035 / 035.02; ch 035 / moment].
@@ -106,6 +108,8 @@ In Chapter 057, Boney traveled with the party through Neverwinter’s sewers and
 *   A passerby confuses Boney for another skeletal horse, prompting Vukradin to note that “most skeletal horses look alike” and raising the question of Boney’s family ties. [ch 053 / 053.02]
 *   Boney asserts his professional identity as “a proud member of the livery staff” against the “butler horse” label. [ch 056 / 056.06]
 *   Boney prioritizes social etiquette (the dinner with Neverember) over tactical advantage (investigating the manifold). [ch 056 / 056.06]
+
+- “Boney took blows from both surviving knights.” [ch 065 / 065.04]
 
 ## Secrets
 _(none authored)_

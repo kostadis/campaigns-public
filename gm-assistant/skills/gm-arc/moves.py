@@ -244,6 +244,23 @@ class Campaign:
     errors: list = field(default_factory=list)
 
 
+
+def playbooks_root():
+    """Where module playbooks live: $GM_PLAYBOOKS_DIR, else ~/src/homebrew-private/playbooks.
+    Playbooks are module-only, so they sit outside every campaign, one folder per module."""
+    return os.path.expanduser(os.environ.get("GM_PLAYBOOKS_DIR") or "~/src/homebrew-private/playbooks")
+
+
+def playbook_file(stem, ext=".md"):
+    """The one file named <stem><ext> under playbooks_root(), searched recursively.
+    Returns the expected (missing) path when there is none; raises OSError when two match."""
+    root = playbooks_root()
+    hits = sorted(glob.glob(os.path.join(glob.escape(root), "**", glob.escape(stem + ext)), recursive=True))
+    if len(hits) > 1:
+        raise OSError(f"ambiguous playbook {stem}{ext}: {', '.join(hits)}")
+    return hits[0] if hits else os.path.join(root, stem + ext)
+
+
 def load_campaign(campaign_dir, drafts=()):
     """Load a campaign. Each draft path is a `<place>-moves.md` kept outside the
     campaign; it replaces the on-disk file with the same basename, or is added."""
@@ -287,8 +304,8 @@ def load_campaign(campaign_dir, drafts=()):
 
     def playbook_units(stem):
         if stem not in cache:
-            p = os.path.join(d, "notes", "module_playbooks", f"{stem}.source.json")
             try:
+                p = playbook_file(stem, ".source.json")
                 with open(p, encoding="utf-8") as fh:
                     cache[stem] = {u["id"] for u in json.load(fh).get("units", [])}
             except (OSError, ValueError, KeyError, TypeError, AttributeError):
@@ -646,7 +663,7 @@ def _running_order_steps(text):
 
 def _coverage(c, playbook_stem):
     """(uncovered steps, total steps). Raises OSError if the playbook is missing."""
-    path = os.path.join(c.dir, "notes", "module_playbooks", f"{playbook_stem}.md")
+    path = playbook_file(playbook_stem)
     with open(path, encoding="utf-8") as fh:
         steps = _running_order_steps(fh.read())
     covered = {unit for m in c.moves.values() for stem, unit in cited_units(m.default)
@@ -717,7 +734,11 @@ def cmd_coverage(args):
         for e in mf.errors:
             if ": cannot read (" in e:
                 print(e, file=sys.stderr)
-    path = os.path.join(args.campaign_dir, "notes", "module_playbooks", f"{args.stem}.md")
+    try:
+        path = playbook_file(args.stem)
+    except OSError as e:
+        print(e, file=sys.stderr)
+        return 2
     try:
         missing, total = _coverage(c, args.stem)
     except UnicodeDecodeError:

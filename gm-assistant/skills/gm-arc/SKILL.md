@@ -71,7 +71,7 @@ Drafts one arc or one sandbox.
    - the summaries the arc touches, from `summaries/<session>/session-summary.md`, which is authoritative;
    - linked strategy docs;
    - existing `docs/arcs/` files, so you link to them and don't duplicate them;
-   - the campaign's module playbooks (`notes/module_playbooks/*.md`), the module source; fall back to `docs/background/` if there are none.
+   - the module playbooks for the campaign's modules (`~/src/homebrew-private/playbooks/<SOURCE>/*.md`, shared by every campaign), the module source; fall back to `docs/background/` if there are none.
 3. **Draft from `templates.md`.** For an arc:
    - Fill **Seen by the party** from the summaries only, with a chapter citation for each entry. If it's empty, say so; that is the payoff flag.
    - Fill **If nobody intervenes** as `[OVERLAY]`, unless the GM has ruled it.
@@ -88,7 +88,7 @@ Drafts one arc or one sandbox.
 
 ## `/gm-arc import <playbook>`
 
-Drafts actor moves from one module playbook (`notes/module_playbooks/<stem>.md`, with its `.source.json`) into the sandbox's `<place>-moves.md`. The format is in `templates.md`; the design is `gm-assistant/working/arc-tracking/MOVES-DESIGN.md` (§2, §3, §10). **The model drafts and the GM rules every row. Nothing is written to the moves file until the GM approves.**
+Drafts actor moves from one module playbook (`<stem>.md`, with its `.source.json`, found by stem anywhere under `~/src/homebrew-private/playbooks/`, or `$GM_PLAYBOOKS_DIR`) into the sandbox's `<place>-moves.md`. The format is in `templates.md`; the design is `gm-assistant/working/arc-tracking/MOVES-DESIGN.md` (§2, §3, §10). **The model drafts and the GM rules every row. Nothing is written to the moves file until the GM approves.**
 
 1. **Read** the playbook and its `.source.json`, the sandbox file (its stage and roster), the existing `<place>-moves.md`, the arcs, `clocks.md`, and the linked strategy docs.
 2. **Draft every field except `elsewhere` and `commit`.** Leave those as `—` and `ask`. They are the GM's: `elsewhere` is ruled when a move comes into the horizon, and `commit` is only ever the GM's act. Draft every move with `state: pending`. A non-pending state is drafted only with a summary citation (`Ch. N / scene`) shown on its card, as `record` requires. Each `default` cites the playbook as `<stem> §<unit>` and every unit must exist in `.source.json`. Use `—` for the GM's own invention. Tag every row `[OVERLAY import <stem>]`.

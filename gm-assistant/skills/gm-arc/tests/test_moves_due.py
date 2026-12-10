@@ -161,7 +161,7 @@ class Task3ReviewFixes(CheckBase):
         self.assertEqual(self.run_check(), [])
 
     def test_playbook_top_level_list(self):
-        pb = self.root / "notes" / "module_playbooks"
+        pb = self.root / "playbooks"
         pb.mkdir(parents=True)
         (pb / "pb.source.json").write_text("[]")
         self.moves_file(rows=[move_row(default="see pb §1.1")])

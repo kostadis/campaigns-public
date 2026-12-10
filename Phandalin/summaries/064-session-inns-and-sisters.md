@@ -259,7 +259,9 @@ A whistle on a cord reportedly carried by the orc burning Talos shrines in the h
 
 *Aletra offers Valphine a final piece of advice before the projection vanishes.*
 
-## Character bookkeeping
+## Session-End State
+
+### Character bookkeeping
 
 Under the GM’s milestone ruling, the party reached level 8 when they left the Wayside Inn. The recording does not establish when individual sheets were updated.
 

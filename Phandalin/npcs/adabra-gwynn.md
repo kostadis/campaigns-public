@@ -1,18 +1,18 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Adabra Gwynn | range: ch002-057 | draft run: 20261008T041935Z | draft sha256: b416f091cbb082b440f7ce036b75fe0c6c2aae86ee8f7544f6655b65479001f4 | authored sha256: none | verify: pass | published sha256: 24a74659c5fd1f564c1770aa4dcdf67b7ce1cf9282d37e6a8a2895925ca5dfb5 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Adabra Gwynn | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: e6dde0ddf8996592b2c56bd95b0a893c2c5081cecf34fa8892b4a242650e0ddc | authored sha256: none | verify: pass | published sha256: 5cbbf9ffbb297399cdae9e6e3d255a14ee78d94af036e4f2b65be2f4112d08f0 -->
 ---
 subject: Adabra Gwynn
 type: npc
 global: true
 exclusion: null
-aliases_used: [Adabra, Adabra Gwynn]
+aliases_used: []
 first_seen: 6
-last_seen: 44
-chapters: [6, 7, 8, 9, 13, 14, 15, 16, 19, 20, 24, 26, 27, 40, 41, 42, 44]
-n_entries: 14
-n_scenes: 44
-n_moments: 39
-range: 2-57
-source_kind: summary_native_npc_link
+last_seen: 65
+chapters: [6, 7, 8, 9, 13, 14, 15, 16, 19, 20, 24, 26, 27, 40, 41, 42, 44, 65]
+n_entries: 15
+n_scenes: 45
+n_moments: 9
+range: ch002-065
+source_kind: delta
 ---
 
 ## Identity
@@ -82,9 +82,11 @@ Adabra is driven by a strict philosophical commitment to natural balance and non
 - Vukradin noted that Adabra’s attack was unexpectedly vicious and personal, settling the financial dispute with maximum pettiness and dignity. [ch 042 / 042.01]
 - Xanth the Centaur dismissed Adabra’s potential argument that destruction (like that of the Cult of Talos) is a necessary force of cosmic balance as nonsense. [ch 042 / 042.05]
 - In Chapter 044, Adabra is identified as an NPC the party previously encountered and attempted to save, though she insisted she did not need saving; she is noted to be a significantly expanded homebrew character distinct from the original module version. [ch 044 / entry]
+- Mazira Shae told Soma that two days earlier an older woman had asked which way the Dragon Slayers would come. The woman gave no name. Soma identified her as Adabra from Mazira’s description and suspected she was tracking the party. [ch 065 / 065.02]
 
 ## Last Observed State
-Adabra’s last observed state was following the Emerald Enclave council meeting where her accusations against the party were dismissed [ch 041 / 041.05]. After the council ruled that her case did not hold and that sitting idle to preserve cosmic equilibrium made no sense, she left the meeting in a “seething rage” [ch 041 / 041.05; ch 041 / 041.07]. During this meeting, she personally presented evidence that the sacred treant at the Whispering Grove was dead, with collapsed roots and a black crown, accusing Vukradin of falsifying reports and demanding repayment of the five gold pieces she had previously paid him for information [ch 041 / 041.02; ch 041 / moment]. Following this event, Vukradin sent her six gold pieces via the postal system as a repayment with interest, using “organic fair trade gold” [ch 042 / 042.01; ch 042 / moment]. Status not established in the summaries.
+
+Mazira Shae last saw the woman Soma identified as Adabra at the edge of a clearing, wearing gray-green robes and carrying a staff. She was alone apart from a crow. The crow brought her something, and she left. What it delivered and where she went remain unknown. Status not established in the summaries. [ch 065 / 065.02; ch 065 / entry]
 
 ## Relationships
 **Soma:** Adabra was Soma’s mentor or former student connection, though the dynamic is strained [ch 007 / 007.08; ch 016 / 016.01]. Adabra attempted to recruit Soma privately, excluding others, but the relationship fractured when Soma’s actions contradicted naturalist doctrine [ch 013 / 013.01]. Soma currently views Adabra’s views as “batshit insanity” and supports Lyra’s promotion specifically to counter Adabra’s influence [ch 020 / 020.08; ch 024 / 024.01].
@@ -169,6 +171,8 @@ Adabra’s last observed state was following the Emerald Enclave council meeting
 *   The Emerald Enclave council rules that Adabra’s case does not hold, rejecting her extreme naturalism. [ch 041 / 041.05]
 *   Adabra leaves the meeting in a rage after her case is dismissed. [ch 041 / 041.05]
 *   Vukradin sends Adabra six gold pieces via mail as a petty repayment with interest. [ch 042 / 042.01]
+
+- “Two days earlier, a woman in gray-green robes had sat at the clearing’s edge asking which way the Dragon Slayers would come.” [ch 065 / 065.02]
 
 ## Secrets
 _(none authored)_
