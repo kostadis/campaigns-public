@@ -3,7 +3,7 @@
 Date: 2026-03-23
 
 ## Summary
-Deep in the fungal cavern of the Underdark, Daz orchestrated a breathtaking act of deception. He commanded his spider familiar to scurry back toward him while weaving a dazzling display of magical light, making it appear as though a radiant form of the Spider Queen Lolth herself shrank into the spider and was absorbed into his body. At the same moment he dismissed the familiar, so the spider seemed to vanish into him. The rest of the party held their breath in the shadows. Glabbagool, the sentient grey ooze who was formerly a gelatinous cube, made a valiant but deeply unconvincing attempt to disguise himself as an inanimate rock. He kept starting to talk and had to be reminded that "Invisible Rock doesn't talk." His blinking eyes darted left and right and betrayed him entirely. Asha Vandree, the paranoid and fervent drow priestess, watched the spectacle with wide, crazed eyes and searched for signs of trickery.
+Deep in the fungal cavern of the Underdark, Daz orchestrated a breathtaking act of deception. He commanded his spider familiar to scurry back toward him while weaving a dazzling display of magical light, making it appear as though a radiant form of the Spider Queen Lolth herself shrank into the spider and was absorbed into his body. At the same moment he dismissed the familiar, so the spider seemed to vanish into him. The rest of the party held their breath in the shadows. Glabbagool, the sentient gray ooze who was formerly a gelatinous cube, made a valiant but deeply unconvincing attempt to disguise himself as an inanimate rock. He kept starting to talk and had to be reminded that "Invisible Rock doesn't talk." His blinking eyes darted left and right and betrayed him entirely. Asha Vandree, the paranoid and fervent drow priestess, watched the spectacle with wide, crazed eyes and searched for signs of trickery.
 
 Daz pressed the illusion further. He adopted the persona of a vessel possessed by Lolth's will, placed a hand at his throat and addressed the suspicious priestess as "Dear servant." Asha was not fully convinced of his divinity. She had seen too many charlatan mages claim divine possession, and the Deception rolls kept coming up short, including a string of fives that even a spent inspiration could not fix. Still, she was intrigued enough to listen. At one point she wondered aloud whether Daz had been infected by Zuggtmoy's spores or whether this was "another trick of Ilvara's." A sharp Insight read (20) told Daz that the claim of divinity was landing "like a fat lead balloon," but that Asha believed *he* believed he was communing with Lolth, and might see him as a useful ally.
 
@@ -283,7 +283,7 @@ A drow warrior and former lover of Ilvara who harbors deep bitterness toward her
 He is lured into Gyrgum's magical trap during the battle and takes 21 damage. Thorin then hits him with Dawnbringer for 14 damage, which saps him.
 
 ### Glabbagool
-A sentient grey ooze, formerly a gelatinous cube, who accompanies the party. He attempts to disguise himself as an inanimate rock but struggles to remain motionless and keep his blinking eyes still. He keeps wanting to talk and ask questions.
+A sentient gray ooze, formerly a gelatinous cube, who accompanies the party. He attempts to disguise himself as an inanimate rock but struggles to remain motionless and keep his blinking eyes still. He keeps wanting to talk and ask questions.
 
 The party successfully passes him off as Daz's familiar to Asha Vandree, who is impressed by the notion of an ooze familiar.
 

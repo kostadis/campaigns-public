@@ -271,7 +271,7 @@ The chef of a high-end orc-dwarven fusion restaurant. His menu combines unfamili
 The restaurant permits dissatisfied diners to challenge him to a non-lethal culinary duel to the death, with thirty-five-percent tips appreciated from survivors. Its staff provide gossip about Eldeth's expedition and the royal summit, including the unsuccessful catering bid.
 
 ### Glabbagool
-A sentient grey ooze and party companion who draws curious attention in Gauntlgrym. Eldeth wonders about Glabbagool's relationship with Zalthir, prompting teasing about roommates and discussion of a possible master-apprentice dynamic.
+A sentient gray ooze and party companion who draws curious attention in Gauntlgrym. Eldeth wonders about Glabbagool's relationship with Zalthir, prompting teasing about roommates and discussion of a possible master-apprentice dynamic.
 
 Zalthir requests Rothé cheese on Glabbagool's behalf at the restaurant. During the feast, Gyrgum's pointed look and Glabbagool's appearance prompt a veteran to include sentient oozes among the peoples whose cooperation strengthens the Ember Vanguard.
 

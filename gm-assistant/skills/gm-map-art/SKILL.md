@@ -32,4 +32,4 @@ Makes a photorealistic overhead render of an existing battle map, to show the pl
 
 ## Output
 
-`<name>_photoreal.png` beside the source map. Typical size ~1536×1024, 3 MB.
+`<name>_photoreal.png` beside the source map in `notes/location_maps/`. Typical size ~1536×1024, 3 MB. *(Character/monster VTT tokens belong flat in `notes/art/tokens/`, prompts in `notes/art/prompts/`, and cards in `notes/art/cards/` — keep maps in `notes/location_maps/`.)*

@@ -3,7 +3,7 @@
 Date: 2026-11-02
 
 ## Summary
-The great hall of Gauntlgrym buzzed with difficult decisions as the Ember Vanguard gathered around a table strewn with cups and plates, the intelligent grey ooze Glabbagool resting at its center. The party reviewed the assembled factions’ offers, distinguishing the official handouts from Glabbagool’s more informal notes, and debated what it meant to “break faith.” Withholding discoveries from the Harpers would violate their agreement; failing to solve Bruenor’s problem would not, provided the party made an honest effort. Sir Lanniver Strayl expected moral conduct and might oppose them if their plans involved massive civilian suffering. The Lords’ Alliance valued useful allies and would object if information or assistance strengthened its rivals.
+The great hall of Gauntlgrym buzzed with difficult decisions as the Ember Vanguard gathered around a table strewn with cups and plates, the intelligent gray ooze Glabbagool resting at its center. The party reviewed the assembled factions’ offers, distinguishing the official handouts from Glabbagool’s more informal notes, and debated what it meant to “break faith.” Withholding discoveries from the Harpers would violate their agreement; failing to solve Bruenor’s problem would not, provided the party made an honest effort. Sir Lanniver Strayl expected moral conduct and might oppose them if their plans involved massive civilian suffering. The Lords’ Alliance valued useful allies and would object if information or assistance strengthened its rivals.
 
 None of the offers were mutually exclusive yet. The party recognized, however, that organizations’ principles and individual representatives’ priorities could pull in different directions. Daz suggested that accepting everything would create problems for the future Ember Vanguard: they could still make the choices they thought right and deal with disappointed allies afterward. The group resolved to hear the remaining offers before making its commitments public.
 
@@ -207,7 +207,7 @@ A representative, rather than a principal, of the Order of the Gauntlet who care
 Daz’s reading suggests Lanniver’s personal concern is distinctive within an organization otherwise eager to destroy evil creatures in the Underdark. His role illustrates why the party must consider individual emissaries’ priorities alongside faction doctrine.
 
 ### Glabbagool
-An intelligent grey ooze and full party member who rests on the table during the discussions, oozing as is his nature. The party debates whether he is entitled to a vault item, speculating he might consume something decorative of no magical value.
+An intelligent gray ooze and full party member who rests on the table during the discussions, oozing as is his nature. The party debates whether he is entitled to a vault item, speculating he might consume something decorative of no magical value.
 
 His informal summary is distinguished from the official offers. Zalthir uses his ability to stretch in different directions as an argument for accepting multiple alliances. The party advocates for a reward he can consume to gain a useful ability; no specific item is finalized.
 

@@ -34,7 +34,7 @@ The evidence led the party to reconsider the beginning of their ordeal. They had
 
 After months of trudging through the darkness of the Underdark, Nym and Kaelira guided the party through the remaining miles to the exit. The companions finally crawled into the blinding, glorious light of the surface world — the Overbright. Daz prudently packed away his sunlight-fragile cloak before emerging. Everyone received a long rest, and the corrupted serpent-headed scourge was purified.
 
-Glabbagool, the sentient grey ooze formerly shaped like a gelatinous cube, peered out from a bag of holding with enormous googly eyes. He had not even known that the Overbright existed and was delighted by the entirely new world around him. Dawnbringer, meanwhile, protested the indignity of being treated like a ritual implement: she was a high-quality sunblade that killed things, not “some kind of magical wizard thingy” to be waved over corrupted objects. A reminder of the elaborate Vaultmaster Locking Scabbard purchased for her eventually persuaded the blade to “do this solid” for the party.
+Glabbagool, the sentient gray ooze formerly shaped like a gelatinous cube, peered out from a bag of holding with enormous googly eyes. He had not even known that the Overbright existed and was delighted by the entirely new world around him. Dawnbringer, meanwhile, protested the indignity of being treated like a ritual implement: she was a high-quality sunblade that killed things, not “some kind of magical wizard thingy” to be waved over corrupted objects. A reminder of the elaborate Vaultmaster Locking Scabbard purchased for her eventually persuaded the blade to “do this solid” for the party.
 
 The party agreed to remain together during several months of downtime. Daz wanted to investigate why so many powerful forces had focused upon him. Thorin was curious enough to follow the mystery and intended to acquire javelins, improve Dawnbringer's offensive potential, and perhaps locate a “sword whisperer” who could help the sentient weapon process the trauma of being trapped in darkness. Gyrgum offered to assist Daz's research and hoped to study Bahamut at Candlekeep, even if the fortress had no dedicated shrine.
 
@@ -352,7 +352,7 @@ A sentient sunblade carried by Thorin. Dawnbringer considers herself a high-qual
 
 ### Glabbagool
 
-A sentient grey ooze formerly shaped like a gelatinous cube who continues to travel with the party. Glabbagool did not know the Overbright existed before the party reached the surface. He now observes the unfamiliar world from a bag of holding, peering out through two enormous googly eyes and appearing delighted by the discovery.
+A sentient gray ooze formerly shaped like a gelatinous cube who continues to travel with the party. Glabbagool did not know the Overbright existed before the party reached the surface. He now observes the unfamiliar world from a bag of holding, peering out through two enormous googly eyes and appearing delighted by the discovery.
 
 ## Locations
 

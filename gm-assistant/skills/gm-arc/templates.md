@@ -238,6 +238,41 @@ The method: use dates the table or the bible already gave, estimate the rest fro
 - **Many rows go in one artifact.** Phandalin's backfill was 24 cards: one per span, with a box for the GM's own day count, and the dates and checks recounted live as the GM marked them.
 - **Keep the old hand calendar.** Mark it "Superseded by `docs/arcs/calendar.md` (date). Kept as a record." Don't delete it.
 
+## Post-session notes — `notes/session_prep/<yyyymmdd>_post_session.md`
+
+Written by `/gm-arc note`. Staging, not canon: `record` reads the leads only (GM ruling P1); prep pulls drafts in one at a time (`gm-session-prep` step 1a). `python3 $M drafts` lists the open drafts. Worked example: `out-of-the-abyss/notes/session_prep/20261208_post_session.md`.
+
+```markdown
+# Post-session notes — Ch. <N>, <yyyy-mm-dd>
+
+> Staging, not canon. *What happened* holds leads only: `/gm-arc record` takes nothing from them
+> unless the summary shows it. *Ideas and rulings* holds drafts: each is pulled in during prep
+> (written to its target tagged `[GM <date>]`), kept (stays `open`), or dropped (struck). A draft
+> is never deleted.
+
+## What happened (leads)
+- <event, as the GM reported it> `[GM REPORT <yyyy-mm-dd>, Ch. <N> unrecorded]`
+
+## Ideas and rulings (drafts)
+
+### <topic>
+**Would go to:** `<file>`, <section>
+
+- **D1** · state: `open` · <draft text> `[GM DRAFT <yyyy-mm-dd>]`
+- **D2** · state: `open` · **Would go to:** `<file>`, <section>. Text: <draft text> `[GM DRAFT <yyyy-mm-dd>]`
+
+<details><summary>D2: <a long draft, e.g. a stat block></summary>
+
+…lines in here are never read as drafts…
+
+</details>
+
+## Still open
+- <a question the GM raised but didn't answer>
+```
+
+**States:** `open`; `pulled <yyyy-mm-dd> → <path>` (the text was written to its target, tagged `[GM <drafted date>, pulled <date>]`; strike it here); `dropped <yyyy-mm-dd>` (strike it). Anything else is an error `drafts` reports. Ids are unique per file and numbered on from the highest. A `**Would go to:**` line under a `### ` heading, before its first draft, covers every draft under it; a draft's own target overrides it. Every target names a file ("the same place" gets a warning). A `<details>` block directly under a draft line belongs to that draft and is pulled in with it. Draft lines go only under `## Ideas and rulings (drafts)`.
+
 ## `docs/arcs/junctions.md`
 
 ```markdown

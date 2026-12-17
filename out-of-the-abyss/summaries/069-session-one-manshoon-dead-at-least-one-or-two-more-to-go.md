@@ -314,7 +314,7 @@ When Zalthir attacked and grappled him, Edvaldo pleaded innocence and demonstrat
 Asked what is consumed to make light, Edvaldo first answered “Books!” and then “Candles,” insisting the latter should be obvious in Candlekeep. The party concluded that he did not actually know how to open the Obsidian Door.
 
 ### Glabbagool
-An intelligent gelatinous ooze who accompanies the party and projects the earnest, hero-worshipping energy of the main character from *Kung Fu Panda*. Glabbagool questioned why Zalthir had not simply dropped Manshoon into the magma, forcing the party to explain that immediately eliminating the wizard would not have been “sporty.”
+An intelligent gray ooze who accompanies the party and projects the earnest, hero-worshipping energy of the main character from *Kung Fu Panda*. Glabbagool questioned why Zalthir had not simply dropped Manshoon into the magma, forcing the party to explain that immediately eliminating the wizard would not have been “sporty.”
 
 Zalthir instructed Glabbagool to point out any forgotten instant-death traps in the future. Glabbagool was also highly impressed by the speed and thoroughness with which Zalthir bound Edvaldo.
 

@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Davra Jassur | range: ch002-079 | draft run: 20261204T063452Z | draft sha256: 94ca070ac891c2d320f95688eb873f10ba91cdad1270f624eab5a34631902446 | authored sha256: none | verify: pass | published sha256: 504b13dfc044fee07285e29ebe78f22b360e654547a78d97b226cd3f2bb77f6e -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Davra Jassur | range: ch002-081 | draft run: 20261216T233027Z | draft sha256: 78c1ca26ef684914a2bf2a5a2ae00fc6570f963dba3fb3710e38df7d5427f4be | authored sha256: none | verify: pass | published sha256: 0c716d79d14a38ec03f57cd8d4c33393a3d590e8a705d16418c14cd0da30e351 -->
 ---
 subject: Davra Jassur
 type: npc
@@ -6,26 +6,26 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 74
-last_seen: 79
-chapters: [74, 75, 76, 79]
+last_seen: 81
+chapters: [74, 75, 76, 79, 81]
 n_entries: 3
-n_scenes: 9
+n_scenes: 10
 n_moments: 1
-range: ch002-079
+range: ch002-081
 source_kind: delta
 ---
 
 ## Identity
 
-Davra Jassur is a high-ranking Zhentarim agent at Gauntlgrym who negotiated support for the party’s Underdark expedition. According to Rainaldus, she assigns stalls, sets taxes, decides caravan priority, and guarantees safe trade at Mantol-Derith. [ch 075 / 075.03; ch 079 / entry; ch 079 / 079.04]
+Davra Jassur is a high-ranking Zhentarim agent at Gauntlgrym who arranged maps, guides, and a contact for the party’s journey to Mantol-Derith. According to Rainaldus, she assigns market stalls, sets taxes, decides which caravans go first, and guarantees merchants a safe place to trade. [ch 075 / 075.03; ch 076 / 076.02; ch 079 / entry; ch 079 / 079.04]
 
 ## Personality and Motivations
 
-Davra maintains a blasé exterior. She tracked the feast negotiations in her ledger, and the party could not tell whether Bruenor’s offer irritated her. [ch 074 / entry; ch 074 / 074.01]
+Davra keeps her reactions difficult to read. When Bruenor raised his offer at the feast, she turned a page in her ledger. The party could not tell whether she was irritated or indifferent. In private, she showed approval when Daz declined her tea. [ch 074 / 074.01; ch 075 / moment]
 
-She values the Zhentarim’s freedom to trade in the Underdark. She asked Daz for whatever he learned about “the blink,” with no exclusivity or priority, refused the names of his people, and said she would price further services separately. [ch 075 / 075.03]
+Davra values the Zhentarim’s freedom to move goods and negotiate with local powers. She approached Daz because she believed the drow stood to lose most from the other factions’ ambitions. She wanted to hear whatever he learned about “the blink,” accepted that he could tell others first, and declined the names of his people. She would state a separate price for each future service. [ch 075 / 075.03]
 
-Rainaldus explained that merchants pay for a market where they can trade safely. Shuttered stalls and fighting between enclaves put that trade at risk, and Davra wants the market made safe for business again. [ch 079 / 079.04]
+At Mantol-Derith, Davra’s income and authority depend on merchants trusting that their deals will clear. With stalls shuttered and enclaves fighting, she offered Black Network family rates for restoring safe trade. [ch 079 / 079.04]
 
 ## History with the Party
 - In ch 074, when Bruenor made his offer, she merely turned a page in her ledger [ch 074 / 074.01].
@@ -41,20 +41,21 @@ Rainaldus explained that merchants pay for a market where they can trade safely.
 - Rainaldus identified the waiting mounts’ equipment as Morista’s and reported that Davra had mentioned a favor being called in [ch 076 / 076.03].
 - At Mantol-Derith, Rainaldus told Thorin, Daz, and Gyrgum what Davra stood to lose from the market’s disruption. He relayed her instructions to find out who broke the peace, recover the envoy sent to question Ghazrim DuLoc, and make the market safe for business again. [ch 079 / 079.04]
 - The party could still collect the navigational aid from Ghazrim DuLoc and continue toward Gravenhollow. Restoring safe trade would earn them Black Network family rates wherever they found a Zhentarim seller. [ch 079 / 079.04]
+- After duergar abducted Octavia, Rainaldus warned the party that both chief negotiators, Ghuldur Flagonfist and Ghazrim DuLoc, had to survive for anyone to restore the peace and honor Davra’s deal. Rainaldus had promised access to the Black Road if the party settled the trouble. [ch 081 / 081.03]
 
 ## Last Observed State
 
-Davra was present in Gauntlgrym when the party publicly accepted the faction offers. She was subsequently spoken of when her guides joined the expedition, when sentries checked her authorization at the cave entrance, and when Rainaldus relayed her instructions at Mantol-Derith. [ch 075 / 075.04; ch 076 / 076.02; ch 076 / 076.03; ch 079 / 079.04]
+Davra’s last confirmed appearance was in the main hall at Gauntlgrym, where she waited with the other representatives for the party’s public answer. At Mantol-Derith, Davra was spoken of when Rainaldus relayed her instructions and later warned that killing either chief negotiator would end her deal. [ch 075 / 075.04; ch 079 / 079.04; ch 081 / 081.03]
 
 Status not established in the summaries.
 
 ## Relationships
 
-- **Daz.** Accepted her offer of maps and a contact in exchange for non-exclusive intelligence about “the blink.” She explicitly refused the names of his people. [ch 075 / 075.03]
-- **Rainaldus and Octavia.** Her employees and the party’s guides. She instructed them to deliver the party safely to Mantol-Derith. Rainaldus later relayed her instructions at the market. [ch 076 / 076.02; ch 079 / 079.04]
-- **Ghazrim DuLoc.** The contact she gave Daz at Mantol-Derith. Rainaldus said the envoy sent to question him had never returned. [ch 075 / 075.03; ch 079 / 079.04]
-- **Barundin.** Opened a map and placed a finger on it when Davra turned to him after the runner’s report. [ch 074 / 074.05]
-- **Morista.** Rainaldus identified the mounts’ equipment as Morista’s and said Davra had mentioned a favor being called in. The direction of the obligation is unspecified. [ch 076 / 076.03]
+- **Daz** accepted Davra’s maps and her contact at Mantol-Derith in exchange for sharing what he learned about “the blink.” [ch 075 / 075.03]
+- **Rainaldus and Octavia** introduced themselves as Davra’s employees. She charged the senior guide and his trainee with delivering the party safely to Mantol-Derith. Rainaldus later relayed her market instructions. He reported that duergar had taken Octavia on the way to Ghazrim DuLoc. [ch 076 / 076.02; ch 079 / 079.04; ch 081 / 081.03]
+- **Ghazrim DuLoc** was the Zhentarim contact Davra named for Daz. Rainaldus said the envoy sent to question him had never returned. He later identified Ghazrim DuLoc and the duergar’s Ghuldur Flagonfist as the negotiators needed to preserve Davra’s deal. [ch 075 / 075.03; ch 079 / 079.04; ch 081 / 081.03]
+- **Barundin** opened a map and pointed to a location when Davra turned to him after the runner reported corruption at an outpost. [ch 074 / 074.05]
+- **Morista** supplied the mounts’ equipment according to Rainaldus, who said Davra had mentioned a favor being called in. He did not specify who owed whom. [ch 076 / 076.03]
 
 ## Notable Quotes
 > "I don't sell safe information, I sell known information." — Davra Jassur [ch 075 / moment]
@@ -69,6 +70,7 @@ Status not established in the summaries.
 - “Davra has instructed them to deliver the party safely.” [ch 076 / 076.02]
 - “At a hidden cave entrance, six black-clad Zhentarim sentries checked Davra’s authorization and recorded the crossing.” [ch 076 / 076.03]
 - “Rainaldus now told the party to find who broke the peace, recover the envoy sent to question Ghazrim, and make the market safe for business.” [ch 079 / 079.04]
+- “He gave the party latitude to break the duergar crew, but named two people who had to survive, Ghuldur Flagonfist of the duergar and Ghazrim DuLoc of the Zhentarim.” [ch 081 / 081.03]
 
 ## Secrets
 _(none authored)_

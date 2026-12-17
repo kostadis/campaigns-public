@@ -95,7 +95,7 @@ The party stopped at the foot of the rift that marks the entrance to Mantol-Deri
 - On the twenty-third day underground, Octavia sees the gemstone circling inside Glabbagool and asks, “does it make a sound going around?” Glabbagool answers, “Yes, it's a quiet internal sound, it's very, very happy.”
 - Octavia next asks, “can you taste metal?” Glabbagool replies, “taste and tease apart into constituent components? Absolutely.” She offers him a piece of sourdough to try.
 - Gyrgum starts to worry about poisoning and mentions having spells to cure Glabbagool, but the ooze has already brought a pseudopod to the bread. As it dissolves, he names its ingredients. The GM’s review specifies wheat, salt, bacteria, and fungi.
-- The group reaches the foot of the great rift at the entrance to Mantol-Derith, where the session stops.
+- On the twenty-fifth day underground, the group reaches the foot of the great rift at the entrance to Mantol-Derith, where the session stops.
 - The DM identifies Sigrun as a 13th-level ranger and notes that she is more capable than she sometimes lets on. Zalthir points out that she has kept up with the party the entire way.
 
 ## NPCs

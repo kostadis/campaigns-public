@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Octavia | range: ch002-080 | draft run: 20261209T004417Z | draft sha256: 697a89f0575ff021df62396bd5d785bc167052c7de69f187c785815b4a159726 | authored sha256: none | verify: pass | published sha256: 48ca32122a13cc1d5c903e3331678a347f72bfa4b134af8fb5148409732dda0f -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Octavia | range: ch002-081 | draft run: 20261216T233408Z | draft sha256: b2497012a3cec940cebdf274e0fd2cc2299a005ce652f77b1a790dbde2c0d3f2 | authored sha256: none | verify: pass | published sha256: ecc6f83c4093095fa60451957f2aa78c58257170d3ccdd11e9d85e835b497c4f -->
 ---
 subject: Octavia
 type: npc
@@ -6,26 +6,27 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 76
-last_seen: 80
-chapters: [76, 77, 78, 79, 80]
-n_entries: 5
-n_scenes: 16
+last_seen: 81
+chapters: [76, 77, 78, 79, 80, 81]
+n_entries: 6
+n_scenes: 20
 n_moments: 2
-range: ch002-080
+range: ch002-081
 source_kind: delta
 ---
 
 ## Identity
 
-Octavia is a young-looking gnome and Rainaldus’s trainee in the Zhentarim. Davra employed both guides to bring the party safely to Mantol-Derith. They introduced themselves to the party as Davra’s employees. [ch 076 / 076.02; ch 077 / entry; ch 080 / entry]
+Octavia is a young-looking gnome, a Zhentarim guide, and Rainaldus’s trainee. Davra employed them both to guide the party safely to Mantol-Derith. They introduced themselves as Davra’s employees. [ch 076 / 076.02; ch 077 / entry; ch 080 / entry]
 
 ## Personality and Motivations
 
-- Octavia is friendly and charming. On first meeting her, the party had the impression she could be dangerous if provoked. [ch 076 / 076.02; ch 077 / entry]
-- Fine workmanship catches her eye. She wanted to know who made the giant lizards’ saddles and spent an hour examining Zalthir’s gauntlet, down to its individual rivets. She also recognized the Shield Guardian’s control amulet and suggested using the construct to test traps. [ch 076 / 076.03; ch 076 / 076.05; ch 077 / 077.06]
-- She loses track of belongings, including ones she has returned. She recovered her lost pouch, left her water-testing tool at the cave, searched her pack for the gauntlet she had handed back to Zalthir, and worried she had lost Daz’s amulet after he had retrieved it. [ch 076 / entry; ch 077 / 077.06; ch 077 / 077.07]
-- She expects her route notes to hold true. The slaughtered camp shook her confidence in the Black Road’s safety, and she was alarmed to find a fungal cavern where her maps showed no such obstacle. [ch 076 / 076.04; ch 076 / 076.07; ch 076 / 076.08]
-- Underdark creatures excite her curiosity. She delighted in seeing the roper and offered Glabbagool sourdough after asking how he tasted things. [ch 078 / 078.04; ch 078 / 078.06]
+- Octavia is friendly and charming. The party’s first impression was that she could be dangerous if provoked. [ch 076 / 076.02; ch 077 / entry]
+- She wants to know who made a thing and how it works. She asked who stitched the giant lizards’ saddles, spent an hour studying the rivets on Zalthir’s gauntlet, and asked whether Daz’s control amulet had a manual. She suggested using the Shield Guardian to test traps. [ch 076 / 076.03; ch 076 / 076.05; ch 077 / 077.06; ch 077 / 077.07]
+- She loses track of belongings. She left her water-testing tool at the cave, searched her pack for a gauntlet she had already returned, and worried she had lost Daz’s amulet after he retrieved it. [ch 076 / 076.06; ch 077 / 077.06; ch 077 / 077.07]
+- She trusts her route notes. Even after seeing the slaughtered camp, she insisted the Black Road was supposed to be safe. A cavern full of fungus alarmed her because her maps showed no such obstacle. [ch 076 / 076.04; ch 076 / 076.07; ch 076 / 076.08]
+- Underdark creatures draw her interest. She was delighted to see a roper and offered Glabbagool sourdough after asking what he could taste. [ch 078 / 078.04; ch 078 / 078.06]
+- In the East Market she tried to steal from the gnomes petitioning the party. Later she took coin from Gyrgum during a hug and returned it when he caught her. [ch 080 / 080.02; ch 081 / 081.05]
 
 ## History with the Party
 
@@ -48,19 +49,23 @@ Octavia is a young-looking gnome and Rainaldus’s trainee in the Zhentarim. Dav
 - Rainaldus led the first lift ascent and assigned Octavia to bring Sigrun, Rook, and Tuva up afterward. [ch 079 / 079.01]
 - Octavia caught up with the party in Mantol-Derith’s East Market alongside Sigrun and Tuva. [ch 080 / 080.01]
 - While Nibbet Shalecrumb and Tork Mossbuckle asked the party for help, the GM described Octavia as trying to steal something from the petitioners. [ch 080 / 080.02]
+- Rainaldus reported that enlarged, invisible duergar had taken Octavia with ropes as his group went through the stalls toward Ghazrim DuLoc. One captor called for the Witch Drow and the Ember Vanguard to come find her. [ch 081 / 081.03]
+- The duergar war leader said Octavia was tied by the pool and demanded weapons and a spellbook in exchange for her release. He brought her forward as proof. At Thorin’s request, he let her stand apart, and Gyrgum approached. [ch 081 / 081.04; ch 081 / 081.05]
+- Gyrgum paid two hundred gold in restitution for the slain guards, and the party offered to back the war leader’s claim of victory. All his captives went free. Octavia ran to hug Gyrgum, picked his pocket, and handed back the coin when he caught her. Rainaldus looked on in disappointment. [ch 081 / 081.05]
+- Octavia followed Thorin into the fungus beds toward the duergar stronghold and remarked on how quickly the party made enemies. She was with Rook and Tuva when fresh duergar erupted from the ground. [ch 081 / 081.06]
 
 ## Last Observed State
 
-Octavia caught up with the party in Mantol-Derith’s East Market. During the appeal, the GM described her as trying to steal something from the deep gnome petitioners. The object and outcome are unknown. [ch 080 / 080.01; ch 080 / 080.02]
+Octavia was freed at the pool and rejoined the party. She was traveling through the fungus beds toward the duergar stronghold when another group of duergar emerged. The scene ended before either side acted on the encounter. [ch 081 / 081.05; ch 081 / 081.06]
 
 ## Relationships
 
 - **Davra** employed Octavia and Rainaldus and charged them with the party’s safe passage. [ch 076 / 076.02]
-- **Rainaldus** is protective of his trainee and sometimes exasperated by her. He reminded her to make lists after she forgot her testing tool. At the Mantol-Derith lifts, he entrusted her with bringing Sigrun, Rook, and Tuva up after the first group. [ch 076 / 076.02; ch 076 / 076.06; ch 079 / 079.01]
-- **Khalessa Draga** was the merchant Octavia named when telling the party about Zhentarim trading circles in Mantol-Derith. Rainaldus tried to quiet Octavia and cautioned that hearing Khalessa’s name did little to establish her whereabouts. [ch 076 / 076.07]
-- **Zalthir** lent Octavia a gauntlet after assessing her interest in its construction. **Daz** let her examine Rook’s control amulet during a chess game and retrieved it when she set it down. [ch 077 / 077.06; ch 077 / 077.07]
-- **Gyrgum** challenged her insistence that the Black Road should be safe after the party found the slaughtered camp. Later, he cut her a roper tentacle as a souvenir. [ch 076 / 076.07; ch 078 / 078.04]
-- **Glabbagool** watched Octavia examine Zalthir’s gauntlet. When she later asked whether the gemstone circling inside him made a sound, he described it to her, then tasted the bread she offered. [ch 077 / 077.06; ch 078 / 078.06]
+- **Rainaldus** is protective of his trainee, though her forgetfulness exasperates him. He entrusted her with bringing Sigrun, Rook, and Tuva up the Mantol-Derith lift. After the ambush, he returned to the party to get her back and warned that both chief negotiators had to survive. [ch 076 / 076.02; ch 076 / 076.06; ch 079 / 079.01; ch 081 / 081.03]
+- **Khalessa Draga** was the merchant Octavia named when discussing Zhentarim trading circles. Rainaldus tried to quiet Octavia and cautioned that Khalessa’s whereabouts were uncertain. [ch 076 / 076.07]
+- **Zalthir** lent her a gauntlet after assessing her interest in its construction. **Daz** let her inspect Rook’s control amulet during a chess game and retrieved it when she set it down. [ch 077 / 077.06; ch 077 / 077.07]
+- **Gyrgum** challenged her assurances about the Black Road after the massacre and later cut her a roper tentacle as a souvenir. When he caught her picking his pocket after her release, his lecture covered her technique as well as the theft. [ch 076 / 076.07; ch 078 / 078.04; ch 081 / 081.05]
+- **Glabbagool** watched her examine Zalthir’s gauntlet. He later described the sound of the gemstone circling inside him and identified the ingredients of her sourdough as he tasted it. [ch 077 / 077.06; ch 078 / 078.06]
 
 ## Notable Quotes
 
@@ -74,6 +79,14 @@ Octavia caught up with the party in Mantol-Derith’s East Market. During the ap
 
 > “I never forget the second one. It's the first one I… I should write it down.” — Octavia [ch 079 / 079.01]
 
+> “An enlarged crew of duergar came out of the stalls, invisible, spaced wide, ropes ready. They didn't want a brawl. They took Octavia. One of them stood on a tall roof and shouted for the Witch Drow and the Ember Vanguard to come find her.”
+
+— Rainaldus [ch 081 / 081.03]
+
+> “Well, as a sign of good faith, can you release her?”
+
+— Thorin [ch 081 / 081.04]
+
 ## Arc-Score Candidates
 
 - “Octavia is delighted by the existence of the Shield Guardian and immediately suggests using it as a trap-tester.” [ch 076 / 076.05]
@@ -84,6 +97,8 @@ Octavia caught up with the party in Mantol-Derith’s East Market. During the ap
 - “Octavia was excited to have seen the roper, so Gyrgum cut her a tentacle as a souvenir.” [ch 078 / 078.04]
 - “Rainaldus led the first group up and put Octavia in charge of bringing Sigrun, Rook, and Tuva up afterward.” [ch 079 / 079.01]
 - “During the appeal, the GM described Octavia as trying to steal something from the gnomes.” [ch 080 / 080.02]
+- “Enlarged, invisible duergar had come through the stalls with ropes ready and taken her on the way to Ghazrim DuLoc.” [ch 081 / 081.03]
+- “Released, she hugged Gyrgum, picked his pocket, got caught, and returned the coin.” [ch 081 / entry]
 
 ## Secrets
 _(none authored)_

@@ -229,7 +229,7 @@ She carries a survey gadget and gladly takes responsibility for mapping. Thorin�
 By the second day, the group has adjusted to her pace. At the stream she mentions her granddaughter; at the fungal cavern she nearly volunteers to scout. Keeping her alive is part of the party’s Lords’ Alliance responsibilities.
 
 ### Glabbagool
-An intelligent grey ooze who travels with the party. He absorbed a magical Ioun Stone gifted by King Bruenor, uses telepathy to communicate observations, and can analyze substances with his unique physiology, acting as a living spectrum analyzer.
+An intelligent gray ooze who travels with the party. He absorbed a magical Ioun Stone gifted by King Bruenor, uses telepathy to communicate observations, and can analyze substances with his unique physiology, acting as a living spectrum analyzer.
 
 His status prompts dwarven speculation about citizenship, guest rights, and taxes. For the prophecy’s count of four, he is treated as part of Zalthir rather than a separate figure.
 

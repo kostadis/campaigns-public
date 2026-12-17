@@ -1,6 +1,6 @@
 ---
 name: gm-arc
-description: Track a campaign's arcs across sessions — sandboxes (places the party lives in for several sessions, with factions and an affordance menu), arcs (storylines with a question, possible beats, rulings and what the party has seen), clocks.md and junctions.md under docs/arcs/. Four verbs. `new` drafts an arc or sandbox for GM confirmation. `import` drafts actor moves from a module playbook into a sandbox's moves file, for the GM to rule on every row. `record` writes what a played session's summary shows, as a GM-approved delta. `mine` searches the thread pool for plot ideas the players already planted. Invoke as /gm-arc new <arc-or-sandbox>, /gm-arc import <playbook>, /gm-arc record [session-dir], /gm-arc mine <subject>, or when the user says "make an arc for…", "set up the sandbox for…", "record last session into the arcs", "what threads touch…". Design and rulings are in gm-assistant/working/arc-tracking/DESIGN.md and DECISIONS.md.
+description: Track a campaign's arcs across sessions — sandboxes (places the party lives in for several sessions, with factions and an affordance menu), arcs (storylines with a question, possible beats, rulings and what the party has seen), clocks.md and junctions.md under docs/arcs/. Five verbs. `new` drafts an arc or sandbox for GM confirmation. `import` drafts actor moves from a module playbook into a sandbox's moves file, for the GM to rule on every row. `record` writes what a played session's summary shows, as a GM-approved delta. `mine` searches the thread pool for plot ideas the players already planted. `note` stages the GM's post-session thinking (what happened, draft rulings) in a notes file that `record` reads as leads and prep pulls in. Invoke as /gm-arc new <arc-or-sandbox>, /gm-arc import <playbook>, /gm-arc record [session-dir], /gm-arc mine <subject>, /gm-arc note [chapter], or when the user says "make an arc for…", "set up the sandbox for…", "record last session into the arcs", "what threads touch…", "note this for prep", "after the session…". Design and rulings are in gm-assistant/working/arc-tracking/DESIGN.md and DECISIONS.md.
 ---
 
 # gm-arc
@@ -29,10 +29,12 @@ docs/arcs/
 
 All of these are **GM-owned origin files**. Nothing regenerates them. Formats are in `templates.md`, next to this file.
 
+One file lives outside `docs/arcs/`: the **post-session notes**, `notes/session_prep/<yyyymmdd>_post_session.md`, written by `note`. It is staging, not canon (*notes are staging*): nothing in it is an arc fact until prep pulls a draft in.
+
 ## Hard rules (every verb)
 
 - **Nothing is written without explicit GM confirmation.** Show a draft or a diff and wait. An unanswered or ambiguous reply is not a confirmation, so re-ask. A delta of more than about a dozen items goes onto one review page in the format of the **Review cards** rule below (the repo CLAUDE.md long-queue rule). It never goes as a serial chat queue.
-- **Provenance on every line.** Tag it `[TABLE]` (played or locked; cite `Ch. N / scene`), `[GM yyyy-mm-dd]` (a ruling), `[MODULE §x]`, or `[OVERLAY]` (your invention). **You write the tags. The GM never tags anything.** If the GM writes an untagged line, tag it on your next pass.
+- **Provenance on every line.** Tag it `[TABLE]` (played or locked; cite `Ch. N / scene`), `[GM yyyy-mm-dd]` (a ruling), `[MODULE §x]`, or `[OVERLAY]` (your invention). Two more tags live **only in a post-session notes file, never in `docs/arcs/`**: `[GM REPORT yyyy-mm-dd, Ch. N unrecorded]` (an event the GM reported before the summary exists; a lead) and `[GM DRAFT yyyy-mm-dd]` (an idea or ruling not yet pulled in). A draft's state is `open`, `pulled <date> → <path>` or `dropped <date>`; a pulled draft lands in its target as `[GM <drafted date>, pulled <date>]`. **You write the tags. The GM never tags anything.** If the GM writes an untagged line, tag it on your next pass.
 - **States.**
   - Rulings: `unrevealed` / `revealed Ch. N` / `contradicted Ch. N`.
   - Beats: `pending` / `seen Ch. N` / `dead (why)`.
@@ -109,6 +111,7 @@ Runs after a session's `summaries/<session>/session-summary.md` exists. If no se
 
 1. **Read** the session summary (authoritative), every active arc, sandbox, `clocks.md`, `calendar.md`, `junctions.md`, and the linked strategy docs.
    - **Also read the session's live notes** (`notes/session_prep/*_live_notes.md`), if there are any, **as leads only.** They are a map of where to look in the summary: what the GM reported, and which in-session suggestions may have been used. **Nothing is recorded from them unless the summary shows it** (GM ruling P1).
+   - **Also read the post-session notes' leads** (`notes/session_prep/<yyyymmdd>_post_session.md`, section *What happened (leads)*), **as leads only, under the same rule (P1).** A lead the summary confirms is recorded with its summary citation, never with the `[GM REPORT …]` tag. A lead the summary contradicts or doesn't mention is a flag for the GM (step 3). Leave the file's *Ideas and rulings* drafts alone: they reach the arcs only through prep (`gm-session-prep` step 1a), never through `record`.
 2. **Build the delta.** Every entry cites `Ch. N / scene`.
    - **Beats:** pending → `seen Ch. N`, or → `dead (why)` when play removed a gate. A dead beat is never carried forward or re-offered.
    - **Seen by the party:** new on-screen sightings for each arc.
@@ -137,6 +140,21 @@ Runs after a session's `summaries/<session>/session-summary.md` exists. If no se
 **Precision check.** "Was this beat seen?" and "did this villain gain a source?" are attribution decisions. Never mark one without a summary citation. When the summary is ambiguous, ask.
 
 **What record does NOT do:** it does not advance clocks nobody touched. ADVANCE happens at the next prep, with one GM question per untouched clock (`gm-session-prep`). If the GM runs `record` with no prep planned, list the untouched clocks and offer to ask about them now. Don't assume they ticked.
+
+## `/gm-arc note [chapter]`
+
+Runs after a session, usually before its summary exists, when the GM wants to set down what happened and what they now think, without touching the sandbox. *Why (GM, 2026-12-08): the Ch. 80 rulings were made the night of the session, before the summary existed; written straight into the sandbox they mixed unrecorded events with canon. "i would like all of it to stay as notes that i pull in during prep."*
+
+1. **Find or create the file:** `notes/session_prep/<yyyymmdd>_post_session.md`, dated for the session the notes are about, from the template in `templates.md`. One file per session; never a second one for the same date.
+2. **Draft what the GM says into its sections, and nowhere else:**
+   - **What happened (leads):** events the GM reports, each tagged `[GM REPORT <yyyy-mm-dd>, Ch. N unrecorded]`. Write what was said, not a reading of it; mark a detail the GM wasn't sure of as open.
+   - **Ideas and rulings (drafts):** each idea or ruling is one draft line, `` - **D<n>** · state: `open` · <text> ``, tagged `[GM DRAFT <yyyy-mm-dd>]`, with a **Would go to:** target (a file and section), on the draft's own line or on its `### ` section. Number on from the highest `D<n>` already in the file. A long draft (a stat block) goes in a `<details>` block under its draft line.
+   - **Still open:** questions the GM raised but didn't answer.
+3. **Resolve every proper noun** through `registry_resolve_name` before writing it, and show any correction with its source (*canon-name chain*).
+4. **Show the GM the text to be added and wait** (the every-verb hard rule: nothing is written without explicit GM confirmation). Write only what the GM confirms.
+5. Then run `python3 $M drafts`, which must exit 0. Every draft's target names a file, not "the same place".
+
+**What note does NOT do:** it writes nothing outside the notes file: no arc, sandbox, moves file, strategy doc or stat block. A draft is never deleted; prep strikes it with its state (`pulled <date> → <path>` or `dropped <date>`). `record` reads only the leads.
 
 ## `/gm-arc mine <subject>`
 

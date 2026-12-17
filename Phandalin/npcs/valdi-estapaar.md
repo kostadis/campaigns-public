@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Valdi Estapaar | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: f17dbba40224a3efec0682ce5c90cc7168eefc3c6010ae68fd888fadcc9939b0 | authored sha256: none | verify: pass | published sha256: c8e1750efacedd80ad02a3eac951b01f8f280aa0c8a23b79acf79bc5c6e45ed3 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Valdi Estapaar | range: ch002-066 | draft run: 20261217T033216Z | draft sha256: 44b730b3a35b1a2cf157a06b7e93774de59b802ef4e4c964e88bd6901aa43a59 | authored sha256: none | verify: pass | published sha256: 8cb79bbdbd3d643ecb95a78606dfe4c62edd63ab4d81e5288b676c4ca730ffea -->
 ---
 subject: Valdi Estapaar
 type: npc
@@ -6,18 +6,18 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 65
-last_seen: 65
-chapters: [65]
-n_entries: 1
+last_seen: 66
+chapters: [65, 66]
+n_entries: 2
 n_scenes: 0
 n_moments: 1
-range: ch002-065
+range: ch002-066
 source_kind: delta
 ---
 
 ## Identity
 
-Valdi Estapaar is the half-elf Neverwinter charged with establishing Leilon’s fisheries. [ch 065 / entry]
+Valdi Estapaar is the half-elf Neverwinter charged with establishing Leilon’s fisheries. Valdi runs Leilon's fishery. [ch 065 / entry] [ch 066 / entry]
 
 ## Personality and Motivations
 
@@ -29,7 +29,7 @@ Valdi showed caution when hiring Silla, warning the new fisher to stay away from
 
 ## Last Observed State
 
-Valdi’s last recorded act was to hire Silla and warn Silla away from the water for the day. Status not established in the summaries. [ch 065 / entry] [ch 065 / moment]
+Valdi was most recently identified as running Leilon's fishery. [ch 066 / entry] Status not established in the summaries.
 
 ## Relationships
 

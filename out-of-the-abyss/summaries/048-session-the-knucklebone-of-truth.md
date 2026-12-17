@@ -252,7 +252,7 @@ A wererat leader encountered in the Hall of Melting Mirrors who sought the party
 - Told Daz at the departure: "The Goldwhisker clan doesn't forget who stood in the light so we could fight in the dark."
 
 ### Glabbagool
-An intelligent grey ooze (formerly a gelatinous cube) and ally to the party, carried at this point in a bag of holding. He briefly acted as a telepathic bridge for the ooze horde when Jimjar's bone die was tossed onto him, allowing him to calm the entire swarm.
+An intelligent gray ooze (formerly a gelatinous cube) and ally to the party, carried at this point in a bag of holding. He briefly acted as a telepathic bridge for the ooze horde when Jimjar's bone die was tossed onto him, allowing him to calm the entire swarm.
 - Described the hive-mind as "really unpleasant" and full of angry oozes, "the jellies and the black puddings, even the gelatinous cubes."
 - Retains no ongoing link to the oozes.
 - The die lodged in him briefly and resisted his acid.

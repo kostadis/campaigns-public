@@ -211,7 +211,7 @@ Used by Daz via the Stonespeaker Crystal, with Zalthir and the party speaking th
 The deceased Keeper of Tomes and the murder victim. A scholarly man with a sense of humor who enjoyed cherry tobacco, was researching obscure spells, and had a volatile on-again, off-again romantic relationship with Sylvira Savikas. The party believed he held one of the two keys to the High Tower Library in a locket he never removed. His final written notes were on *The Discoveries*, but he had been laughing over jokes from *The Golden Ass* before his death.
 
 ### Glabbagool
-An intelligent grey ooze accompanying the party who attempted to use his knowledge of Underdark substances to identify the mysterious blackening on the victim's tongue, but was unable to determine its nature. His failed Intelligence check (6) was met with DM praise for creative roleplaying.
+An intelligent gray ooze accompanying the party who attempted to use his knowledge of Underdark substances to identify the mysterious blackening on the victim's tongue, but was unable to determine its nature. His failed Intelligence check (6) was met with DM praise for creative roleplaying.
 
 ### Tadric
 A guard or attendant present at the crime scene who becomes increasingly fixated on the possibility of the fallen marble statue's candle coming to life after the party raises the concern. He stares at the candle with unnerving intensity throughout the rest of the session, muttering, *“Perhaps we should keep the candle down…”*

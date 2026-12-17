@@ -231,7 +231,7 @@ She invoked Zuggtmoy and spoke of the bride — Zuggtmoy herself — bringing ch
 
 ### Glabbagool
 
-A sentient grey ooze, formerly a gelatinous cube, and an ally to the party. He was positioned near Gyrgum and Daz when Ilvara cast Insect Plague and took twenty-six points of damage from the biting swarm.
+A sentient gray ooze, formerly a gelatinous cube, and an ally to the party. He was positioned near Gyrgum and Daz when Ilvara cast Insect Plague and took twenty-six points of damage from the biting swarm.
 
 Glabbagool narrowly survived and remained in the fight. His reduced, jar-like form briefly caused confusion over where his token should be positioned, but the DM explained that he had been sitting nearby, “kind of chillaxing with his eyes,” and trying to participate in the conversation. Daz later shaped his Fireball to avoid striking him.
 

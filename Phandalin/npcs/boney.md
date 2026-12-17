@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: 68a464de8718913d701392c7b8d8148e7fb884ff810e90124b03df2a3ff83630 | authored sha256: none | verify: pass | published sha256: 5d5a5d7da31e2e79d5d6f9ea56184b834ddb95451063d16634bb4bcefcc0448a -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-066 | draft run: 20261217T033216Z | draft sha256: add6f30f331c30ff57649821b9c38f47962aa198288c130e605b63d7ba46f4c7 | authored sha256: none | verify: pass | published sha256: d9c53bcee4e29e815809cf45cf4c4b17144cb7b9f6534084d2911f136e27e5a8 -->
 ---
 subject: Boney
 type: npc
@@ -6,22 +6,29 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 35
-last_seen: 65
-chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57, 65]
+last_seen: 66
+chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57, 65, 66]
 n_entries: 15
-n_scenes: 35
+n_scenes: 37
 n_moments: 9
-range: ch002-065
+range: ch002-066
 source_kind: delta
 ---
 
 ## Identity
-Boney is a sentient skeletal horse and the party’s mount and companion [ch 035 / entry; ch 046 / entry]. Originally named “Barney,” he adopted the name Boney after the party rejected other suggestions [ch 035 / entry; ch 035 / 035.02]. He rejects the classifications “undead” or “reanimated,” insisting instead on the term “unalived,” and occasionally specifies himself as “recently unalived” [ch 036 / entry; ch 051 / entry; ch 051 / moment]. He serves as the party’s meticulous record keeper and insists on his professional dignity, correcting those who label him a “butler horse” by declaring, “I’m not a butler horse. I’m a proud member of the livery staff” [ch 056 / entry; ch 056 / moment].
+
+Boney is a sentient skeletal horse, formerly named Barney, who once served Lady Alagondar. He adopted the name Boney after meeting the party and prefers to describe himself as “recently unalived.” [ch 035 / entry; ch 051 / 051.06; ch 051 / moment]
+
+He is bonded to Soma and serves as the party’s mount, Warrior sidekick and record keeper. He identifies himself as a member of the livery staff. [ch 040 / 040.02; ch 043 / entry; ch 056 / entry; ch 065 / entry]
+
+If destroyed, Boney returns the following day. [ch 040 / 040.02]
 
 ## Personality and Motivations
-Boney displays a loyal, eager demeanor toward his mistress, Soma, whom he accepted as the reincarnation of Lady Alagondar [ch 035 / entry; ch 035 / 035.02]. He is obsessed with noble lineages and succession rights, a hobby developed during centuries spent dead in a tomb studying gravestones [ch 051 / entry; ch 051 / moment; ch 052 / entry]. He possesses encyclopedic knowledge of the Alagondar family tree and critically cross-examines claims to heritage, noting holes in timelines with scrupulous fairness [ch 051 / entry; ch 051 / 051.05; ch 052 / entry].
 
-He prioritizes social etiquette and proper presentation over tactical advantage, often reminding the party of dinner engagements or criticizing their appearance [ch 056 / entry; ch 056 / 056.06; ch 057 / entry]. In combat, he is described by Rimardo as a “committed horse” who does not let his skeletal state affect his work ethic, actively dashing across battlefields to maintain magical silence zones and attacking enemies [ch 046 / entry; ch 047 / moment; ch 046 / 046.04].
+- **Loyalty.** Boney retained his sentience through years of waiting for Lady Alagondar to return. He enthusiastically accepted Soma as her reincarnation and has shown protective instincts toward her. [ch 035 / entry; ch 044 / entry]
+- **Genealogy.** Boney spent centuries studying gravestones and family relationships. His fascination with noble succession is matched by his caution about conclusions the evidence cannot establish. [ch 051 / 051.05; ch 052 / 052.04]
+- **Professional dignity.** He takes appointments, clean clothing, bathing and bone health seriously. His manner resembles that of a pompous British butler, although he objects to the title. [ch 056 / entry; ch 057 / entry]
+- **Humor and habits.** Boney makes horse puns, jokes about the conveniences of his skeletal condition and still pretends to eat pumpkins out of habit. [ch 036 / entry; ch 036 / moment; ch 048 / entry]
 
 ## History with the Party
 *   Boney is a sentient skeletal horse who initially rose from bones in a southern tunnel niche, expecting to serve Lady Alagondar; Soma convinced him she was her reincarnation, leading him to accept her as “your ladyship” [ch 035 / entry; ch 035 / 035.02].
@@ -45,16 +52,23 @@ He prioritizes social etiquette and proper presentation over tactical advantage,
 *   Boney acts as the party’s meticulous record keeper and insists on the dignity of his role, correcting others who label him a “butler horse” by declaring, “I’m not a butler horse. I’m a proud member of the livery staff.” [ch 056 / entry; ch 056 / 056.06]
 *   Upon discovering the party’s sewer-caked appearance after leaving a temple, Boney expressed disdain in the manner of a pompous butler and questioned whether they had arranged for clean clothes, prompting Vukradin to use the *prestidigitation* cantrip to clean their attire. [ch 057 / 057.06; ch 057 / moment]
 - On the High Road, Boney dashed into range of the archers accompanying the Dark Tide Knights. Knight 2 struck him for 9 damage. Knight 1 missed once, then hit him for 13. [ch 065 / 065.04]
+- When the High Road battle resumed, Boney missed his first attack and held his position. He subsequently kicked the surviving knight for 9 damage, reduced to 4 by Uncanny Dodge. Both retaliatory attacks missed him. [ch 066 / 066.01]
+- During the surprise assault at the fishery, Soma passed Boney’s turn, saying he would not participate. [ch 066 / 066.04]
 
 ## Last Observed State
 
-Boney, Soma’s skeletal horse companion, had **23 HP** when combat paused on the High Road immediately after Soma’s turn. Soma had shattered the archers’ wagon with *Moonbeam*. The water horse pulling it was unaffected. [ch 065 / 065.04]
+At the fishery, Soma declined to have Boney participate in the assault on Nixoxious. Combat paused during the first round. [ch 066 / 066.04]
+
+Boney’s last explicitly recorded health was **23 HP** on the High Road. Both subsequent attacks against him missed. [ch 065 / 065.04; ch 066 / 066.01]
 
 ## Relationships
-*   **Soma:** Soma convinced Boney she was the reincarnation of Lady Alagondar, leading him to refer to her as “your ladyship” and bond with her [ch 035 / entry; ch 035 / 035.02; ch 035 / moment].
-*   **Vukradin:** Vukradin uses Boney strategically in combat to position magical silence zones [ch 046 / entry; ch 046 / 046.01]. He uses *prestidigitation* to clean the party, partly at Boney’s prompting [ch 057 / 057.06].
-*   **Brewbarry:** Brewbarry identifies Boney as the party’s horse [ch 053 / entry].
-*   **Perrin Alagondar:** Boney assisted in verifying Perrin’s lineage by providing genealogical insights derived from studying corpses, helping confirm Perrin’s status as a descendant of Lady Alagondar [ch 051 / 051.05; ch 052 / entry; ch 052 / 052.04].
+
+- **Soma.** Boney chose to bond with Soma after accepting her as Lady Alagondar reincarnated. Soma freed him from animated roots at personal risk and later rode him away from hostile orcs. [ch 035 / 035.02; ch 036 / 036.01; ch 042 / 042.07; ch 043 / 043.03]
+- **Lady Alagondar.** His former mistress, whose anticipated return sustained his sentience. Boney recognized her ghost and subsequently wore her tackle in Neverwinter. [ch 035 / entry; ch 036 / 036.03; ch 051 / 051.06; ch 053 / 053.02]
+- **Brewbarry.** Intercepted an orc’s attack intended for Boney and took the damage himself. [ch 043 / 043.02]
+- **Valphine.** Cast Silence on Boney’s saddle, enabling him to suppress enemy spellcasting as he moved across the battlefield. [ch 046 / 046.01; ch 046 / 046.02]
+- **Vukradin.** Recognized Boney’s freedom to choose his bond with Soma. Later responded to Boney’s criticism of the party’s appearance by cleaning their clothing with *prestidigitation*. [ch 036 / 036.01; ch 057 / 057.06]
+- **Perrin Alagondar.** Boney challenged inconsistencies in Perrin’s account of the Necklace of Fireballs while acknowledging his possible inheritance rights. His research subsequently helped a genealogist verify Perrin’s descent. [ch 051 / 051.05; ch 052 / 052.04]
 
 ## Notable Quotes
 > “Anything is possible, your ladyship. Do we ride at dawn? Do we go to fight evil? Are we ready for triumph?” — Boney [ch 035 / moment]
@@ -92,24 +106,23 @@ Boney, Soma’s skeletal horse companion, had **23 HP** when combat paused on th
 > “Seeing as we’ve decided to not return Bimble to the Harpers, did we think we can still secure some clean clothes?” — Boney [ch 057 / moment]
 
 ## Arc-Score Candidates
-*   “the loyal steed accepted the reincarnation story: ‘Anything is possible, your ladyship. Do we ride at dawn? Do we go to fight evil? Are we ready for triumph?’” [ch 035 / 035.02]
-*   “Boney, the sentient bone horse who had initially bonded with Soma, watched on with quiet amusement.” [ch 036 / 036.01]
-*   “When Vukradin asked Boney whether he knew the ghost, the horse answered, ‘Nay! Well, yes, I do, but nay!’” [ch 036 / 036.03]
-*   “Boney was caught fast and battered by the roots, while the others scrambled clear. Soma rushed back to free Boney, only to be caught in turn.” [ch 042 / 042.07]
-- Boney struck the prone anchorite for 13 damage, using the sidekick’s longsword statistics [ch 043 / 043.02].
-- Boney was targeted by orcs regarding him as an undead abomination, prompting Brewbarry to intercept an attack [ch 043 / 043.02; ch 043 / 043.03].
-- Soma mounted Boney and rode him away from the battlefield to remove the undead creature from temptation [ch 043 / 043.03].
-- Boney tore into a paralyzed anchorite with a bare-jawed bite, scoring an autocritical hit for 5 damage [ch 044 / 044.02].
-- Boney was positioned at the stable house inside the palisade as the siege began [ch 045 / 045.05].
-*   Valphine casts Silence on Boney’s saddle, creating a mobile zone of absolute quiet used strategically in combat. [ch 046 / 046.01]
-*   Boney takes 25 points of lightning damage from an Anchorite bolt while maintaining the silence zone. [ch 046 / 046.04]
-*   Rimardo addresses Boney as a “committed horse” who doesn’t let being dead affect his work ethic. [ch 047 / 047.01]
-*   Boney cross-examines Perrin Alagondar regarding the provenance of the Necklace of Fireballs, revealing his own expertise in lineage research. [ch 051 / 051.05]
-*   A passerby confuses Boney for another skeletal horse, prompting Vukradin to note that “most skeletal horses look alike” and raising the question of Boney’s family ties. [ch 053 / 053.02]
-*   Boney asserts his professional identity as “a proud member of the livery staff” against the “butler horse” label. [ch 056 / 056.06]
-*   Boney prioritizes social etiquette (the dinner with Neverember) over tactical advantage (investigating the manifold). [ch 056 / 056.06]
 
+- “The creature immediately bonds with Soma.” [ch 035 / 035.02]
+- “Boney admits he held onto his sentience for years because he believed Lady Alagondar would return.” [ch 035 / 035.02]
+- “The discovery confirms that Boney’s recollection about the sword being ‘across the way’ was correct.” [ch 035 / 035.07]
+- “The party confirms that Soma’s skeletal horse, Boney, remains bonded to her. If destroyed, Boney returns the following day.” [ch 040 / 040.02]
+- “Boney was caught fast and battered by the roots, while the others scrambled clear. Soma rushed back to free Boney, only to be caught in turn.” [ch 042 / 042.07]
+- “Boney charged through the melee and struck the prone anchorite for 13 damage.” [ch 043 / entry]
+- “Brewbarry intercepted one attack intended for Boney and took the damage himself.” [ch 043 / entry]
+- “Boney rushes forward and tears into one of the paralyzed anchorites with a bare-jawed bite, scoring an automatic critical hit for 5 points of damage, reducing that anchorite to 46 hit points.” [ch 044 / 044.02]
+- “Boney dashes across the battlefield, repositioning the zone of silence to envelop the Anchorites.” [ch 046 / 046.02]
+- “Boney is struck by a bolt of lightning from an Anchorite — failing a DC 12 Dexterity save — taking 25 points of damage.” [ch 046 / 046.04]
+- “Boney, the skeletal horse, expresses skepticism regarding Perrin’s story, noting potential holes in the timeline of the necklace’s disappearance” [ch 051 / 051.05]
+- “A genealogist confirms that Perrin is a descendant based on research cross-referenced with Boney’s study of corpses and family records.” [ch 052 / 052.04]
+- “Boney reminds the party that it has dinner plans with Lord Neverember and argues that the engagement is more urgent than inspecting an immobile machine.” [ch 056 / 056.06]
 - “Boney took blows from both surviving knights.” [ch 065 / 065.04]
+- “Boney landed a kick on the surviving knight and escaped both retaliatory strikes.” [ch 066 / 066.01]
+- “When Boney's turn comes up, Soma passes, saying Boney would not take part, and the session ends before Vukradin's turn arrives.” [ch 066 / 066.04]
 
 ## Secrets
 _(none authored)_

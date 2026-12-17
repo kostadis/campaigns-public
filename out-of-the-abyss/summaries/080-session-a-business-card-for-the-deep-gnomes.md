@@ -35,7 +35,7 @@ Invisible Duergar had been waiting among the market stalls to catch fleeing gnom
 - Tork reported that the Duergar had Yantha Coaxrock suspended over a hungry creature and wanted her to confess to stealing a stone. He insisted she would never steal one. Nibbet described the separate danger at home. Gabble was behind the enclave doors, and Nibbet believed they would give way by tomorrow.
 - Rainaldus pulled the party aside. He thought the rescue would delay the conversation with Ghazrim that might settle the wider crisis. Sigrun said reaching Gravenhollow through Ghazrim was their priority. As she saw it, the market fighting was an internal Zhentarim matter. During the appeal, the GM described Octavia as trying to steal something from the gnomes.
 - Daz asked how much of a hurry they were in and suggested that another group of loyal friends might be worth the time. The DM identified the slow disintegration of the Underdark by fungal monsters as the standing pressure. Gyrgum thought they could fit in a side quest.
-- Glabbagool favored helping people who remembered him as a gelatinous cube. When Gyrgum pointed out that a cube was already a type of ooze, Glabbagool conceded the taxonomy. He explained that a cube could clean the sides and ceiling of a corridor in one pass, while a grey ooze crept along waiting for something to drop on it.
+- Glabbagool favored helping people who remembered him as a gelatinous cube. When Gyrgum pointed out that a cube was already a type of ooze, Glabbagool conceded the taxonomy. He explained that a cube could clean the sides and ceiling of a corridor in one pass, while a gray ooze crept along waiting for something to drop on it.
 - Glabbagool saw in Zalthir a model for moving silently and taking an opponent by surprise. When Gyrgum questioned an ooze’s capacity for hitting things, all four pseudopods went up. Zalthir reminded him that he had seen the two of them fight together. Glabbagool attempted the dignity of a monk pose by holding very still.
 
 ### The Journey to the Deep Gnome Enclave
@@ -110,7 +110,7 @@ A deep gnome whom the Duergar accused of stealing a stone. According to Tork, he
 
 ### Glabbagool
 
-Zalthir’s Shadow Apprentice, an intelligent grey ooze formerly shaped like a gelatinous cube. His affection for the gnomes dated back to those cube days. He remembered what it was like to fill a hallway, move unseen, and take prey by surprise, qualities that helped him recognize a calling when he saw Zalthir. His four pseudopods served as his answer to Gyrgum’s doubts about his ability to punch.
+Zalthir’s Shadow Apprentice, an intelligent gray ooze formerly shaped like a gelatinous cube. His affection for the gnomes dated back to those cube days. He remembered what it was like to fill a hallway, move unseen, and take prey by surprise, qualities that helped him recognize a calling when he saw Zalthir. His four pseudopods served as his answer to Gyrgum’s doubts about his ability to punch.
 
 ## Items
 

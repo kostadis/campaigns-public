@@ -293,7 +293,7 @@ A stone walkway extended by a mechanical system embedded in the party’s entran
 
 ### Glabbagool
 
-An intelligent grey ooze, once a gelatinous cube, who accompanied the party. He and Zalthir were both promised as collateral at the House of Mechanus—the modrons’ study of their “mechanical symmetry” deferred until after the descent. He reacts to the fall down the shaft with delight, screaming, “Wee!” while Dawnbringer protests. During Zalthir’s rescue of Thorin, Glabbagool counsels that “one should always be Zen” and wonders whether the resulting airborne embrace involves too much hugging.
+An intelligent gray ooze, once a gelatinous cube, who accompanied the party. He and Zalthir were both promised as collateral at the House of Mechanus—the modrons’ study of their “mechanical symmetry” deferred until after the descent. He reacts to the fall down the shaft with delight, screaming, “Wee!” while Dawnbringer protests. During Zalthir’s rescue of Thorin, Glabbagool counsels that “one should always be Zen” and wonders whether the resulting airborne embrace involves too much hugging.
 
 ### Edvaldo Sedanur
 

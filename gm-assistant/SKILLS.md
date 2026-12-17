@@ -1,6 +1,6 @@
 # gm-assistant skills — canonical index
 
-Workspace-scoped Claude Code skills. **Canonical files** live at `gm-assistant/skills/gm-*/SKILL.md`. **Runtime symlinks** at `.claude/skills/gm-*` point back to those — Claude Code auto-discovers them when you open any project inside the campaigns repo.
+Workspace-scoped GM skills. **Canonical files** live at `gm-assistant/skills/gm-*/SKILL.md`. **Runtime symlinks** at `.claude/skills/gm-*` (Claude Code) and `.agents/skills` (Antigravity) point back to those — both harnesses auto-discover them when you open any project inside the campaigns repo.
 
 Edit the files in `gm-assistant/skills/`. The symlinks update transparently.
 
@@ -69,6 +69,16 @@ Turns a campaign's player battle map (PNG) into photorealistic overhead mood art
 **Triggers:** "photoreal version of the map" • "make map art" • "render the {location} map" • `/gm-map-art [map-png ...]`
 
 **Use when:** You want an evocative picture of a place to show the players, not a map to fight on.
+
+---
+
+#### `gm-token-art` — Roll20 circular VTT tokens and `notes/art/` layout
+
+Creates circular `1254 × 1254` RGBA Roll20 VTT tokens (via Antigravity `image-generator` / Nano Banana or Codex `image_generation` + bundled `scripts/stamp_token.py`) and enforces the single-location `notes/art/` layout across every campaign (`notes/art/tokens/<slug>.png` flat — never split by chapter; `notes/art/prompts/` for prompts/briefs; `notes/art/cards/` for cards; `notes/location_maps/` untouched for maps). Always checks `notes/art/tokens/` before generating or marking `*needs art*`.
+
+**Triggers:** "create the missing tokens" • "generate token art" • "make tokens for the prep" • `/gm-token-art`
+
+**Use when:** A session prep has `*needs art*` rows in its Table Setup checklist, or you want new/refreshed circular VTT tokens.
 
 ---
 
@@ -166,9 +176,9 @@ Every open promise, contract, errand, and personal thread the *party* knows abou
 
 #### `gm-arc` — arcs and sandboxes across sessions
 
-Tracks each campaign's arcs (storylines with a question, possible beats, rulings, and what the party has seen) and sandboxes (places the party lives in for several sessions, with factions and an affordance menu), kept in `clocks.md` and `junctions.md` under `docs/arcs/`. Three verbs: `new` drafts an arc or sandbox for GM confirmation, `record` writes a played session's summary into the arcs as a GM-approved delta, and `mine` searches the thread pool for plot ideas the players already planted. Design rulings are in `working/arc-tracking/DESIGN.md` and `DECISIONS.md`.
+Tracks each campaign's arcs (storylines with a question, possible beats, rulings, and what the party has seen) and sandboxes (places the party lives in for several sessions, with factions and an affordance menu), kept in `clocks.md` and `junctions.md` under `docs/arcs/`. Five verbs: `new` drafts an arc or sandbox for GM confirmation, `import` drafts actor moves from a module playbook, `record` writes a played session's summary into the arcs as a GM-approved delta, `mine` searches the thread pool for plot ideas the players already planted, and `note` stages the GM's post-session thinking in `notes/session_prep/<date>_post_session.md` (leads for `record`, drafts that prep pulls in). Design rulings are in `working/arc-tracking/DESIGN.md` and `DECISIONS.md`.
 
-**Triggers:** "make an arc for…" • "set up the sandbox for…" • "record last session into the arcs" • "what threads touch…" • `/gm-arc new|record|mine`
+**Triggers:** "make an arc for…" • "set up the sandbox for…" • "record last session into the arcs" • "what threads touch…" • "note this for prep" • `/gm-arc new|import|record|mine|note`
 
 **Use when:** A storyline or place needs to carry the GM's intent across several sessions, so session prep stops rediscovering it.
 

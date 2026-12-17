@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Merrygold Brightshine | range: ch002-065 | draft run: 20261210T043155Z | draft sha256: b05cb15a2ae1879829254e153df42b4fbc155b93b25b92844e59544414d8d8e3 | authored sha256: none | verify: pass | published sha256: cc7a1b7c5aef60b3589ff6ec4d0d54fd778d0f5c8ab4352f4ee963061bfcc95a -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Merrygold Brightshine | range: ch002-066 | draft run: 20261217T033216Z | draft sha256: ff3ef4be61d80edf38c7e521dc99b1a7a028af2166123f11ceefa1ce7ba7175f | authored sha256: none | verify: pass | published sha256: 76fddf7b4918105668c82bb45d0a4055e0e73143fe1fa66f5626a3cb6f6dee7a -->
 ---
 subject: Merrygold Brightshine
 type: npc
@@ -6,18 +6,18 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 65
-last_seen: 65
-chapters: [65]
-n_entries: 1
+last_seen: 66
+chapters: [65, 66]
+n_entries: 2
 n_scenes: 0
 n_moments: 0
-range: ch002-065
+range: ch002-066
 source_kind: delta
 ---
 
 ## Identity
 
-Merrygold Brightshine is a short red dragonborn, a disciple of Lathander, and a member of Leilon’s council. [ch 065 / entry]
+Merrygold Brightshine is a short red dragonborn, a priestess of Lathander, and a member of Leilon’s council. She oversees the town’s shrine. [ch 065 / entry; ch 066 / entry]
 
 ## Personality and Motivations
 
@@ -30,10 +30,14 @@ The disappearance of Smithwell and Burnice was personal to her because they had 
 
 ## Last Observed State
 
-At the clearing outside Leilon, Merrygold appealed to Valphine to help gather the children. Smithwell and Burnice remained missing in Merrygold’s account. She had last seen them directly behind her during the evacuation from town. [ch 065 / entry]
+Merrygold was last described as serving on Leilon’s council and overseeing the town’s shrine. [ch 066 / entry]
+
+Status not established in the summaries.
 
 ## Relationships
 
+- **Lathander** — Merrygold is a disciple and priestess of Lathander. [ch 065 / entry; ch 066 / entry]
+- **Leilon’s council** — Merrygold serves as a council member. [ch 066 / entry]
 - **Smithwell and Burnice** were directly behind Merrygold when they left town. [ch 065 / entry]
 - **Bishop Valphine** was the person Merrygold turned to for help gathering the children. [ch 065 / entry]
 
