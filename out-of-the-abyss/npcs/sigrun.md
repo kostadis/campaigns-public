@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Sigrun | range: ch002-080 | draft run: 20261209T004417Z | draft sha256: 9059f412ad0fef47aa916cd721027b089beef80cd959ba38909bdc3d43557e97 | authored sha256: none | verify: pass | published sha256: bc3e3875ce9587be8e246a3d08de94c190d54ea3c26a1a4df4bb5ba93e2715e7 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Sigrun | range: ch002-081 | draft run: 20261216T233408Z | draft sha256: 73f1130897a21b31d0e2ee42fae39b5b898c1f095c46a6dd2f156162dc3fc17d | authored sha256: none | verify: pass | published sha256: 22b2c56b362d8707418c8db0d8ce35d562534b6b8090946c275f8c8f6e86e17f -->
 ---
 subject: Sigrun
 type: npc
@@ -6,25 +6,25 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 76
-last_seen: 80
-chapters: [76, 77, 78, 79, 80]
+last_seen: 81
+chapters: [76, 77, 78, 79, 80, 81]
 n_entries: 5
-n_scenes: 15
+n_scenes: 17
 n_moments: 3
-range: ch002-080
+range: ch002-081
 source_kind: delta
 ---
 
 ## Identity
 
-- Sigrun is a half-elf veteran ranger and Lords’ Alliance archivist. She joined the expedition to map its route and gather information, bringing a survey gadget. When she joined, she claimed no faction allegiance. [ch 076 / 076.01; ch 078 / entry; ch 080 / entry]
+- Sigrun is a half-elf veteran ranger and Lords’ Alliance archivist. She brought a survey gadget to map the expedition’s route and gather information. When she joined, she claimed no faction allegiance. [ch 076 / 076.01; ch 078 / entry; ch 080 / entry]
 - The GM identified her as a 13th-level ranger. She is physically frail, remains mentally sharp, can cast spells, and kept pace with the expedition. [ch 077 / 077.05; ch 078 / 078.06]
 
 ## Personality and Motivations
 
-- Sigrun favors fieldwork and often draws on her years of ranging across the North on foot. She welcomes improvements in equipment, especially the lizard mounts that carry supplies and that she could not afford in her younger days. [ch 076 / entry; ch 077 / 077.05]
-- She treats a map as a record of a place at the time it was surveyed. She enjoys trading sayings about cartography with Thorin and shows others how she works, from using rope to maintain scale to sharing her field notes. [ch 076 / 076.08; ch 077 / 077.05]
-- She believes strong state power protects innocent people. She wants to visit the library of Gravenhollow and urged the party to keep that destination its priority when fighting broke out in Mantol-Derith. She regarded the fighting as an internal Zhentarim matter. [ch 076 / 076.01; ch 077 / entry; ch 080 / 080.02]
+- Sigrun favors fieldwork and draws on her years of ranging across the North on foot. She welcomed the lizard mounts for their carrying capacity and told Gyrgum she would have used them in her younger days if she could have afforded them. [ch 076 / entry; ch 077 / 077.05]
+- She regards a map as a record of a place at the time of survey. She trades sayings about cartography with Thorin and shows others how she works, including how she uses rope to maintain scale. [ch 076 / 076.08; ch 077 / 077.05]
+- She believes strong state power protects innocent people. Eager to visit the library of Gravenhollow, she regarded the fighting in Mantol-Derith as an internal Zhentarim matter and urged the party to seek directions from Ghazrim DuLoc. Obtaining those directions remained her objective during the dispute over Yantha Coaxrock. [ch 076 / 076.01; ch 077 / entry; ch 080 / 080.02; ch 081 / 081.02]
 
 ## History with the Party
 
@@ -45,20 +45,21 @@ source_kind: delta
 - On the final switchbacks to Mantol-Derith, Sigrun examined the chisel work, dated it to three centuries ago, and remarked on the footing the builders expected of travelers. [ch 079 / 079.01]
 - Rainaldus assigned Octavia to bring Sigrun, Rook, and Tuva up after the first lift group. Sigrun was still below when Rainaldus briefed Thorin, Daz, and Gyrgum. [ch 079 / 079.01; ch 079 / 079.04]
 - Sigrun caught up with the party in Mantol-Derith’s East Market alongside Octavia and Tuva. [ch 080 / 080.01]
+- On the way to Ghazrim DuLoc, duergar ambushed Rainaldus’s group and took Octavia. Sigrun returned with Rainaldus and Tuva and told the party that the ambushers had been waiting for them. [ch 081 / 081.03]
 
 ## Last Observed State
 
-Sigrun was with the party in Mantol-Derith’s East Market. Her last recorded action was urging the group to reach Gravenhollow through Ghazrim during the gnomes’ appeal. [ch 080 / 080.01; ch 080 / 080.02]
+Sigrun was back with the party in Mantol-Derith after the ambush. Rainaldus reported Octavia’s abduction, and Sigrun identified the party as the group the duergar had expected. [ch 081 / 081.03]
 
 Status not established in the summaries.
 
 ## Relationships
 
-- **Thorin** became her friend through their shared interest in cartography. By the nineteenth day underground, their recurring sayings about maps were beginning to irritate their companions. [ch 076 / 076.01; ch 076 / 076.08]
-- **Lord Eravien Haund** arranged her place on the expedition. She records observations for him and the Lords’ Alliance. The party’s obligations to the Alliance include keeping her alive. [ch 076 / 076.01; ch 076 / 076.08; ch 077 / 077.05]
-- **Gyrgum** surveyed tunnels with her and contributed a battle account to her notes. When the party questioned whether she was spying, he pointed out how openly she shared her work. After the fall in the ravine, she sent Goodberries down to him and his mount, Luthor. [ch 077 / 077.05; ch 078 / 078.03]
-- **Daz** received advice from Sigrun while preparing to use Speak with Plants in the fungal cavern. She recalled using the spell in a similar situation. [ch 077 / entry; ch 077 / 077.01]
-- **Rainaldus** also wanted to reach Ghazrim during the gnomes’ appeal. He thought Ghazrim might help resolve the market crisis. Sigrun wanted his help reaching Gravenhollow. [ch 080 / 080.02]
+- **Thorin** became her friend through mapmaking. By their nineteenth day underground, their shared cartographic sayings were beginning to irritate their companions. [ch 076 / 076.01; ch 076 / 076.08]
+- **Lord Eravien Haund** arranged her place on the expedition. She records observations for him and the Lords’ Alliance. Keeping her alive is part of the party’s obligation to the Alliance. [ch 076 / 076.01; ch 076 / 076.08; ch 077 / 077.05]
+- **Gyrgum** surveyed tunnels with her and contributed a battle account to her notes. When the party questioned whether she was spying, he pointed out that she showed him her work openly. After his fall in the ravine, she sent Goodberries down to him and his mount, Luthor. [ch 077 / 077.05; ch 078 / 078.03]
+- **Daz** received her advice while preparing to use Speak with Plants in the fungal cavern. She recalled using the spell in a similar situation. [ch 077 / entry; ch 077 / 077.01]
+- **Rainaldus** wanted to reach Ghazrim DuLoc to resolve the market crisis. Sigrun wanted Ghazrim DuLoc’s help reaching Gravenhollow. She went west with Rainaldus’s group and returned with him and Tuva after the duergar took Octavia. [ch 080 / 080.02; ch 081 / 081.03]
 - **Her granddaughter** would have wanted to join the swim in the underground stream, according to Sigrun. [ch 076 / 076.06]
 
 ## Notable Quotes
@@ -77,6 +78,10 @@ Status not established in the summaries.
 
 — Sigrun [ch 080 / entry]
 
+> “They were waiting for you, not us.”
+
+— Sigrun [ch 081 / 081.03]
+
 ## Arc-Score Candidates
 
 - “Sigrun, an experienced ranger and archivist, joins the party to assist with cartography and information gathering.” [ch 076 / 076.01]
@@ -90,6 +95,7 @@ Status not established in the summaries.
 - “Sigrun tossed down a bag of Goodberries, and Gyrgum fed one to his irritated mount, ate one himself, and named the lizard Luthor.” [ch 078 / 078.03]
 - “Sigrun studied the chisel work on the path and dated it to three centuries ago.” [ch 079 / 079.01]
 - “Sigrun said reaching Gravenhollow through Ghazrim was their priority.” [ch 080 / 080.02]
+- “Sigrun had noticed whom the ambushers expected.” [ch 081 / 081.03]
 
 ## Secrets
 _(none authored)_

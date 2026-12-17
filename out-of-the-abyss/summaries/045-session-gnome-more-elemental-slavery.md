@@ -254,7 +254,7 @@ Thorin asked the price of the "Vaultmaster 9000," and Gyrgum chimed in with a wh
   - The cost is 200 gold for labor and 200 for parts, against about 500 for a typical enchanted weapon.
   - The GM: "I'm seeding into my margin."
 - Gyrgum finishes with exactly 1,024 gold pieces. Starlace offers to buy spare magic items.
-- The GM notes the elemental gem in the party inventory is no longer cursed, since Entémoch's Doom is gone.
+- The GM notes the elemental gem in the party inventory is no longer cursed, since Ogrémoch's Bane is gone.
 - The party sells studded leather armor +2 to Starlace for 600 gold pieces after both sides roll natural 20s on persuasion.
   - The armor went untaken because no one is a rogue and it gives only AC 14.
   - Base price was 500, set by opposed persuasion; Gyrgum rolled for the party.
@@ -359,7 +359,7 @@ A fantastic piece of enchanted studded leather armor that was in the party's inv
 Thorin's shield, enchanted to +1 by Starlace for 270 gold pieces after the 10% discount (300 before), bringing Thorin's armor class to 20. Thorin chose the shield because it has fewer upgrade opportunities than armor.
 
 ### Cursed Elemental Gem
-An elemental gem that was previously cursed but is no longer cursed after the party released Entémoch's boon and got rid of Entémoch's Doom. Gyrgum offered it for sale and removed the cursed note from the party inventory.
+An elemental gem that was previously cursed but is no longer cursed after the party released Entémoch's boon and got rid of Ogrémoch's Bane. Gyrgum offered it for sale and removed the cursed note from the party inventory.
 
 ### Vaultmaster Locking Scabbard
 A custom-made scabbard designed by Valimor Brightgem for Dawnbringer. It features a locking mechanism to prevent theft, and since Dawnbringer "doesn't quite have a blade," it hooks her in so she won't fall out. Valimor explicitly denied it was the "Vaultmaster 9000." Purchased by Thorin for 180 gold pieces after the 10% discount (200 before). Dawnbringer is pleased to finally have a proper scabbard to fit in.

@@ -9,13 +9,13 @@ The crossing was only sixty feet, but difficult terrain and the party’s horse-
 
 Daz then realized his attuned Stonespeaker Crystal could let him speak with the cavern’s plants. The GM confirmed that fungi counted for this encounter. Daz proposed asking them to clear the difficult terrain, withhold their spores, and keep the duergar away from the party. Zalthir offered to fly him into the center, where a thirty-foot radius could cover most of the crossing, though the group ultimately advanced in stages instead.
 
-The plants revealed that previous travelers had passed through and remained: “Well, they came, and they died, and they stayed.” Investigation showed that the duergar had suffered bludgeoning and cutting injuries rather than dying from spores. Their killers were creatures the plants called the Keepers, described as having long claws and beaks. Rainaldus identified them as Hooked Horrors, and the plants indicated where they lurked.
+The plants revealed that previous travelers had passed through and remained: “Well, they came, and they died, and they stayed.” Investigation showed that the duergar had suffered bludgeoning and cutting injuries rather than dying from spores. Their killers were creatures the plants called the Keepers, described as having long claws and beaks. Rainaldus identified them as Hook Horrors, and the plants indicated where they lurked.
 
 Further examination revealed that the vegetation and duergar belonged to one enormous organism. Daz could not simply address the duergar as plants; instead, he spoke to the spores coating them and directed those spores to move their hosts. He established a clear path, suppressed spore releases, and arranged the affected servants into a defensive line. Additional crystal charges extended the safe area as the party advanced.
 
 Zalthir flew overhead to provide reconnaissance and placed their allies in magical darkness. His wingbeats stirred spores, however, and he noticed the danger before crossing beyond the controlled area. Gyrgum considered using consecutive dashes to reach the exit, but stayed with the group rather than risk disturbing the uncontrolled growth. Thorin moved toward the front, positioning himself to cover the others as they passed.
 
-The noise of mounts, rustling plants, and shuffling duergar alerted two Hooked Horrors. They dashed into the cleared terrain, benefiting from the same easy footing the party had created, but the servants blocked a direct approach. Zalthir struck one Horror three times and grappled it. Thorin attacked the same creature with Dawnbringer, then knocked it prone and frightened it. The commanded duergar attacked with war picks, mostly missing, though one blow dealt damage.
+The noise of mounts, rustling plants, and shuffling duergar alerted two Hook Horrors. They dashed into the cleared terrain, benefiting from the same easy footing the party had created, but the servants blocked a direct approach. Zalthir struck one Horror three times and grappled it. Thorin attacked the same creature with Dawnbringer, then knocked it prone and frightened it. The commanded duergar attacked with war picks, mostly missing, though one blow dealt damage.
 
 Gyrgum finished the wounded Horror with a third-level Guiding Bolt dealing thirty damage. Its body fell within the controlled zone without stirring a spore cloud. Daz advanced the protective area again, taking care to keep Rook inside it. The remaining Horror disengaged and fled. Although Thorin raised the possibility of pursuing it for treasure, the party chose to leave. They crossed without needlessly slaughtering the cavern’s inhabitants or destroying the fungal growth.
 
@@ -52,11 +52,11 @@ The party continued through the Underdark and reached a rope bridge. The session
 - Daz understands the dead travelers as nourishment for the cavern’s growth.
 - Investigation reveals that the duergar were killed by bludgeoning and cutting damage rather than spores.
 - Daz initially speculates about armed undead skeletons. Further questioning identifies the killers as the Keepers.
-- The plants describe the Keepers as having long claws and beaks. Rainaldus recognizes them as Hooked Horrors.
+- The plants describe the Keepers as having long claws and beaks. Rainaldus recognizes them as Hook Horrors.
 - The plants indicate the creatures’ location in the cavern. Daz asks the vegetation to hinder their approach while opening a clear route for the party.
 - Daz tries asking the nearby plants to pass instructions to their friends throughout the cavern. The GM rules that this will not extend the effect.
 - On a nature or arcana check, Daz rolls a 29. The party realizes the plants and servants are parts of one organism, but that speaking to the vegetation does not directly command the duergar.
-- Daz instead addresses the spores covering the servants, asking them to move their hosts into a defensive line toward the Hooked Horrors.
+- Daz instead addresses the spores covering the servants, asking them to move their hosts into a defensive line toward the Hook Horrors.
 - Only servants within the current area can be directed. The GM marks those affected and calls for initiative to resolve movement in order.
 
 ### Navigating the Spore Cavern
@@ -73,12 +73,12 @@ The party continued through the Underdark and reached a rope bridge. The session
 - Gyrgum affirms: “But… You know, I'm with you guys. I'm with you guys. I'm not worrying about that.”
 - Daz moves forward and spends another charge, bringing more servants within reach and arranging them along a defensive line.
 - Thorin advances near the front, ready to cover the party’s passage if the Horrors attack.
-- Two Hooked Horrors dash toward the group, drawn by the noisy mounts, moving vegetation, and shuffling servants.
+- Two Hook Horrors dash toward the group, drawn by the noisy mounts, moving vegetation, and shuffling servants.
 - The cleared terrain also speeds the Horrors’ approach. The defensive line prevents them from simply running straight at the party.
 
-### Combat with the Hooked Horrors
-#### The party engages in a tactical battle against a pair of Hooked Horrors while navigating the spore-infested cavern.
-- Two Hooked Horrors spend their actions dashing into position and do not attack on that approach.
+### Combat with the Hook Horrors
+#### The party engages in a tactical battle against a pair of Hook Horrors while navigating the spore-infested cavern.
+- Two Hook Horrors spend their actions dashing into position and do not attack on that approach.
 - Before engaging, Zalthir asks how Thorin’s Sentinel ability works. Thorin explains that nearby enemies attacking someone else or disengaging can provoke an opportunity attack, and that a successful opportunity attack stops their movement for that turn.
 - Rainaldus warns that the Horrors have blindsight. The GM describes them as vicious brutes without an identified special vulnerability; their armor class is 15.
 - Zalthir lands three blows on one Horror for 13, 17, and 17 damage, grappling it after the first hit and gaining advantage on subsequent attacks.
@@ -147,7 +147,7 @@ The party continued through the Underdark and reached a rope bridge. The session
 
 ## Locations
 ### Spore-Infested Cavern
-A large cavern with a thirty-foot ceiling, heavily infested with fungal spores and moss, creating difficult terrain. It is inhabited by immobile duergar spore servants and predatory Hooked Horrors. The duergar and the surrounding plant life are part of a single massive organism.
+A large cavern with a thirty-foot ceiling, heavily infested with fungal spores and moss, creating difficult terrain. It is inhabited by immobile duergar spore servants and predatory Hook Horrors. The duergar and the surrounding plant life are part of a single massive organism.
 
 The party needs to cross approximately sixty feet. Daz establishes successive thirty-foot-radius areas of cleared terrain and suppressed spores, using the servants as a defensive screen. The cleared ground also benefits approaching predators. Wingbeats and falling bodies are potential sources of spore disturbance outside the controlled area.
 
@@ -166,7 +166,7 @@ Daz’s Shield Guardian construct, newly named after the chess piece. It acknowl
 Rook enjoys nightly chess with Daz, sets up the board itself, and uses its necklace piece in the game. It taps the board when Daz becomes distracted by Octavia. After winning this session’s match, it indicates that their score stands at one game each.
 
 ### Rainaldus
-An ally traveling with the party who suggests a tight formation to cross the cavern or using fire to clear the path. He recognizes the description of the Keepers as Hooked Horrors and provides tactical information about their blindsight.
+An ally traveling with the party who suggests a tight formation to cross the cavern or using fire to clear the path. He recognizes the description of the Keepers as Hook Horrors and provides tactical information about their blindsight.
 
 He continues taking notes during the subsequent days of travel.
 
@@ -185,17 +185,17 @@ She spends an hour examining Zalthir’s gauntlet, naming rivets and studying it
 Her interest shifts to Daz’s control amulet, including whether it has a manual. She sets it down, forgets it, and later worries she has lost it. Her fascination is paired with easy distraction and forgetfulness.
 
 ### Duergar Spore Servants
-Duergar killed by Hooked Horrors and subsequently overtaken by fungal spores. Their bodies bear bludgeoning and cutting injuries. They form part of one massive organism with the local flora.
+Duergar killed by Hook Horrors and subsequently overtaken by fungal spores. Their bodies bear bludgeoning and cutting injuries. They form part of one massive organism with the local flora.
 
 Daz directs the spores covering the servants rather than commanding the duergar directly. Those within his effective area form a defensive line and attack the Horrors. They move slowly, understand simple instructions, and use war picks, but lack their former magical abilities and cannot enlarge themselves. Most attacks miss, though one deals six damage. Unengaged servants continue ignoring the party.
 
-### Hooked Horrors
+### Hook Horrors
 Large, vicious subterranean predators with long claws and beaks, referred to by the fungal life as the Keepers. They possess blindsight and killed the duergar in the cave. They are not undead.
 
 Two approach in response to the noise of the crossing. One is grappled by Zalthir, struck and disabled by Thorin, and slain by Gyrgum’s Guiding Bolt. The other disengages and flees after being surrounded. The party leaves its lair unexplored.
 
 ### Glabbagool
-An intelligent gelatinous ooze traveling with the party. It raises four eye stalks to watch Octavia inspect Zalthir’s gauntlet.
+An intelligent gray ooze traveling with the party. It raises four eye stalks to watch Octavia inspect Zalthir’s gauntlet.
 
 Zalthir claims it has been naming the gauntlet’s rivets. Glabbagool is horrified to discover this supposed assignment and protests that it was never told to do so.
 
@@ -208,10 +208,10 @@ For this encounter, the GM allows communication with fungi, terrain clearing, sp
 ### Giant Lizards
 Large, horse-sized mounts used for Underdark travel. They have their own thirty-foot movement speed, and their size limits Zalthir’s transport options.
 
-Their noise contributes to alerting the Hooked Horrors. Sigrun praises their convenience and carrying capacity, while Gyrgum particularly appreciates their saddlebags.
+Their noise contributes to alerting the Hook Horrors. Sigrun praises their convenience and carrying capacity, while Gyrgum particularly appreciates their saddlebags.
 
 ### Dawnbringer
-A sentient sword wielded by Thorin that emits radiant light. Thorin uses it one-handed alongside his shield against the grappled Hooked Horror, dealing eight and ten damage with his initial strikes.
+A sentient sword wielded by Thorin that emits radiant light. Thorin uses it one-handed alongside his shield against the grappled Hook Horror, dealing eight and ten damage with his initial strikes.
 
 Its additional damage against undead does not apply to the Horrors.
 
@@ -250,7 +250,7 @@ She combines mapping with meticulous written observations for Lord Eravien and o
 
 *The fungal network’s explanation of what happened to earlier travelers.*
 
-**Daz negotiates with the cavern’s fungi to clear terrain, suppress spores, and direct the servants into a defensive wall while the party deals with the Hooked Horrors.**
+**Daz negotiates with the cavern’s fungi to clear terrain, suppress spores, and direct the servants into a defensive wall while the party deals with the Hook Horrors.**
 
 *The plan preserves the servants and fungal growth while creating a route across.*
 
@@ -264,7 +264,7 @@ She combines mapping with meticulous written observations for Lord Eravien and o
 
 *Thorin takes stock after combining his attacks with Zalthir’s hold.*
 
-**Thorin knocks a Hooked Horror prone and frightened, then Gyrgum finishes it with a radiant bolt of guiding light, dropping it dead within the safe zone just before it could trigger a spore eruption.**
+**Thorin knocks a Hook Horror prone and frightened, then Gyrgum finishes it with a radiant bolt of guiding light, dropping it dead within the safe zone just before it could trigger a spore eruption.**
 
 *A coordinated finish that preserves the party’s controlled crossing.*
 

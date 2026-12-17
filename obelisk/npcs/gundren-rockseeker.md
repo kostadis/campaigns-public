@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Gundren Rockseeker | range: ch001-017 | draft run: 20261116T205432Z | draft sha256: f59f591e802123c30091d71235a9975ece9412dea787dc3c6701598a686d06c3 | authored sha256: f9403970af3a52c2f8ce3af6576205fe076bc550d93146eb8d1b9ad410764f09 | verify: pass | published sha256: 4afe5ded35fe7696c7edf3bde756264e7f0794efa7ffb793de0454774713af7f -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Gundren Rockseeker | range: ch001-018 | draft run: 20261210T192656Z | draft sha256: 6a522c31668b71050d587dc9cd96a592762ea3ace91091141e807d24d1ddc6a5 | authored sha256: f9403970af3a52c2f8ce3af6576205fe076bc550d93146eb8d1b9ad410764f09 | verify: pass | published sha256: 2cec55610723df0b5c6b498102797928705476e3930198eb1e9fd72be2d0be47 -->
 ---
 subject: Gundren Rockseeker
 type: npc
@@ -6,28 +6,30 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 1
-last_seen: 17
-chapters: [1, 2, 4, 5, 6, 7, 13, 14, 15, 16, 17]
-n_entries: 6
-n_scenes: 32
-n_moments: 6
-range: ch001-017
+last_seen: 18
+chapters: [1, 2, 4, 5, 6, 7, 13, 14, 15, 16, 17, 18]
+n_entries: 7
+n_scenes: 35
+n_moments: 7
+range: ch001-018
 source_kind: delta
 ---
 
 ## Identity
-Gundren Rockseeker is a dwarf merchant and the eldest brother of Tharden and Nundro Rockseeker. The brothers claimed to have rediscovered Wave Echo Cave. He originally hired Zenvon Forepot to deliver provisions to Phandalin for 19 gold pieces. [ch 002 / 002.01; ch 005 / 005.02; ch 001 / entry]
+Gundren Rockseeker is a dwarf merchant and patron of the party. He is the eldest brother of Tharden and Nundro Rockseeker; the three claimed to have rediscovered Wave Echo Cave. [ch 002 / 002.01; ch 005 / 005.02; ch 018 / entry]
 
-He now has a formal mining partnership with the party, granting them ten percent of the Wave Echo Cave operation’s gross, before taxes and expenses. [ch 017 / 017.07]
+- **Original employer:** He hired Zenvon Forepot to deliver provisions to Phandalin for 19 gold pieces. [ch 001 / entry]
+- **Mining partner:** He has a witnessed mining partnership with the party. It grants them ten percent of the Wave Echo Cave operation's gross, before taxes and expenses. [ch 017 / 017.07]
+- **One individual throughout:** The evidence describes one Gundren. The doppelganger posing as the Drow "Nisrell Bao" was a separate actor that bought and carried him. [ch 015 / 015.01; ch 015 / 015.02]
+- **Other doppelganger:** A later doppelganger impersonated Lhupo, not Gundren. [ch 018 / 018.01]
 
 ## Personality and Motivations
-Gundren is excited by archaeological adventure and regards Wave Echo Cave as the adventure of a lifetime. He describes its prospects in terms of a magical artifact and valuable Mithral Silver deposits. [ch 015 / entry; ch 017 / 017.07]
-
-He expresses strong gratitude for his rescue, gives the party a finely crafted quarterstaff, and welcomes proper food and a drink after captivity. [ch 017 / entry; ch 017 / 017.05; ch 017 / moment]
-
-He needs help finding his missing brothers and developing the mine. He initially offers a share after expenses, then accepts Zenvon’s counteroffer for a share of the gross and puts the agreement in writing. [ch 017 / 017.07]
-
-He questions arrangements that leave him vulnerable but accepts Zenvon’s explanations about the goblins and cooperates. He refuses hobgoblin meat. [ch 016 / 016.01; ch 016 / 016.02]
+- **Mercenary instinct:** He collected passage money from the other wagon travelers on top of Zenvon's delivery contract. [ch 001 / entry]
+- **Drawn to the cave:** The GM described him as an adventurous, archaeological sort for whom Wave Echo Cave was the adventure of a lifetime. He describes the cave in terms of a magical artifact and Mithral Silver deposits. [ch 015 / entry; ch 017 / 017.07]
+- **Grateful to his rescuers:** He gave the party a finely crafted quarterstaff, and he welcomed a drink and proper food after captivity. [ch 017 / entry; ch 017 / 017.05; ch 017 / moment]
+- **Negotiates, then commits:** He first offered a share after expenses. He accepted Zenvon's counter for a share of the gross and put the terms in writing. [ch 017 / 017.07]
+- **Questions but cooperates:** He questions arrangements that leave him exposed, yet accepts Zenvon's explanations and cooperates. He refused hobgoblin meat. [ch 016 / 016.01; ch 016 / 016.02]
+- **Driven by fear for his brothers:** Before the party left for the cave, he quietly voiced fear for Nundro. He stopped himself mid-sentence before naming "the spider." He pleaded, "Bring my brothers out." [ch 018 / entry; ch 018 / moment]
 
 ## History with the Party
 - Gundren hired Zenvon Forepot to deliver provisions to Phandalin for 19 gold pieces, then rode ahead with his escort, Sildar Hallwinter, to meet the wagon at Barthen's Provisions. [ch 001 / entry; ch 001 / 001.01]
@@ -67,22 +69,36 @@ He questions arrangements that leave him vulnerable but accepts Zenvon’s expla
 - During the return journey, Gundren requested his map and explained that Nundro and Tharden had gone missing while prospecting ahead. He asked for the party’s help and described the cave’s magical artifact and Mithral Silver deposits. [ch 017 / 017.07]
 - At the Stonehill Inn, Tuck embraced Gundren and celebrated Zenvon’s fulfilled rescue promise. Elsa expressed relief, and Gundren confirmed that he was alive and requested a drink. [ch 017 / 017.06; ch 017 / moment]
 - Gundren formalized the mining partnership with Sildar and Toblen as witnesses. Veyra amended and approved the document; the party secured ten percent of the gross before taxes and expenses, with clearing the cave central to the arrangement. [ch 017 / 017.07]
+- **Stocking the expedition:** Before the party left Phandalin, Gundren gave them supplies and a supply list. He reviewed his map with them and urged them to bring his brothers out. [ch 018 / entry; ch 018 / 018.03]
+- **Fear for Nundro:** Gundren quietly told Zenvon that Nundro had been "in that hole a week with whoever killed." He paused, then said "with the spider." [ch 018 / 018.03; ch 018 / moment]
+- **Goblins in town:** When Lhupo's goblins arrived at the Stonehill Inn, Zenvon briefly worried they would see Gundren, whom they had once called "the food" and an offering. He was reminded that things had moved on. Gundren is not shown acting in this scene. [ch 018 / 018.01]
+- **Halia's interest:** Halia Thornton told Zenvon, "A little bird tells me the Rockseeker's mine has a door." Zenvon deflected. [ch 018 / 018.03]
+- **Tharden found dead:** In Wave Echo Cave, the party found a dwarf's body, dead at least a week, among mining supplies. From Gundren's description, Zenvon identified it as Tharden Rockseeker. Zenvon took and attuned a cloak of protection from Tharden's remains. [ch 018 / 018.05; ch 018 / moment]
+- **Not in the cave:** Gundren did not enter Wave Echo Cave. The party confirmed he was not in the cave with them. [ch 018 / entry; ch 018 / 018.05]
 
 ## Last Observed State
-Alive and back at the Stonehill Inn in Phandalin, Gundren has completed the witnessed mining agreement with the party. The session ends with the contract settled and the party preparing to rest. [ch 017 / moment; ch 017 / 017.07]
-
-His brothers are missing. He suspects they reached Wave Echo Cave or encountered other interested parties, but he does not know their fate. [ch 017 / 017.07]
+- **Last seen:** Gundren was last shown alive and acting in Phandalin. He handed over supplies, a list and his map, and asked the party to bring his brothers out. He did not go into Wave Echo Cave. [ch 018 / entry; ch 018 / 018.03; ch 018 / 018.05]
+- **Current status:** No later item shows him. His current location and status after the party's departure are not established in the summaries.
+- **Tharden Rockseeker:** Found dead in Wave Echo Cave, dead at least a week. [ch 018 / 018.05]
+- **Nundro Rockseeker:** Gundren fears Nundro has been in the cave for a week. Status not established in the summaries. [ch 018 / moment]
+- **News of Tharden:** Whether Gundren knows of Tharden's death is not established.
+- **Partnership:** The mining partnership with the party stands as agreed. [ch 017 / 017.07]
 
 ## Relationships
-- **Zenvon Forepot and the party:** His rescuers and mining partners. Gundren expresses gratitude and agrees to give them ten percent of the operation’s gross. [ch 017 / 017.05; ch 017 / 017.07]
-- **Pip Thistlewick and Veyra:** Pip caught Gundren’s fleeing abductor; Veyra killed it. Veyra later reviewed and amended the partnership contract. [ch 015 / 015.04; ch 017 / 017.07]
-- **Tharden and Nundro Rockseeker:** His brothers and fellow discoverers of Wave Echo Cave. They went ahead to prospect and are missing; Gundren seeks help finding them. [ch 005 / 005.02; ch 017 / 017.07]
-- **Sildar Hallwinter:** His escort and fellow ambush victim, later a witness to the mining contract. Gundren cites the backing of the Lords’ Alliance and Lord Neverember for the operation. [ch 004 / 004.01; ch 017 / 017.07]
-- **Elmina Barthen:** A close friend who urgently requested his rescue. [ch 001 / 001.04]
-- **Toblen Stonehill and Tuck Stonehill:** Toblen remembers his business as beneficial to Phandalin and witnesses the contract. Tuck embraces him on his return. [ch 002 / 002.01; ch 017 / 017.06; ch 017 / 017.07]
-- **The Black Spider and Iarno Albrek:** Gorl reported that the Spider wanted Gundren held at Cragmaw Castle. The DM connected Iarno to responsibility for his capture. [ch 013 / 013.03; ch 007 / 007.07]
-- **King Grol and Nisrell Bao:** Grol sold him to Nisrell, a disguised doppelganger. Both were killed during the rescue. [ch 015 / 015.01; ch 015 / 015.02; ch 015 / 015.04]
-- **Lhupo:** Initially expected to eat him as an offering, accepted Zenvon’s prohibition, attacked his abductor, and later approved his departure with Zenvon. [ch 014 / 014.04; ch 015 / 015.03; ch 017 / 017.05]
+- **Zenvon Forepot and the party:** His rescuers and mining partners. He equips them for the cave and entrusts them with recovering his brothers. [ch 017 / 017.07; ch 018 / 018.03]
+- **Pip Thistlewick and Veyra:** Pip caught Gundren's fleeing abductor and Veyra killed it. Veyra later amended the partnership contract. [ch 015 / 015.04; ch 017 / 017.07]
+- **Tharden Rockseeker:** His brother and fellow discoverer of the cave. He went ahead to prospect and was found dead in Wave Echo Cave. [ch 005 / 005.02; ch 017 / 017.07; ch 018 / 018.05]
+- **Nundro Rockseeker:** His brother. He went ahead to prospect; Gundren fears he is in the cave with "the spider." [ch 017 / 017.07; ch 018 / moment]
+- **Sildar Hallwinter:** His escort and fellow ambush victim, later a witness to the contract. Gundren cites the backing of the Lords' Alliance and Lord Neverember for the mine. [ch 004 / 004.01; ch 017 / 017.07]
+- **Elmina Barthen:** A close friend, who urgently asked the party to rescue him. [ch 001 / 001.04]
+- **Toblen Stonehill and Tuck:**
+  - Toblen remembers Gundren's business as good for Phandalin and witnessed the contract. [ch 002 / 002.01; ch 017 / 017.07]
+  - Tuck embraced Gundren on his return. [ch 017 / 017.06]
+- **The Black Spider:** Gorl reported that the Spider wanted Gundren held at Cragmaw Castle. Gundren links "the spider" to Nundro's situation in the cave. [ch 013 / 013.03; ch 018 / moment]
+- **Iarno Albrek:** The DM connected Iarno to responsibility for Gundren's capture. [ch 007 / 007.07]
+- **King Grol and "Nisrell Bao":** Grol sold Gundren to Nisrell, a disguised doppelganger. Both were killed during the rescue. [ch 015 / 015.01; ch 015 / 015.02; ch 015 / 015.04]
+- **Lhupo and her goblins:** Lhupo first expected to eat Gundren as an offering. She accepted Zenvon's prohibition, attacked his abductor, and later approved his departure with Zenvon. Her goblins once called him "the food." [ch 014 / 014.04; ch 015 / 015.03; ch 017 / 017.05; ch 018 / 018.01]
+- **Halia Thornton:** She was spoken of as wanting to know what is in "the Rockseeker's mine." [ch 018 / 018.03]
 
 ## Notable Quotes
 > "People who get taken don't always come back." — Tuck Stonehill [ch 002 / moment]
@@ -100,13 +116,25 @@ His brothers are missing. He suspects they reached Wave Echo Cave or encountered
 > "Zenvon said he would bring you back, and he did."
 > — Tuck [ch 017 / moment]
 
+> "Nundro, brother, has been in that hole a week with whoever killed — with the spider."
+> — Gundren Rockseeker [ch 018 / moment]
+
+> "Bring my brothers out."
+> — Gundren Rockseeker [ch 018 / 018.03]
+
+> "A little bird tells me the Rockseeker's mine has a door,"
+> — Halia Thornton [ch 018 / 018.03]
+
 ## Arc-Score Candidates
-- “Four darts kill the doppelganger, rescuing Gundren.” [ch 015 / 015.04]
-- “Gundren accepts the explanation and agrees to stay in the room.” [ch 016 / 016.02]
-- “Searching it yields a map to Wave Echo Cave.” [ch 017 / 017.04]
-- “The party chooses to return to Phandalin with Gundren.” [ch 017 / 017.04]
-- “Tuck rushes to embrace Gundren and celebrates Zenvon’s fulfilled promise.” [ch 017 / 017.06]
-- “The party secures ten percent of the gross, before taxes and expenses, and formally enters the Wave Echo Cave partnership.” [ch 017 / 017.07]
+- "Four darts kill the doppelganger, rescuing Gundren." [ch 015 / 015.04]
+- "Gundren accepts the explanation and agrees to stay in the room." [ch 016 / 016.02]
+- "Searching it yields a map to Wave Echo Cave." [ch 017 / 017.04]
+- "The party chooses to return to Phandalin with Gundren." [ch 017 / 017.04]
+- "Tuck rushes to embrace Gundren and celebrates Zenvon's fulfilled promise." [ch 017 / 017.06]
+- "The party secures ten percent of the gross, before taxes and expenses, and formally enters the Wave Echo Cave partnership." [ch 017 / 017.07]
+- "Gundren hands over supplies and a list, and reviews his map with the party before urging them: "Bring my brothers out."" [ch 018 / 018.03]
+- "From Gundren's description, Zenvon realizes it is Tharden Rockseeker, one of Gundren's brothers." [ch 018 / 018.05]
+- "The party confirms Gundren himself is not in the cave with them." [ch 018 / 018.05]
 
 ## Secrets
 _(none authored)_

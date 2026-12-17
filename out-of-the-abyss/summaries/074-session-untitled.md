@@ -221,7 +221,7 @@ A dwarven warrior of Clan Feldrun whose group was previously wiped out in the Un
 The destruction of her expedition also cost Clan Feldrun its claim to a stretch of the deep, now restored in Thorin’s name. She joins the new Ember Vanguards’ celebration of the party. Later, a minor lord’s dismissive reference to her mushroom stories highlights how little weight her warnings had carried before the runner arrived.
 
 ### Glabbagool
-A sentient grey ooze traveling with the party. He is particularly fond of Rothé cheese and, when prompted by Zalthir, demonstrates surprising grace by using a thin pseudopod to sample gourmet food. He also provides a sophisticated chemical breakdown of flavors, astonishing Lord Eravien.
+A sentient gray ooze traveling with the party. He is particularly fond of Rothé cheese and, when prompted by Zalthir, demonstrates surprising grace by using a thin pseudopod to sample gourmet food. He also provides a sophisticated chemical breakdown of flavors, astonishing Lord Eravien.
 
 His telepathy reaches the party during Bruenor’s offer, allowing him to ask whether his promised place of honor includes cheese. He later urges the group toward Eravien in hopes of another helping.
 

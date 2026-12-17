@@ -342,7 +342,7 @@ A doppelganger who posed as the scholar Edvaldo Sedanur before fleeing in halfli
 
 ### Glabbagool
 
-A sentient grey ooze accompanying the party, observing the events with curiosity and reacting with interest when doppelgangers and shapeshifting are discussed. Its eye sockets float closer together as it studies Edvaldo. The party speculates about whether Glabbagool might train itself into other shapes, wear armor and clothing to imitate a humanoid, or someday take a wizard level. The House of Mechanus remains eager to study its movements alongside Zalthir's.
+A sentient gray ooze accompanying the party, observing the events with curiosity and reacting with interest when doppelgangers and shapeshifting are discussed. Its eye sockets float closer together as it studies Edvaldo. The party speculates about whether Glabbagool might train itself into other shapes, wear armor and clothing to imitate a humanoid, or someday take a wizard level. The House of Mechanus remains eager to study its movements alongside Zalthir's.
 
 ### Manshoon
 

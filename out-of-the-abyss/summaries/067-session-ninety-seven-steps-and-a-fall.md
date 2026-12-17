@@ -305,7 +305,7 @@ A Watcher and lieutenant to Kalan Strongbranch who is present during the afterma
 
 ### Glabbagool
 
-An intelligent grey ooze serving as a companion to the party. It stores the High Tower key inside itself for safekeeping and seems proud of the responsibility. At the House of Mechanus, Glabbagool agrees alongside Zalthir to be studied by Spanner and the modrons in exchange for the tools needed to address the dormant gears.
+An intelligent gray ooze serving as a companion to the party. It stores the High Tower key inside itself for safekeeping and seems proud of the responsibility. At the House of Mechanus, Glabbagool agrees alongside Zalthir to be studied by Spanner and the modrons in exchange for the tools needed to address the dormant gears.
 
 ### Kalan Strongbranch
 

@@ -801,6 +801,106 @@ def cmd_deferred(args):
     return 0
 
 
+_DRAFT_RE = re.compile(r"^\s*-\s+\*\*(D\d+)\*\*\s+·\s+state:\s+`([^`]*)`\s+·\s*(.*)$")
+_DRAFTS_SECTION = "Ideas and rulings (drafts)"
+_FILE_RE = re.compile(r"[\w./-]+\.(md|ya?ml|json)\b")
+_DRAFT_START_RE = re.compile(r"^\s*[-*]\s+\*\*D\d+\*\*")
+_WOULD_GO_RE = re.compile(r"\*\*Would go to:\*\*\s*(.*)")
+_STATE_RE = re.compile(r"^(open|pulled \d{4}-\d{2}-\d{2} → \S.*|dropped \d{4}-\d{2}-\d{2})$")
+
+
+def _target(text):
+    """The text after **Would go to:**, cut at '. Text:' when the draft carries its own text."""
+    m = _WOULD_GO_RE.search(text)
+    return m.group(1).split(". Text:")[0].strip() if m else ""
+
+
+def drafts(campaign_dir, include_closed=False):
+    """Drafts in every notes/session_prep/*_post_session.md. A `##`-`####` heading resets the
+    section target; an unindented line starting `**Would go to:**`, before the section's first
+    draft, sets it. Lines inside a <details> block (one opened at the start of a line) are skipped.
+    Errors: a state that isn't open / pulled <date> → <path> / dropped <date>; an id used twice in
+    one file; a `- **D<n>**` line not in the draft form, or outside `## Ideas and rulings (drafts)`; a section target after drafts; an
+    unclosed <details>. A row's `details` is True when a <details> block follows the draft line
+    directly (the draft owns it); `warning` is set when its target names no file."""
+    out, errors = [], []
+    pattern = os.path.join(campaign_dir, "notes", "session_prep", "*_post_session.md")
+    for path in sorted(glob.glob(pattern)):
+        rel = os.path.relpath(path, campaign_dir)
+        target, in_details, seen, section_has_drafts = "", 0, {}, False
+        h2, last_draft, last_nonblank = "", None, 0
+        for n, line in enumerate(_read(path, errors), 1):
+            if re.match(r"^\s*<details", line) and not in_details:
+                in_details = n
+                if last_draft and last_draft["line"] == last_nonblank:
+                    last_draft["details"] = True
+            if in_details:
+                if "</details>" in line:
+                    in_details = 0
+                continue
+            if line.strip():
+                last_nonblank = n
+            if re.match(r"^#{2,4}\s", line):
+                target, section_has_drafts = "", False
+                if line.startswith("## "):
+                    h2 = line[3:].strip()
+                continue
+            m = _DRAFT_RE.match(line)
+            if not m:
+                if _DRAFT_START_RE.match(line):
+                    errors.append(f"{rel}:{n}: draft line not in the form "
+                                  "- **D<n>** · state: `<state>` · <text>")
+                elif line.startswith("**Would go to:**"):
+                    if section_has_drafts:
+                        errors.append(f"{rel}:{n}: a section's **Would go to:** must come before "
+                                      "its drafts")
+                    else:
+                        target = _target(line)
+                continue
+            if h2 != _DRAFTS_SECTION:
+                errors.append(f"{rel}:{n}: draft line outside ## {_DRAFTS_SECTION}")
+                continue
+            section_has_drafts = True
+            did, state_text, text = m.group(1), m.group(2).strip(), m.group(3).strip()
+            if did in seen:
+                errors.append(f"{rel}:{n}: duplicate draft id {did} (first at line {seen[did]})")
+                continue
+            seen[did] = n
+            if not _STATE_RE.match(state_text):
+                errors.append(f"{rel}:{n}: {did} has state {state_text!r}; want open, "
+                              "pulled <yyyy-mm-dd> → <path>, or dropped <yyyy-mm-dd>")
+                continue
+            own = _target(text)
+            row = {"file": rel, "line": n, "id": did, "state": state_text.split()[0],
+                   "state_text": state_text, "target": own or target,
+                   "text": text.split(". Text:", 1)[1].strip() if own and ". Text:" in text else text,
+                   "details": False, "warning": ""}
+            if row["target"] and not _FILE_RE.search(row["target"]):
+                row["warning"] = "target names no file; ask the GM where it goes"
+            last_draft = row
+            if row["state"] == "open" or include_closed:
+                out.append(row)
+        if in_details:
+            errors.append(f"{rel}:{in_details}: <details> never closed; later drafts would be hidden")
+    return out, errors
+
+
+def cmd_drafts(args):
+    rows, errors = drafts(args.campaign_dir, include_closed=args.all)
+    for e in errors:
+        print(e, file=sys.stderr)
+    if args.json:
+        print(json.dumps(rows, indent=1, ensure_ascii=False))
+    else:
+        for r in rows:
+            extra = " (+ details block)" if r["details"] else ""
+            print(f"  {r['file']}:{r['line']} — {r['id']} → {r['target'] or '?'}: {r['text'][:100]}{extra}")
+            if r["warning"]:
+                print(f"warning: {r['file']}:{r['line']}: {r['id']} {r['warning']}", file=sys.stderr)
+        print(f"{sum(r['state'] == 'open' for r in rows)} open drafts")
+    return 1 if errors else 0
+
+
 def _iso_date(s):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
         raise argparse.ArgumentTypeError(f"invalid date {s!r}, want YYYY-MM-DD")
@@ -852,6 +952,11 @@ def main(argv=None):
     p.add_argument("--campaign-dir", default=".")
     p.add_argument("--json", action="store_true")
     p.set_defaults(fn=cmd_deferred)
+    p = sub.add_parser("drafts", help="drafts in the post-session notes (notes/session_prep/*_post_session.md)")
+    p.add_argument("--campaign-dir", default=".")
+    p.add_argument("--all", action="store_true", help="include pulled and dropped drafts")
+    p.add_argument("--json", action="store_true")
+    p.set_defaults(fn=cmd_drafts)
     args = ap.parse_args(argv)
     if not getattr(args, "fn", None):
         ap.print_help()

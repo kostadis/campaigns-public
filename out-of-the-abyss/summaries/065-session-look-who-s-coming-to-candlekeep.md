@@ -16,7 +16,7 @@ Thorin’s fury was immediate and absolute. After an initial retaliatory strike,
 
 The party debated whether A'lai deserved justice, academic disgrace, or something more inventive. Thorin suggested making the Zhentarim believe A'lai had become an informant, while Glabbagool wondered aloud whether an Avowed wizard dissolved like anyone else. A'lai pleaded, “Keep that thing away from me,” and then began to cry. Despite their complete lack of sympathy, the party kept him alive.
 
-The party stripped A'lai’s High Tower key from him, taking care not to bring the two real keys together. Gyrgum quietly slipped the key to Zalthir, and it was ultimately tucked inside Glabbagool for safekeeping. The grey ooze seemed to grow half a centimeter taller and become “a little less pancakey” with pride at the responsibility.
+The party stripped A'lai’s High Tower key from him, taking care not to bring the two real keys together. Gyrgum quietly slipped the key to Zalthir, and it was ultimately tucked inside Glabbagool for safekeeping. The gray ooze seemed to grow half a centimeter taller and become “a little less pancakey” with pride at the responsibility.
 
 Sensing that remaining in the High Tower lobby, outside the security control room’s door, would be catastrophic, the party moved A'lai out before questioning him further. That decision proved wise when Manshoon’s simulacrum arrived. It conjured a wall of force and shattered the magical door that the two keys were meant to protect, breaching Candlekeep’s inner sanctum through sheer, overwhelming power. He arrived alone and visibly weakened, having expended enormous magical resources and artifacts to penetrate Candlekeep, while the keep’s senior defenders were dead, disgraced, captured, or missing.
 
@@ -234,7 +234,7 @@ What breached Candlekeep this session was **his simulacrum** (GM ruling 2026-08-
 
 ### Glabbagool
 
-An intelligent grey ooze and companion to the party. In the previous session (ch64) he fought alongside the party in the High Tower and stood protectively over the fallen Zalthir.
+An intelligent gray ooze and companion to the party. In the previous session (ch64) he fought alongside the party in the High Tower and stood protectively over the fallen Zalthir.
 
 Glabbagool briefly contemplated whether an Avowed wizard would dissolve like anyone else and frightened A'lai merely by entertaining the possibility. He was ultimately entrusted with hiding one of the real High Tower keys inside his body. The responsibility made him appear half a centimeter taller and “a little less pancakey.”
 

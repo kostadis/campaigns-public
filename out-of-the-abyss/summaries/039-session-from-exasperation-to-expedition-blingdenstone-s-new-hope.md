@@ -26,15 +26,15 @@ Chipgrin then shared valuable information about the Pudding King. He had known t
 
 Chipgrin asked whether the party had noticed anything strange about Blingdenstone's other gnomes. Reflecting on their encounters, they recognized that greed and aggression had become unusually pronounced throughout the settlement. Dorbo's fixation on profit seemed particularly unhinged in the face of an existential threat. The party told Chipgrin about Juiblex and connected the phenomenon to the demonic corruption they had already witnessed in Gracklstugh, Neverlight Grove, and among the kuo-toa. Chipgrin agreed that the influence centered on the Pudding King but was bleeding outward into the entire community.
 
-After Daz used a forceful appeal to prevent the returning leaders from immediately derailing the negotiations, everyone agreed to convene a moot within a few hours. The gathering included Chief Dorbo, Senni, Chief Chipgrin and his Goldwhiskers, Nomi Pathshutter, Gurnik Tapfinger, Kazook Pickshine, and the ghostly Burrow Warden Uth-Jadger. Senni asked Daz to call the meeting to order because he was now leading the effort.
+After Daz used a forceful appeal to prevent the returning leaders from immediately derailing the negotiations, everyone agreed to convene a moot within a few hours. The gathering included Chief Dorbo, Senni, Chief Chipgrin and his Goldwhiskers, Nomi Pathshutter, Gurnik Tapfinger, Kazook Pickshine, and the ghostly Burrow Warden Jadger. Senni asked Daz to call the meeting to order because he was now leading the effort.
 
-Daz summarized the crisis: an amphitheater full of oozes lay beneath Blingdenstone, commanded by a Pudding King heavily influenced by a demon lord of oozes whose corruption was already affecting the settlement's leaders. The party possessed magic that might let them remove the Pudding King directly, but they needed a convincing distraction. Every able-bodied gnome would launch an apparent full-scale assault on the ooze gathering while the party moved covertly to “snatch” the Pudding King and end his control. Uth-Jadger enthusiastically praised the plan as displaying the technical brilliance once associated with the Burrow Wardens.
+Daz summarized the crisis: an amphitheater full of oozes lay beneath Blingdenstone, commanded by a Pudding King heavily influenced by a demon lord of oozes whose corruption was already affecting the settlement's leaders. The party possessed magic that might let them remove the Pudding King directly, but they needed a convincing distraction. Every able-bodied gnome would launch an apparent full-scale assault on the ooze gathering while the party moved covertly to “snatch” the Pudding King and end his control. Jadger enthusiastically praised the plan as displaying the technical brilliance once associated with the Burrow Wardens.
 
 The leaders then began proposing strategic modifications and side quests. Dorbo suggested that the army attack from the Temple of the Steadfast Stone, redirecting the oozes away from Blingdenstone's populated areas. The temple stood within the Rockblight and would first need to be cleansed. Gurnik Tapfinger produced a red spell gem containing the Hallow spell and explained that it must be placed in the temple's menhir. Ogrémoch's Bane would then send servants to dislodge the gem, forcing the party to defend it until its power awakened three temple guardians and cleansed the site.
 
 Gurnik and Nomi Pathshutter delivered an obviously rehearsed exchange explaining that Earth Elementals would be ideal troops against the oozes but could be driven insane by Ogrémoch's Bane. Cleansing the Steadfast Stone would allow the Stoneheart Enclave to protect summoned elementals during the battle. Daz and the others questioned why the army could not simply attack from the north, avoiding the Rockblight entirely. The room's silence revealed the truth: Blingdenstone's leaders had discovered a capable adventuring party and were attempting to use it to solve additional community problems. The leaders hastily praised the northern approach, while Gurnik looked increasingly concerned that his opportunity to have the temple cleansed was slipping away.
 
-The strategic case for the side quests was nevertheless real. Earth Elementals would help the gnome army survive, and completing preparatory tasks would reduce the number of hostile encounters before the final confrontation. Kazook Pickshine warned that ooze acid could destroy the soldiers' weapons and armor. He knew how to make a protective treatment but needed ingredients from Neverlight Grove. Alternatively, the gnomes could send salt to Gracklstugh in exchange for better weapons—assuming Gracklstugh still existed and remained willing to trade after the party's departure. Uth-Jadger offered assistance from other Burrow Warden spirits if the party completed a separate task for them.
+The strategic case for the side quests was nevertheless real. Earth Elementals would help the gnome army survive, and completing preparatory tasks would reduce the number of hostile encounters before the final confrontation. Kazook Pickshine warned that ooze acid could destroy the soldiers' weapons and armor. He knew how to make a protective treatment but needed ingredients from Neverlight Grove. Alternatively, the gnomes could send salt to Gracklstugh in exchange for better weapons—assuming Gracklstugh still existed and remained willing to trade after the party's departure. Jadger offered assistance from other Burrow Warden spirits if the party completed a separate task for them.
 
 Chief Dorbo's committee sweetened the Rockblight proposal by offering the party a Stone of Controlling Earth Elementals. The group objected to the idea of enslaving an elemental and began speculating about befriending one, freeing it by giving it its own control stone “like giving Dobby a sock,” or repeatedly summoning the same elemental until it became a recurring companion. They imagined Glabbagool and an Earth Elemental getting along and joked that a sufficiently good “summoner score” might pair them with the best elementals, like an extraplanar rideshare service.
 
@@ -42,7 +42,7 @@ The party seriously considered ignoring the preparations and trusting their magi
 
 The group therefore chose to cleanse the Rockblight first, earning both elemental support for the battle and the Stone of Controlling Earth Elementals. They would also revisit Neverlight Grove for the acid-protection ingredients. They explicitly rejected the Gracklstugh option because no one knew what condition the city was in or how the party would be received there.
 
-To maximize their efforts, the party assigned Glabbagool, Eldeth, and Jimjar to assist Uth-Jadger and the other Burrow Warden ghosts while the main adventuring party handled the Rockblight and Neverlight Grove. Their initial joking description of this assignment as “fight the ghosts” was corrected to helping them, though the party compared the arrangement to defeating creatures in order to recruit them in a game.
+To maximize their efforts, the party assigned Glabbagool, Eldeth, and Jimjar to assist Jadger and the other Burrow Warden ghosts while the main adventuring party handled the Rockblight and Neverlight Grove. Their initial joking description of this assignment as “fight the ghosts” was corrected to helping them, though the party compared the arrangement to defeating creatures in order to recruit them in a game.
 
 The session ended with the Rockblight cleansing selected as the next immediate expedition. The players reflected that Daz had seized command when political doublespeak made action impossible, yet deferred to the group once meaningful decisions had to be made. Daz insisted, “I'm not the decision maker. I just couldn't put up with the BS anymore.” The party finally had a plan—long in coming, but supported by Blingdenstone's competing factions.
 
@@ -152,16 +152,16 @@ The session ended with the Rockblight cleansing selected as the next immediate e
 
 - Chief Chipgrin returned with his Goldwhisker entourage, turning Dorbo's chamber into a crowded political gathering.
 - When the usual debates threatened to derail the process again, Daz used an advantaged appeal and obtained matching results of 17, securing agreement to hold the moot within a few hours.
-- The attendees included Chief Dorbo, Senni, Chief Chipgrin, Nomi Pathshutter, Gurnik Tapfinger, Kazook Pickshine, and the ghostly Burrow Warden Uth-Jadger.
+- The attendees included Chief Dorbo, Senni, Chief Chipgrin, Nomi Pathshutter, Gurnik Tapfinger, Kazook Pickshine, and the ghostly Burrow Warden Jadger.
 - Senni called the gathering together, then told Daz, “Since you are leading us, why don't you call the meeting to order, Daz?”
 - Daz formally called the meeting to order, only to be prompted to explain what the party had discovered and what everyone was supposed to do.
 - Daz reported that an amphitheater filled with oozes and slimes lay beneath Blingdenstone.
 - He explained that the Pudding King appeared to be “occupied and or influenced heavily by a demon, demon of oozes,” and warned that the corruption was already affecting the city's leaders.
 - The party possessed magic that could remove the Pudding King, but they needed a major distraction.
 - Daz proposed that every able-bodied fighter stage a full-scale attack on the ooze gathering while the party covertly seized the Pudding King and ended his control.
-- Uth-Jadger rose and exclaimed, “Bravo, Bravo.”
+- Jadger rose and exclaimed, “Bravo, Bravo.”
 - The ghost praised the plan as displaying the technical brilliance the Burrow Wardens would have demonstrated in their prime.
-- Uth-Jadger also framed unity as essential, asking whether anyone doubted that the settlement could prevail only if it fought together.
+- Jadger also framed unity as essential, asking whether anyone doubted that the settlement could prevail only if it fought together.
 
 ### Strategic Proposals and Side Quests
 
@@ -169,7 +169,7 @@ The session ended with the Rockblight cleansing selected as the next immediate e
 
 - Dorbo proposed using the Temple of the Steadfast Stone as the army's staging area.
 - He argued that an attack from that direction would draw the Pudding King's oozes away from Blingdenstone's populated areas rather than risk allowing them to break through toward the settlement.
-- Uth-Jadger warned that someone would first have to “cleanse the area.”
+- Jadger warned that someone would first have to “cleanse the area.”
 - The surrounding district was known as the Rockblight, and the temple there had fallen under hostile influence.
 - Gurnik Tapfinger produced a red spell gem containing the Hallow spell.
 - The gem had to be inserted into the Steadfast Stone's menhir.
@@ -202,7 +202,7 @@ The session ended with the Rockblight cleansing selected as the next immediate e
 - The party jokingly suggested that the gnomes could simply “DoorDash” the shipment.
 - Senni favored obtaining Earth Elementals because their presence would better protect the fighters.
 - Clan Goldwhisker refused to act as cannon fodder unless the Diggermattocks and elemental support also committed to the battle.
-- Uth-Jadger said that other Burrow Warden spirits would join the coming fight if the party dealt with a quest on their behalf.
+- Jadger said that other Burrow Warden spirits would join the coming fight if the party dealt with a quest on their behalf.
 - After overhearing the party's interest in an elemental companion, Dorbo's committee offered a Stone of Controlling Earth Elementals as payment for cleansing the Rockblight and defeating Ogrémoch's Bane.
 - The stone could summon an Earth Elemental friendly to the user and their companions for roughly an hour.
 - The party objected to the language of control. Zalthir said, “I don't want to enslave an Earth Elemental.”
@@ -230,9 +230,9 @@ The session ended with the Rockblight cleansing selected as the next immediate e
 - The party prioritized cleansing the Rockblight because it would secure elemental support and the Stone of Controlling Earth Elementals.
 - They also chose to collect the acid-protection ingredients from Neverlight Grove.
 - They rejected the Gracklstugh route because of the city's uncertain condition and their troubled history there.
-- When Uth-Jadger looked disappointed that his ghosts had not been prioritized, the party considered appealing to the Burrow Wardens' vanity and sense of duty rather than performing another task personally.
+- When Jadger looked disappointed that his ghosts had not been prioritized, the party considered appealing to the Burrow Wardens' vanity and sense of duty rather than performing another task personally.
 - The party ultimately decided to divide its available forces.
-- Glabbagool, Eldeth, and Jimjar would assist Uth-Jadger and the other Burrow Warden ghosts while the main group dealt with the Rockblight and Neverlight Grove.
+- Glabbagool, Eldeth, and Jimjar would assist Jadger and the other Burrow Warden ghosts while the main group dealt with the Rockblight and Neverlight Grove.
 - The assignment was initially described as sending them to “fight the ghosts,” then corrected to helping the ghosts.
 - The party compared recruiting allies through conflict to a game in which creatures must first be defeated before joining the player's side.
 - The main party selected cleansing the Rockblight as its first task because acquiring an elemental ally would make their arrival at later objectives more impressive.
@@ -336,11 +336,11 @@ Kazook knows of a potion or protective treatment that can prevent acid corrosion
 
 The party chooses the Neverlight Grove option because Gracklstugh's present condition is uncertain and their last departure from the city was not amicable.
 
-### Uth-Jadger
+### Jadger
 
 A ghostly Burrow Warden who attends the moot. He enthusiastically praises Daz's plan as an example of the technical brilliance once displayed by the Burrow Wardens.
 
-Uth-Jadger identifies the Rockblight as an obstacle to using the Temple of the Steadfast Stone and frames Blingdenstone's unity as essential to victory.
+Jadger identifies the Rockblight as an obstacle to using the Temple of the Steadfast Stone and frames Blingdenstone's unity as essential to victory.
 
 He has spoken with other Burrow Warden spirits and says they will help in the battle if the party handles a quest on their behalf. When the party initially prioritizes the other preparations, he looks disappointed until Glabbagool, Eldeth, and Jimjar are assigned to assist the ghosts.
 

@@ -139,7 +139,7 @@ On Valen's advice (a priestess of Lolth might kill any other creature, but perha
 
 ## NPCs
 ### Glabbagool
-A sentient grey ooze (formerly a gelatinous cube) who travels with the party. The DM fixed his visual token at the start of the session. He can be practically invisible while motionless, which the party noted as a tactical asset.
+A sentient gray ooze (formerly a gelatinous cube) who travels with the party. The DM fixed his visual token at the start of the session. He can be practically invisible while motionless, which the party noted as a tactical asset.
 
 ### Bahamut
 The Platinum Dragon deity who communicates with Gyrgum. He offers insight into how a gnomish god went into the Abyss and ended up in the prime material plane, is pleased to have helped the party, and reminds the cleric not to forget "who's buttering your bread." Like all good dragons, he believes in the inevitable triumph of dragonkind and sees no reason to rush it.

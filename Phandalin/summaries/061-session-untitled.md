@@ -25,13 +25,13 @@ Vukradin called his shares a conflict of interest and asked to sell them, prefer
 
 After retrieving the sending stone, the party arranged to notify Ilsbeth Marrow by ordinary post that they had secured her temporary harbor-fee relief. They wanted her to know who had obtained the concession. On the way to the House of a Thousand Faces, they encountered a pig nosing through someone's washing while three neighbors tried to herd it with baskets. Soma spoke with the animal and discovered it had followed an exciting street noise, then mistaken the ensuing chase for a delightful game. Once Soma explained that the people were trying to keep it safe, the pig returned to its yard. Its grateful owner rewarded the party with a basket of fruit.
 
-At the House of a Thousand Faces, Brewbarry disparaged the displayed bathrobes and nearly turned the greeting into an argument over furniture. The elderly Harper known as the Seat stopped any table-smashing by pointing out that they would have nowhere to put the beer. A tray of five beers arrived for Brewbarry alone, with more available for his companions.
+At the House of a Thousand Faces, Brewbarry disparaged the displayed bathrobes and nearly turned the greeting into an argument over furniture. The elderly woman known as the Harper Seat stopped any table-smashing by pointing out that they would have nowhere to put the beer. A tray of five beers arrived for Brewbarry alone, with more available for his companions.
 
-The party reported their success against the Rift Weavers at the sewer junction. The Seat honored the earlier bargain: reopening the route allowed the Harpers to bring in fine fabric without paying House Margaster's extortionate shipping prices, and Brewbarry would receive the discounted rates. After another tactile inspection, he accepted the fabric's quality and sealed the deal with a spit-in-the-hand handshake. Vukradin maintained that Brewbarry would never do anything illegal when the GM pointed out the arrangement involved smuggling.
+The party reported their success against the Rift Weavers at the sewer junction. The Harper Seat honored the earlier bargain: reopening the route allowed the Harpers to bring in fine fabric without paying House Margaster's extortionate shipping prices, and Brewbarry would receive the discounted rates. After another tactile inspection, he accepted the fabric's quality and sealed the deal with a spit-in-the-hand handshake. Vukradin maintained that Brewbarry would never do anything illegal when the GM pointed out the arrangement involved smuggling.
 
-Questions about the Margaster family estate revealed a more fundamental misunderstanding. The Seat said the warehouse was their base because House Margaster was an infernal institution rather than an ordinary family. In exchange for a future favor, which Vukradin accepted after raising moral objections to an unrestricted obligation, she described them as the reputed lawyers of a powerful entity. People who became entangled with them invariably found contracts, NDAs, and offers for something they needed. The Harpers therefore kept their distance.
+Questions about the Margaster family estate revealed a more fundamental misunderstanding. The Harper Seat said the warehouse was their base because House Margaster was an infernal institution rather than an ordinary family. In exchange for a future favor, which Vukradin accepted after raising moral objections to an unrestricted obligation, she described them as the reputed lawyers of a powerful entity. People who became entangled with them invariably found contracts, NDAs, and offers for something they needed. The Harpers therefore kept their distance.
 
-The Seat warned that destroying individual establishments had never destroyed the institution. She also knew about the party's two killings: factions watched the building containing the coveted machine, and people entering without returning made events easy to infer. Her more disturbing revelation was that special partner contracts continued through death. Agents killed in the field returned as infernal beings; the party had effectively promoted the two they slew. She distinguished these arrangements from Bimble's ordinary contract. The party discussed defeating such beings on their own plane, but identifying that plane would require a diabolist.
+The Harper Seat warned that destroying individual establishments had never destroyed the institution. She also knew about the party's two killings: factions watched the building containing the coveted machine, and people entering without returning made events easy to infer. Her more disturbing revelation was that special partner contracts continued through death. Agents killed in the field returned as infernal beings; the party had effectively promoted the two they slew. She distinguished these arrangements from Bimble's ordinary contract. The party discussed defeating such beings on their own plane, but identifying that plane would require a diabolist.
 
 After a long rest at their usual inn, where they enjoyed free lodging, the party found lunch boxes packed, horses saddled and provisioned, and Bimble's equipment cleaned and sharpened. A small card read: “With courtesy, House Margaster.” Bimble admired the perfect packing, while the party understood the preparations as evidence of Margaster's access and knowledge of their plans. Shaken by their warnings, Bimble resolved not to sign further contracts. He did possess a copy of his agreement, but its restricted portions remained covered by the magical NDA.
 
@@ -127,26 +127,26 @@ The party still intended to scout the Margaster warehouse before leaving for Lei
 ### Business at the House of a Thousand Faces
 #### The party visits the Harpers' headquarters to report on their success, negotiate business deals, and gather intelligence on House Margaster.
 - Brewbarry inspects the displayed bathrobes with disdain and calls them scratchy.
-- The Seat directs the party toward a table. When Brewbarry threatens to smash it, she responds: “Brewbarry, if you smash the table, we'll have nowhere to put the beer.”
+- The Harper Seat directs the party toward a table. When Brewbarry threatens to smash it, she responds: “Brewbarry, if you smash the table, we'll have nowhere to put the beer.”
 - A tray of five beers arrives for Brewbarry alone; more are available for the others.
-- The Seat acknowledges the clearing of the Rift Weavers from the sewer junction. Vukradin proposes telling her everything that happened.
+- The Harper Seat acknowledges the clearing of the Rift Weavers from the sewer junction. Vukradin proposes telling her everything that happened.
 - Brewbarry insists on a reward for the party's dangerous labor.
-- The Seat reminds Vukradin that she had offered magnificent clothes for his audience with Neverember. He explains that the lord supplied suitable clothing.
+- The Harper Seat reminds Vukradin that she had offered magnificent clothes for his audience with Neverember. He explains that the lord supplied suitable clothing.
 - The promised reward for Brewbarry is a supply of fine fabric at discounted shipping rates, now that the reopened route bypasses Margaster's extortionate prices.
 - Brewbarry touches the fabric again, accepts its softness, and offers a spit-in-the-hand handshake.
-- When the Seat praises independent, entrepreneurial symbols of resistance, Brewbarry replies: “Don't put labels on me, old lady. I'm just Brewbarry.”
-- The Seat shakes on the deal and emphasizes the Harpers' desire for good relations with him.
+- When the Harper Seat praises independent, entrepreneurial symbols of resistance, Brewbarry replies: “Don't put labels on me, old lady. I'm just Brewbarry.”
+- The Harper Seat shakes on the deal and emphasizes the Harpers' desire for good relations with him.
 - The GM identifies the trade as smuggling. Vukradin declares: “My… my friend Brewbarry would never do anything illegal.”
-- Questions about a Margaster estate lead back to the warehouse. The Seat explains that the party misunderstands the institution's nature.
+- Questions about a Margaster estate lead back to the warehouse. The Harper Seat explains that the party misunderstands the institution's nature.
 - She offers further intelligence in exchange for a future favor. Vukradin raises objections to illegal or immoral requests, and she reassures him with reference to his Order of the Gauntlet affiliation.
 - Vukradin accepts the obligation, saying they need every advantage.
-- The Seat describes Margaster as an infernal institution reputed to serve as lawyers for a powerful entity.
+- The Harper Seat describes Margaster as an infernal institution reputed to serve as lawyers for a powerful entity.
 - Those who become closely involved encounter contracts, NDAs, and offers for something they need. The Harpers have learned to keep their distance.
 - She warns that other people have destroyed Margaster establishments before, but the institution returns.
 - Her knowledge of the two slain agents comes from surveillance and inference: many factions watch the building containing the valuable machine.
 - Special partner contracts are perpetual, continuing through life and death. An agent killed in the field returns as an infernal being.
-- The Seat describes the party's killings as promotions and explicitly distinguishes these special arrangements from Bimble's contract.
-- The party discusses the need to defeat such beings on their own plane. The Seat says a diabolist would be needed to identify the relevant plane.
+- The Harper Seat describes the party's killings as promotions and explicitly distinguishes these special arrangements from Bimble's contract.
+- The party discusses the need to defeat such beings on their own plane. The Harper Seat says a diabolist would be needed to identify the relevant plane.
 
 ### A Courteous Warning and Morning Preparations
 #### After a long rest at the inn, the party wakes to find House Margaster has prepared their supplies for the journey, signaling they are being watched.
@@ -175,7 +175,7 @@ Valphine's sister, whose death coincided with the machine breaking down. The par
 ### Bimble
 A socially awkward engineer and longtime machine operator whose central motivation is repairing the damaged device. He has a manual, knows a particular resonator is needed, and treats the repair as an absorbing puzzle.
 
-His magical contract and NDA with House Margaster make the party suspicious despite Valphine's confirmation that his interest in the repair is sincere. The contract requires repairs under Margaster's paperwork; its full obligations remain inaccessible. The Seat distinguishes his agreement from the special perpetual contracts held by Margaster partners.
+His magical contract and NDA with House Margaster make the party suspicious despite Valphine's confirmation that his interest in the repair is sincere. The contract requires repairs under Margaster's paperwork; its full obligations remain inaccessible. The Harper Seat distinguishes his agreement from the special perpetual contracts held by Margaster partners.
 
 He is delighted by the overnight cleaning and packing of his equipment, but the party's warnings leave him unwilling to sign further Margaster agreements.
 
@@ -197,7 +197,7 @@ A formal and calculated official who manages the Commission's interests. He spea
 
 He has tea ready before the party arrives and paperwork immediately available when Vukradin proposes selling his shares. He presents Margaster's involvement as reassurance: machinery repairs, continued trade, and profitable investments are all being arranged.
 
-### The Seat
+### The Harper Seat
 An elderly human woman and high-ranking Harper agent operating from the House of a Thousand Faces. She uses hospitality, flattery, information, and commercial favors to cultivate the party.
 
 She honors the fabric bargain after the sewer route is cleared, disarms Brewbarry's aggression with beer, and obtains a future favor from Vukradin in exchange for intelligence. She describes Margaster's institutional nature, perpetual partner contracts, and repeated survival after attacks on its establishments, while acknowledging that identifying the infernal agents' home plane requires a specialist.
@@ -221,12 +221,12 @@ A building near the Counting House where the party retrieves its sending stone. 
 The Commission's administrative center near the Counting House. The Factor receives the party with five prepared cups of tea and treats the meeting as shareholder business, from which someone who sells their stake would be excluded.
 
 ### House of a Thousand Faces
-A Harper-affiliated establishment where the party trades reports and future obligations for supplies and intelligence. Its bathrobes become a recurring point of contention for Brewbarry. The Seat uses generous beer service to smooth the meeting and honors the agreement for cheaper fabric shipments.
+A Harper-affiliated establishment where the party trades reports and future obligations for supplies and intelligence. Its bathrobes become a recurring point of contention for Brewbarry. The Harper Seat uses generous beer service to smooth the meeting and honors the agreement for cheaper fabric shipments.
 
 ### House Margaster Warehouse
 The primary residence and base of operations for the Margaster family, serving as both a place of business and a fortified home, as revealed by the Harpers.
 
-The Seat further explains that House Margaster is an infernal institution rather than an ordinary noble family. The warehouse is the party's intended scouting target; no reconnaissance occurs during this session.
+The Harper Seat further explains that House Margaster is an infernal institution rather than an ordinary noble family. The warehouse is the party's intended scouting target; no reconnaissance occurs during this session.
 
 ## Items
 ### Manifold Machine
@@ -271,7 +271,7 @@ The accompanying preparations, including Bimble's cleaned equipment, demonstrate
 ### Bimble's Contract
 A professional-looking agreement with House Margaster covering work, payment, notifications, and infernal boilerplate. Bimble has a copy, but magical confidentiality prevents disclosure of the protected portions.
 
-The agreement requires repairs under Margaster's paperwork. The Seat distinguishes it from the special partner contracts that persist through death and produce infernal transformations. Bimble resolves to sign no further agreements with the house.
+The agreement requires repairs under Margaster's paperwork. The Harper Seat distinguishes it from the special partner contracts that persist through death and produce infernal transformations. Bimble resolves to sign no further agreements with the house.
 
 ### Portable Hole
 A magical item mentioned as a possible tool during the closing discussion. The party possesses two. The GM warns that reckless use could cause other disasters; neither is used during this session.
@@ -280,7 +280,7 @@ A magical item mentioned as a possible tool during the closing discussion. The p
 > "Don't put labels on me, old lady. I'm just Brewbarry."
 > — Brewbarry
 
-*Rejecting the Seat's attempt to flatter him as an independent entrepreneur and symbol of resistance.*
+*Rejecting the Harper Seat's attempt to flatter him as an independent entrepreneur and symbol of resistance.*
 
 > "I approve of this pie."
 > — Valphine
@@ -327,12 +327,12 @@ A magical item mentioned as a possible tool during the closing discussion. The p
 *The street crisis ends with a cooperative pig and a basket of fruit.*
 
 > "Brewbarry, if you smash the table, we'll have nowhere to put the beer."
-> — The Seat
+> — The Harper Seat
 
 *Finding the practical argument that gets Brewbarry's attention.*
 
 > "Only one? These were for you, we've got others for your friends."
-> — The Seat
+> — The Harper Seat
 
 *Clarifying that the entire tray of five beers belongs to Brewbarry.*
 
@@ -344,14 +344,14 @@ A magical item mentioned as a possible tool during the closing discussion. The p
 > "They're disturbingly well connected."  
 > — GM
 
-*The Seat's knowledge of the killings reflects a city where competing factions watch the building containing the machine and draw conclusions from who returns.*
+*The Harper Seat's knowledge of the killings reflects a city where competing factions watch the building containing the machine and draw conclusions from who returns.*
 
 > "And when one of their agents is killed in the field, the agent comes back as an infernal being."
-> — The Seat
+> — The Harper Seat
 
 *Explaining the consequences of Margaster's special perpetual contracts.*
 
-**The Seat describes the deaths of the two Margaster agents as promotions.**
+**The Harper Seat describes the deaths of the two Margaster agents as promotions.**
 
 *The revelation reframes the party's victories and establishes why killing agents does not necessarily end their service.*
 
