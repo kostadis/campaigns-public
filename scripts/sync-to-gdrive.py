@@ -56,7 +56,7 @@ from googleapiclient.http import MediaInMemoryUpload
 REPO = Path(__file__).resolve().parent.parent
 ROOT_FOLDER = "campaigns-public"
 # Repo paths that are tooling, not content.
-EXCLUDE = {"CLAUDE.md", "scripts"}
+EXCLUDE = {"CLAUDE.md", "scripts", "kanka"}
 
 CONFIG_DIR = Path.home() / ".config" / "gdrive-cli"
 CREDENTIALS_PATH = CONFIG_DIR / "credentials.json"

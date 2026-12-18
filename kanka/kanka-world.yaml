@@ -1,0 +1,110 @@
+# Interconnected 10-campaign configuration for syncing campaigns-public -> one Kanka world.
+# Order here controls the chronological order of per-campaign Posts on shared Characters.
+
+campaigns:
+  original-group-toee:
+    title: Original ToEE
+    tag: Original ToEE
+    colour: "#5d6e3a"
+    blurb: The original Greyhawk Temple of Elemental Evil campaign (576 CY).
+
+  toee:
+    title: Temple of Elemental Evil
+    tag: Temple of Elemental Evil
+    colour: "#8c4a2f"
+    blurb: Return to Hommlet, Nulb, and the elemental factions of the Temple of Elemental Evil.
+
+  drow-empire:
+    title: Drow Empire
+    tag: Drow Empire
+    colour: "#6a3d8a"
+    blurb: Across Oerth and off-world realms against the drow overlords.
+
+  curse-of-strahd:
+    title: Curse of Strahd
+    tag: Curse of Strahd
+    colour: "#6e2233"
+    blurb: Days in Barovia under the shadow of Castle Ravenloft.
+
+  Hillsfar:
+    title: Hillsfar
+    tag: Hillsfar
+    colour: "#9e6b2b"
+    blurb: Intrigue and adventure around the Moonsea and Hillsfar.
+
+  todq:
+    title: Tyranny of Dragons
+    tag: Tyranny of Dragons
+    colour: "#9c2f3b"
+    blurb: The First Faction against the Cult of the Dragon, culminating in the flying castle of Blagothkus and the road to Waterdeep.
+    # Slugs in todq/npcs/ that are Player Characters (sync their full dossiers as Player Character).
+    player_npc_slugs:
+      - milo-goodbarrel
+      - stroud
+      - whistler
+      - cassyt
+      - malfire
+
+  stormgiants:
+    title: Storm Giants
+    tag: Storm Giants
+    colour: "#2c6e91"
+    blurb: Orsik, Vardis, Thistle Wendrod, and Unla Key unravel the shattering of the Ordning across the Savage Frontier.
+    players:
+      - name: Orsik
+        slug: orsik
+        title: Dwarf Adventurer
+        entry: |
+          A dwarf adventurer and partner to Vardis. After wearing out their welcome at garrisons and city guards from Secomber to Parnast ("never be too close to the front or the rear"), he joined the hunt for Cult of the Dragon caches in the Graypeaks.
+      - name: Vardis
+        slug: vardis
+        title: Elf Adventurer
+        entry: |
+          An elf adventurer and longtime companion to Orsik. Drawn to Parnast by rumors of Veradaa Storr's Cult treasure map—and hoping for clues to a treasure map of their own—he is a devout follower of Corellon.
+      - name: Thistle Wendrod
+        slug: thistle-wendrod
+        aliases: [Thistle]
+        title: Fairy Adventurer
+        entry: |
+          A fairy adventurer driven by stories from his uncle, a search for someone dear to him, and vengeance against the Cult of the Dragon that once imprisoned him. In Chapter 1 he saved and bonded with the cat-sized bear Blooddrinker.
+      - name: Unla Key
+        slug: unla-key
+        aliases: [Unla]
+        title: Adventurer
+        entry: |
+          A quick-witted, intuition-driven adventurer ("Luck is what other people call my intuition"; "I am knocked down, but I get up again") who came to the Black Road near Parnast following rumors of Cult gold.
+
+  Phandalin:
+    title: Phandalin
+    tag: Phandalin
+    colour: "#2f7d5b"
+    blurb: Heroes of Phandalin, Leilon, and the Sword Coast North.
+
+  obelisk:
+    title: Obelisk
+    tag: Obelisk
+    colour: "#3f7f8c"
+    blurb: Mysteries beneath Phandalin and the shattered obelisk.
+
+  out-of-the-abyss:
+    title: Out of the Abyss
+    tag: Out of the Abyss
+    colour: "#4a5fa8"
+    blurb: Escape from Velkynvelve and survival across the Underdark and Candlekeep.
+
+# Same-name entries that are genuinely DIFFERENT individuals across campaigns.
+# Keyed by "<campaign>/<slug>" -> canonical display name in Kanka so they never merge.
+disambiguate:
+  curse-of-strahd/balthazar: Balthazar (Barovia)
+  todq/balthazar: Balthazar (Great Sage)
+  Hillsfar/cedric: Cedric (Hillsfar)
+  curse-of-strahd/cedric: Cedric (Barovia)
+  Hillsfar/ezra: Ezra (Hillsfar)
+  todq/ezra: Ezra (Harper Spymaster)
+  Hillsfar/petra: Petra (Hillsfar)
+  Phandalin/petra: Petra (Neverwinter)
+  Phandalin/wick: Wick (Neverwinter)
+  obelisk/wick: Wick (Redbrand)
+  Phandalin/thistle: Thistle (Barthen's Clerk)
+  obelisk/thistle: Thistle (Barthen's Clerk)
+  todq/lord-dagult-neverember: Dagult Neverember
