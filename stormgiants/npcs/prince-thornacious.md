@@ -1,25 +1,31 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Prince Thornacious | range: ch001-086 | draft run: 20261111T101606Z | draft sha256: 9979801b1848983b932eac244e8ec30d8903c5cce5d83c1a386ee4616e2874e9 | authored sha256: none | verify: pass | published sha256: bec2f88c0262953cd768745d18af677aadd2568fe1de43a2200e8e95ca4adf7d -->
+<!-- summary_native npc gm | npc: Prince Thornacious | draft sha256: d9054d85dec4f578785ce9ddd53b04c113312481da8bb05171fd8d25cb8f03f7 | authored sha256: none | composed sha256: ba67b0df7299071cdb0b30f131b2b30738f8112f0b2ae84cce33237010dc0576 -->
 ---
 subject: Prince Thornacious
 type: npc
 global: true
 exclusion: null
-aliases_used: [Prince Thornacious, Thornacious]
+aliases_used: []
 first_seen: 13
-last_seen: 84
-chapters: [13, 14, 15, 16, 18, 19, 20, 22, 23, 34, 36, 50, 51, 52, 57, 84]
+last_seen: 91
+chapters: [13, 14, 15, 16, 18, 19, 20, 22, 23, 34, 36, 50, 51, 52, 57, 84, 87, 91]
 n_entries: 7
-n_scenes: 25
-n_moments: 6
-range: 1-86
-source_kind: summary_native_npc_link
+n_scenes: 27
+n_moments: 5
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Prince Thornacious is a Royal Fairy Prince currently in exile from the Feywild [ch 013 / entry]. He was recognized as a minor member of the Seelie Court, which explains his previous familiarity with the party's companion Thistle [ch 036 / 036.04]. His court, described as "lowly" due to the exile imposed by Queen Titania, includes the satyr Blasius and the sprite Oblivillish [ch 014 / 014.06; ch 013 / 013.07].
+Prince Thornacious is a Royal Fairy Prince whom Queen Titania exiled along with his court. His courtiers include Blasius the Satyr and Oblivillish, his chief of staff. [ch 013 / entry; ch 014 / 014.06; ch 016 / moment]
+
+Orsik-Thornacious is Orsik wearing the Prince’s form. The apparent cure of muteness and the pardons granted to Halisa and Helia were part of Orsik and Thistle’s deception. [ch 050 / entry; ch 050 / 050.07]
 
 ## Personality and Motivations
-Thornacious is characterized by his subordinates as foolish and empire-building [ch 015 / 015.06; ch 015 / 015.07]. He is possessive of his game, evidenced by exiling Oblivillish for killing a stag Thornacious claimed belonged to him [ch 014 / 014.06]. He is politically active, seeking to expand control into the territory of the Ettin Gralm and disrupting local power balances [ch 015 / entry]. He maintains relationships through transaction and status, inviting the party to dinner to cultivate alliances [ch 020 / 020.01] and later noting that Thistle is "being noticed" by Queen Titania [ch 023 / 023.07]. While often absent, his influence persists through his courtiers and the Zhentarim agent Orsik, who has served in his court [ch 013 / 013.07].
+- **Ambition.** Blasius says Thornacious wants to build a great empire and destroyed the Fey circle. Oblivillish describes him as a fool for expanding his control into Gralm’s territory. [ch 015 / 015.06; ch 015 / 015.07]
+- **Possessiveness.** Thornacious claims all stags and exiled Oblivillish for killing one. [ch 015 / entry; ch 015 / 015.01]
+- **Royal favor.** Thornacious considers recognition by Queen Titania the highest aspiration and was delighted to tell Thistle that she had noticed him. [ch 023 / 023.07]
+- **Trust in Thistle.** Thornacious scoffed at Blasius’s revised account of the stag’s death but sought Thistle’s confirmation before restoring his courtiers. [ch 016 / 016.02]
+- **Hospitality and assistance.** He sent Blasius and two sprites to fight Bad Fruul and called for a dinner for the party. [ch 019 / 019.08; ch 020 / 020.01]
 
 ## History with the Party
 - Prince Thornacious is a Royal Fairy Prince currently in exile, whose court includes the satyr Blasius and the sprite Oblivillish [ch 013 / entry; ch 013 / 013.07].
@@ -44,22 +50,27 @@ Thornacious is characterized by his subordinates as foolish and empire-building 
 - The Knife fawns over Orsik-Thornacious, mistaking his silence for graciousness and patience [ch 052 / 052.04].
 - Unla Key lists Prince Thornacious as one of the party’s allies while reviewing their accumulated relationships before landing on the Cloud Giant Castle [ch 057 / 057.01].
 * Prince Thornacious gave a gift to Orsik so long ago that allows Orsik to avoid being poisoned. [ch 084 / 084.01]
+- Laela named Prince Thornacious among the expected guests at Iymrith’s demonstration. She warned that the guests would inspect her for magical trickery before the performance, requiring the party to delay the substitution until afterward. [ch 087 / 087.02]
+- After reuniting with Laela, Thistle proposed questioning Thornacious about Iymrith’s claim that her experiments were intended to help Titania. Laela and Thistle decided to take a vacation and postpone the matter. [ch 091 / 091.03]
 
 ## Last Observed State
-Prince Thornacious was not physically present in the final recorded event (Chapter 084). He was indirectly observed through the actions of Orsik, who utilized a magical gift previously given to him by Thornacious to avoid poisoning from a dragon-worm hybrid's stinger [ch 084 / 084.01]. The Prince himself was otherwise absent from the scene. Status not established in the summaries.
+Thornacious’s last directly documented appearance was at the celebration in Parnast, where he told Thistle that Queen Titania was pleased with him. [ch 023 / 023.07]
+
+A Seelie emissary subsequently explained that Titania could use the dryad incident as another reason to keep Thornacious out of the Feywild. [ch 051 / 051.04]
+
+Laela later named him as an expected guest at Iymrith’s demonstration. His attendance is unconfirmed. Thistle’s proposed inquiry into Titania’s involvement was deferred. [ch 087 / 087.02; ch 091 / 091.03]
+
+Status not established in the summaries.
 
 ## Relationships
-**Blasius and Oblivillish:** Thornacious restored Blasius to his post as Satyr and Oblivillish as Chief of Staff after the party defeated an Unseelie camp, reversing prior exiles [ch 016 / entry; ch 016 / moment]. Blasius claims Thornacious wants to build a great empire while Blasius wishes to return home [ch 015 / 015.07].
-
-**Orsik (Zhentarim):** Orsik served as a Zhentarim agent in Thornacious’s court [ch 013 / 013.07]. Orsik possesses a gift from Thornacious that protects him from poison [ch 084 / 084.01]. Orsik also wore a disguise to impersonate Thornacious, staging a "cure" of muteness and pardoning dryads [ch 050 / entry].
-
-**Queen Titania:** Titania uses Thornacious’s involvement in the dryad incident as a reason to keep him out of the Feywild [ch 051 / 051.04]. Thornacious informed Thistle that he had mentioned Thistle to Titania, who was pleased [ch 023 / 023.07].
-
-**Thistle:** Thistle knows Thornacious through his friend Blasius and was recognized by Thornacious as a member of the Seelie Court [ch 013 / 013.07; ch 036 / 036.04]. Thistle has invoked Thornacious’s name during battles [ch 022 / 022.10].
-
-**Kragota:** The hill giant leader Kragota screamed that her faction had a deal with Prince Thornacious during a battle at a cabin [ch 018 / 018.03].
-
-**The Knife:** The Knife fawned over Orsik while he was disguised as Thornacious, misinterpreting his silence for graciousness [ch 052 / 052.04].
+- **Queen Titania.** She exiled Thornacious and his court. Despite recognizing the deception involving the dryads, her emissary indicated that Titania could use Thornacious’s apparent involvement to prolong his exclusion from the Feywild. [ch 014 / 014.06; ch 051 / 051.04]
+- **Blasius and Oblivillish.** Thornacious restored Blasius as his Satyr and Oblivillish as his chief of staff. Blasius resented the administrative duties he had assumed during Oblivillish’s exile and privately disparaged the Prince. Oblivillish was also a Zhentarim spy in the court. [ch 013 / 013.07; ch 015 / 015.07; ch 016 / moment; ch 022 / 022.10]
+- **Thistle.** Thornacious recognized Thistle through Thistle’s minor membership in the Seelie Court and subsequently brought him to Titania’s attention. Thistle later considered Thornacious a potential source of information about Titania’s connection to Iymrith’s experiments. [ch 036 / 036.04; ch 023 / 023.07; ch 091 / 091.03]
+- **Orsik.** The Zhentarim tasked Orsik with finding Oblivillish. Orsik later impersonated Thornacious and used a gift from the Prince to avoid poisoning during battle. [ch 013 / 013.07; ch 050 / entry; ch 084 / 084.01]
+- **The party.** Thornacious committed forces against Bad Fruul. Unla Key subsequently counted him among the party’s allies. [ch 019 / 019.08; ch 057 / 057.01]
+- **Kragota.** Kragota claimed that her faction had a deal with Thornacious. Its terms were not disclosed. [ch 018 / moment]
+- **The Knife.** The Knife deferred to Orsik while mistakenly believing him to be Thornacious and believed the Prince’s participation in the hunt would prevent him from keeping the prize. [ch 051 / 051.06; ch 052 / 052.04]
+- **Iymrith.** Laela identified Thornacious as an expected guest at Iymrith’s demonstration. His knowledge of or involvement in her experiments remains unestablished. [ch 087 / 087.02; ch 091 / 091.03]
 
 ## Notable Quotes
 > "Oblivillish is our agent in Prince Thornacious’ court. Find him." — Zhentarim Agent [ch 013 / 013.07]
@@ -101,10 +112,14 @@ Prince Thornacious was not physically present in the final recorded event (Chapt
 ## Arc-Score Candidates
 - "Blasius, you are now once again my Satyr! And you Oblivillish are once again my chief of staff!" [ch 016 / moment]
 - "Fairies! We had a deal with Prince Thornacious!" [ch 018 / moment]
+- "Our highness has decided to help and is sending me and two sprites to fight this Bad Fruul!" [ch 019 / 019.08]
 - "You are being noticed!" [ch 023 / 023.07]
-- Titania uses Thornacious' involvement "as another reason to keep him out of the Feywild." [ch 051 / 051.04]
+- "Prince Thornacious was so gracious and helpful!" [ch 050 / moment]
+- "Titania will use Thornacious' involvement \"as another reason to keep him out of the Feywild.\"" [ch 051 / 051.04]
 - "the Prince can guide us in the hunt, the Knife can keep the head, and all the forms of society and culture can be preserved!" [ch 051 / 051.06]
-* The hybrid's stinger hits Orsik; the gift Thornacious gave him lets him avoid being poisoned. [ch 084 / 084.01]
+- "The hybrid's stinger hits Orsik; the gift Thornacious gave him lets him avoid being poisoned." [ch 084 / 084.01]
+- "Laela expresses her doubts about the plan given the high-profile guest list, which includes the five heads of the chromatic dragon families, representatives of the frost, fire, stone, and storm giants, the Red Wizards of Thay, and Prince Thornacious." [ch 087 / 087.02]
+- "Thistle suggests questioning Thornacious to learn what is happening, but Laela proposes spending a few months on vacation." [ch 091 / 091.03]
 
 ## Secrets
 _(none authored)_

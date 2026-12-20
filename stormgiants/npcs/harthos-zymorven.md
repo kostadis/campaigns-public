@@ -1,53 +1,35 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Harthos Zymorven | range: ch001-086 | draft run: 20261111T145533Z | draft sha256: a9abbdcccdbd48d74f78585617cba4af19ba7fa258a716e1499239cdab586a82 | authored sha256: none | verify: pass | published sha256: caaeaed0d4321e903298388e95210797cd9c73318172992ab5a5f39c17f38911 -->
+<!-- summary_native npc gm | npc: Harthos Zymorven | draft sha256: ba57bef1b06815e3ecc7a734425c2b832c21896b125c12e10a1ee9f4c885b6e7 | authored sha256: none | composed sha256: 317f4463ea1f49f2ccf9fc74e0508d78adb49cd9433a94db44704c47692d1b4e -->
 ---
 subject: Harthos Zymorven
 type: npc
 global: true
 exclusion: null
-aliases_used: [Harthos Zymorven, Lord Zymorven]
+aliases_used: []
 first_seen: 27
-last_seen: 78
-chapters: [27, 33, 34, 52, 57, 63, 64, 65, 66, 70, 78]
-n_entries: 3
-n_scenes: 22
-n_moments: 5
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [27, 33, 34, 52, 57, 63, 64, 65, 66, 70, 78, 91]
+n_entries: 4
+n_scenes: 23
+n_moments: 4
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-- **Name and alias:** Harthos Zymorven, also called "Lord Zymorven" [ch 027 / 027.12; ch 034 / 034.02].
-- **Station:** a wealthy knight who lives at Zymorven Hall on the Rauvin Road, northwest of Silverymoon [ch 027 / 027.12].
-- **Past:** a former adventuring companion of Urgala [ch 027 / 027.12]. The ch 065 entry calls him "Urgala's ex" [ch 065 / entry].
-- **Family:** father of Harthal Zymorven, who is a separate character. Do not merge the two [ch 033 / 033.06; ch 034 / entry].
-- **The sword:** he owned a giant slaying longsword and gave it to the party. Orsik carries it [ch 027 / 027.12; ch 034 / 034.06; ch 034 / 034.02; ch 066 / 066.05].
-- **Capabilities:**
-  - He has scrying magic, which warned him of the party's approach [ch 064 / 064.03].
-  - He met them in full armour and called himself "the guard of the road" [ch 064 / 064.03].
-  - He fought with sword and bow against Bob's zombie hordes [ch 065 / 065.01; ch 065 / entry].
+- **Harthos Zymorven**, also called Lord Zymorven, was a wealthy knight and lord of Zymorven Hall on the Rauvin Road, northwest of Silverymoon. [ch 027 / 027.12; ch 064 / entry]
+- **Family.** He was the father of Harthal Zymorven. [ch 033 / 033.06; ch 034 / entry]
+- **Adventuring background.** He was a former adventuring companion of Urgala and described himself as "the guard of the road". [ch 027 / 027.12; ch 064 / entry]
+- **Equipment.** He owned a giant slaying longsword that he granted to Orsik. [ch 027 / 027.12; ch 066 / 066.05]
+- **Capabilities.** His scrying magic warned him of approaching visitors. He wore full armour and fought with sword and bow. [ch 064 / 064.03; ch 065 / entry]
 
 ## Personality and Motivations
-- **Honours debts:**
-  - He paid Thistle the reward for his son's rescue [ch 034 / entry; ch 034 / 034.02].
-  - He acknowledged the debt and joined the party's effort [ch 064 / 064.03; ch 064 / entry].
-  - He later declared the debts between the families cleared [ch 065 / 065.03].
-- **Prefers proper channels:**
-  - He wanted to warn the city's leaders [ch 064 / 064.03].
-  - He wanted Kaelen interrogated rather than killed [ch 064 / 064.08].
-  - He asked whether the party would tell the Lord of Silverymoon before attacking [ch 064 / 064.09].
-- **Conscience about civilians:**
-  - He was briefly outraged that living citizens were caught in the bag-of-holding blast [ch 065 / 065.01].
-  - He kept fretting over the disappeared people [ch 065 / 065.02; ch 065 / 065.03].
-- **Protects his reputation and deflects blame:**
-  - He praised Orsik's ruthlessness but insisted "Orsik and Orsik alone made that decision" [ch 065 / 065.03; ch 065 / moment].
-  - He shrieked at the idea of admitting to fire spells and supplied an official story that blamed Bob [ch 065 / 065.03; ch 065 / entry].
-  - He promised to spread word of the party's "courageous, heroic sacrifice" [ch 064 / 064.09].
-- **Temperament:**
-  - He reacted to Thistle's account with escalating alarm that turned to good humour [ch 034 / 034.02].
-  - He was horrified by the vampire and the Dracolich [ch 064 / entry].
-  - He is long-winded and resists being cut off [ch 065 / 065.03].
-  - He quietly left the scene when talk turned to race [ch 065 / 065.05].
-- **Credulous:** he was taken in by Orsik posing as "Orsik's father" [ch 064 / 064.03; ch 064 / moment]. He sympathised with that persona over covering up a son's failings [ch 064 / 064.09].
+- **Honours debts.** He rewarded Thistle for returning Harthal, acknowledged his debt to Orsik and joined the effort against Bob. He subsequently declared the debts between their families cleared. [ch 034 / 034.02; ch 064 / 064.03; ch 065 / 065.03]
+- **Prefers proper channels.** He advocated interrogating Kaelen, wanted to warn the city's leaders and asked whether the party would inform the Lord of Silverymoon before attacking. [ch 064 / 064.03; ch 064 / 064.08; ch 064 / 064.09]
+- **Concerned for civilians.** He was outraged that living citizens were caught in the attack on Bob and repeatedly expressed concern about the missing theatergoers. [ch 065 / 065.01; ch 065 / 065.02; ch 065 / 065.03]
+- **Protects his reputation.** He praised Orsik's ruthlessness while assigning responsibility for the decision to Orsik alone. He supplied the official account blaming Bob for the theater fire. [ch 065 / 065.03; ch 065 / entry]
+- **Temperament.** His initial alarm over Harthal's rescue gave way to good humour. He was long-winded, resisted interruption and quietly withdrew when conversation turned to race. [ch 034 / entry; ch 065 / 065.03; ch 065 / 065.05]
+- **Susceptible to deception.** He believed Orsik was his own father and sympathised with him over the difficulties of covering up a son's failings. [ch 064 / entry; ch 064 / 064.09]
+- **Determined defender.** He fought to the last defending his hall against the barbarian horde. [ch 091 / entry]
 
 ## History with the Party
 - **Identity and naming.** In ch 027 Urgala names "Harthos Zymorven" as a former adventuring companion of hers. She describes him as a wealthy knight who owns a giant slaying longsword and lives at Zymorven Hall on the Rauvin Road, northwest of Silverymoon. [ch 027 / 027.12]
@@ -89,34 +71,24 @@ source_kind: summary_native_npc_link
 - Drylund called the freeing a terrible blow for the Waterbaron. [ch 078 / 078.07]
 - The evidence does not say who the freeing adventurers were. It does not tie them to the party. [ch 078 / 078.07]
 - Status not established in the summaries. [ch 078 / 078.07]
+- The party learned that Lord Zymorven died defending his hall during the barbarian raids in the North. He killed several attackers before falling, and his hall burned to the ground. The DM explicitly distinguished his death from his son's unresolved fate. [ch 091 / 091.06]
 
 ## Last Observed State
-- **Last on-screen appearance:** ch 065. He quietly leaves the theater scene when race comes up [ch 065 / 065.05].
-- **Ch 078: mentioned only, not present.**
-  - In his office, Lord Drylund spoke of a "rash of nobles disappearing" [ch 078 / 078.07].
-  - Drylund said adventurers freed one of those nobles, "Lord Zymorven’s son!", who "magically reappeared next to the father" [ch 078 / 078.07].
-  - Drylund called this a terrible blow for the Waterbaron [ch 078 / 078.07].
-  - The evidence does not say who those adventurers were and does not tie them to the party [ch 078 / 078.07].
-- **The sword:** last noted with Orsik in ch 066, when he touched the blade before killing Thane Braxow [ch 066 / 066.05].
-- **Status not established in the summaries** [ch 078 / 078.07].
+- **Harthos Zymorven — dead.** Chapter 091 confirms that he died a hero’s death defending his hall against the barbarian horde, killing several attackers before falling. [ch 091 / entry; ch 091 / 091.06]
+- **Zymorven Hall — destroyed.** The building burned to the ground. [ch 091 / 091.06]
+- **Harthal Zymorven — son.** Status not established in the summaries. The DM explicitly clarified that his father's death does not establish his own death. [ch 091 / entry; ch 091 / 091.06]
+- **Giant slaying longsword.** Last recorded with Orsik, who used it to kill Thane Braxow. [ch 066 / 066.05]
 
 ## Relationships
-- **Harthal Zymorven (son):** the party freed him from a vampire-run prison in Yartar. Zymorven wished Orsik better luck with the sword than it had brought his son [ch 033 / 033.06; ch 034 / 034.02; ch 070 / 070.02].
-- **Urgala:**
-  - A former adventuring companion who calls him "her good friend" [ch 027 / 027.12; ch 034 / 034.06].
-  - The ch 065 entry calls him her ex, and she said "There is a reason I dumped his ass" [ch 065 / entry; ch 065 / 065.03].
-  - He answered her greeting with "Ma’am." [ch 064 / 064.04].
-- **Orsik:**
-  - Orsik carries Zymorven's sword [ch 034 / 034.02; ch 052 / 052.01; ch 066 / 066.05].
-  - Orsik impersonated Lord Zymorven in ch 033 [ch 033 / 033.06], and in ch 064 fooled him as "Orsik's father" [ch 064 / 064.03].
-  - Zymorven admired Orsik's ruthlessness but placed the decision on Orsik alone [ch 065 / 065.03].
-  - Orsik named him among potential allies against Bob [ch 063 / 063.12].
-- **Thistle:** explained the rescue to him and received the reward from him [ch 034 / entry; ch 034 / 034.02].
-- **Vardis:** named Lord Zymorven as owing the party for saving his son [ch 064 / 064.02].
-- **Unla Key:** named Lord Zymorven among the party's allies [ch 057 / 057.01].
-- **Kaelen:** Zymorven opposed killing him [ch 064 / 064.08].
-- **Bob:** Zymorven fought Bob's zombie hordes [ch 065 / 065.01], and his official story blames Bob for the fire [ch 065 / 065.03].
-- **Lord Drylund:** spoke of the freeing of Zymorven's son. There is no evidence of direct contact between them [ch 078 / 078.07].
+- **Harthal Zymorven.** His son, whom the party rescued from a vampire-run prison in Yartar. Harthos rewarded the party for his return. Harthal's fate following the barbarian raids remains unconfirmed. [ch 033 / 033.06; ch 034 / 034.02; ch 070 / 070.02; ch 091 / entry]
+- **Urgala.** Former adventuring companion and former romantic partner. She described him as a good friend, recommended him to the party and later fought alongside him against Bob's forces. [ch 027 / 027.12; ch 034 / 034.06; ch 065 / entry; ch 065 / 065.01]
+- **Orsik.** Received his giant slayer and impersonated him during Harthal's rescue. Orsik later deceived him by posing as Orsik's father. Harthos admired his ruthlessness, assigned him sole responsibility for the decision against Bob and declared their families' debts cleared. [ch 033 / 033.06; ch 064 / 064.03; ch 065 / 065.03; ch 066 / 066.05]
+- **Thistle.** Explained the circumstances of Harthal's rescue and received the reward from Harthos. [ch 034 / 034.02]
+- **Vardis.** Identified Harthos as owing the party a debt for saving his son. [ch 064 / 064.02]
+- **Unla Key.** Counted Harthos among the party's allies. [ch 057 / 057.01]
+- **Kaelen.** Harthos opposed killing him and advocated interrogation. [ch 064 / 064.08]
+- **Bob.** Harthos fought his zombie hordes and supplied the official account blaming him for the theater fire. [ch 065 / 065.01; ch 065 / 065.03]
+- **Lord Drylund.** Spoke of the release of Harthos's son as a political blow to the Waterbaron. Direct contact between the two nobles is not established. [ch 078 / 078.07]
 
 ## Notable Quotes
 > "if you drop my name and tell him that you plan to defeat giants and save the realms." — Urgala [ch 027 / 027.12]
@@ -164,6 +136,8 @@ source_kind: summary_native_npc_link
 - "our debts between our families are cleared." [ch 065 / 065.03]
 - "Lord Zymorven quietly leaves when race comes up." [ch 065 / 065.05]
 - "Drylund recounts that adventurers freed one missing noble: "Lord Zymorven’s son!" He calls it a terrible blow for the Waterbaron." [ch 078 / 078.07]
+- "Lord Zymorven dies a hero’s death defending his hall against the barbarians, killing several before falling." [ch 091 / 091.06]
+- "His hall burns to the ground." [ch 091 / 091.06]
 
 ## Secrets
 _(none authored)_

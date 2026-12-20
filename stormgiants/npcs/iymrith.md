@@ -1,27 +1,36 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Iymrith | range: ch001-086 | draft run: 20261111T075218Z | draft sha256: d10db89789c5b145461372ce9fa83237f75e0b86adabec4731db3e5037328788 | authored sha256: none | verify: pass | published sha256: 0a893ad5e67dbf1e4ee15a480dae1a7f37a31663b7740e73e4a2e8ff69854776 -->
+<!-- summary_native npc gm | npc: Iymrith | draft sha256: 54698b6e097c3dbbc7f0bbbf9ac121fc5672d35db8553e21015ef2fc67577a95 | authored sha256: none | composed sha256: 25a2b6670b20dd1bcf1e102543291b0be27855a31ee130086686a3c3cd0e8f4c -->
 ---
 subject: Iymrith
 type: npc
 global: true
 exclusion: null
-aliases_used: [Adimond, Adimond Kroskas, Doom of the Desert, Iymrith, the Doom of the Desert]
+aliases_used: []
 first_seen: 6
-last_seen: 86
-chapters: [6, 7, 8, 9, 13, 19, 23, 24, 28, 29, 30, 33, 34, 36, 37, 40, 43, 45, 47, 48, 50, 53, 55, 57, 58, 60, 67, 68, 69, 70, 76, 77, 78, 81, 82, 83, 84, 85, 86]
-n_entries: 9
-n_scenes: 59
-n_moments: 31
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [6, 7, 8, 9, 13, 19, 23, 24, 28, 29, 30, 33, 34, 36, 37, 40, 43, 45, 47, 48, 50, 53, 55, 57, 58, 60, 67, 68, 69, 70, 76, 77, 78, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91]
+n_entries: 11
+n_scenes: 80
+n_moments: 25
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07]. Her true form is that of a massive blue dragon, though she has also been observed in the form of a storm giant [ch 069 / 069.03].
+
+Iymrith is a gargantuan ancient blue dragon known as Adimond Kroskas, Adimond, and the Doom of the Desert. She infiltrated the Storm Giant court in storm giant form, posing as an alchemist advising Queen Serissa [ch 067 / 067.04; ch 069 / entry; ch 084 / entry].
+
+She has conducted hybridization experiments for centuries and is credited with developing the ritual used to create Drakes from dragon eggs. Her subsequent research focused on combining fairies and dragons [ch 033 / 033.09; ch 055 / 055.05; ch 084 / 084.03]. Thistle identified her as a leader of the Cult of the Dragon, although Urlam Stockspool described Adimond as an independent contractor [ch 037 / 037.01; ch 069 / 069.04].
+
+Her demonstrated abilities include transformation, dragon fear, lightning breath, invisibility, and exceptional resistance to magic. She is immune to lightning damage [ch 069 / 069.03; ch 088 / entry; ch 089 / 089.01].
 
 ## Personality and Motivations
-Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].
 
-She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the "drama" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07]. While she claims to be "just an alchemist," she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03].
+- **Professional recognition.** Iymrith considers herself a scientist, artist, and creator. She wants recognition for achieving magical breakthroughs and fears being remembered solely for getting lucky with Drakes [ch 084 / 084.03; ch 084 / 084.05; ch 087 / 087.01].
+- **Research ambitions.** She sought to combine fairy innocence with draconic destructive power, ultimately presenting her supposed creation as a perfect assassin. Her belief that Laela could transform into a dragon proved mistaken [ch 084 / 084.03; ch 087 / 087.06; ch 091 / 091.03].
+- **Financial priorities.** She cultivates powerful investors, plays competing interests against each other, and reacts with horror to suggestions that she finance her research from her own hoard [ch 084 / 084.04; ch 084 / 084.07].
+- **Theatrical vanity.** She demands a grand monologue, responds enthusiastically to artistic direction, and makes concessions when Orsik threatens to abandon her production. Her confidence depends heavily on impressing her audience [ch 087 / 087.01; ch 087 / 087.02].
+- **Cruelty.** She recalls eating a former bully with pleasure, deliberately threatens Orsik with the denial of his desired heroic death, and subjects Laela to torture and experimentation [ch 087 / 087.01; ch 091 / 091.03].
+- **Manipulation and survival.** She exploits personal vulnerabilities, offers false truces, and threatens Serissa to pressure Hekaton into withdrawing. An infernal pact provides an escape contingency upon defeat [ch 089 / 089.01; ch 089 / 089.02].
 
 ## History with the Party
 *   In the main temple, Iymrith (posing as Adimond Kroskas) appears, transforms into an Ancient Blue Dragon upon seeing Harshnag, ignores the fleeing party, and attacks Harshnag, who subsequently collapses the temple to save them [ch 058 / 058.08].
@@ -71,20 +80,46 @@ She displays a volatile and dramatic temperament, becoming horrified by the fina
 - Thistle announced to the crowd that Lord Aerasumé planned to help the party rescue the remaining prisoners held by Iymrith and end her tyranny [ch 086 / 086.05].
 - Lord Aerasumé conditioned a future promise to the fairies on Thistle successfully dealing with Iymrith [ch 086 / 086.07].
 - Vardis asked Orsik if he intended to kill Iymrith, to which Orsik replied that heroically defeating a dragon was how his story would end [ch 086 / 086.08].
+- Iymrith welcomed the 3HPP to her lair and threatened to ensure Orsik would never die fighting a dragon. She led them past Yuan-ti worshipers to Laela's magical confinement. Orsik secured Laela's release for rehearsal by threatening to abandon the production [ch 087 / 087.01]
+- Orsik coached Iymrith through her monologue while Thistle explained the substitution plan to Laela. Laela reported that Iymrith had threatened her with a thousand years of torture if the demonstration failed [ch 087 / 087.02]
+- The party encouraged the expectations of Iymrith's dragon investors and convinced Duke Zalto that she had been gossiping about his private tastes, making him suspicious of her loyalty [ch 087 / 087.03; ch 087 / 087.04]
+- Iymrith appeared nervous about the arriving mind flayer investors and refused to explain their involvement. Uncle Joon subsequently admitted he had manipulated the party into confronting her so he could steal from her hoard [ch 087 / 087.05]
+- Iymrith opened her exhibition with lightning and delivered her rehearsed monologue, presenting Laela as the perfect assassin. After the guests completed their inspections, Bob appeared disguised as Laela while Thistle returned below to retrieve her [ch 087 / 087.06; ch 087 / 087.07]
+- Bob stalled with jokes, revealed himself as a demon, and publicly claimed the experiment was his elaborate prank. The party encouraged the audience to ridicule Iymrith [ch 087 / 087.07]
+- The chromatic dragons moved to plunder Iymrith's hoard. With help from Unla Key's portent, Orsik persuaded the allied storm giants to concentrate their attacks on Iymrith while Bob occupied her [ch 087 / 087.08]
+- Laela took a side passage while Thistle returned to the battle, reinforcing the impression that Bob's prank accounted for the failed demonstration [ch 088 / 088.02]
+- Bob attacked Iymrith and absorbed much of her retaliation. Her priests repeatedly healed her while the party, allied mages, and storm giants advanced [ch 088 / 088.03]
+- Unla Key and the five allied mages exhausted Iymrith's legendary resistances with Fireballs. Iymrith struck Bob down, returning him to his home plane, then blasted Orsik with lightning after he taunted her about the theft of her gold. The blast destroyed his summoned air elemental [ch 088 / 088.04]
+- Iymrith unsuccessfully tried to redirect Orsik against the other dragons. She turned invisible, attacked Serissa twice, and threatened her life, persuading Hekaton to suspend his assault for one round [ch 089 / 089.01; ch 089 / 089.02]
+- Five Silverymoon mages defeated Iymrith with thirty-five Magic Missiles. She vanished in smoke, and Thistle established that an infernal pact had enabled her escape from the material plane. Orsik publicly claimed the glory of the victory [ch 089 / 089.02]
+- After Iymrith disappeared, Vardis killed three of her remaining priests. Her Archpriest refused recruitment and proclaimed that Iymrith would rise again before Thuul killed him [ch 089 / 089.04]
+- Laela reunited with Thistle and explained that another dragon had burned the caravan. Iymrith had mistakenly attributed the attack to Laela and tortured and experimented on her in an effort to force a transformation [ch 091 / 091.03]
+- The party credited Bob's intervention with making their victory possible. His willingness to absorb Iymrith's attacks and his public humiliation of her earned him increased standing among demons in the Abyss [ch 090 / 090.02; ch 091 / 091.07]
+- Months later, Unla Key discovered that Knazreponnium Ketternoppapux had exchanged an artifact recovered from Iymrith's hoard for a Staff of Power. The wizard had previously failed to negotiate its release from Iymrith and had arranged for the red dragon to assist in obtaining it [ch 091 / 091.08]
 
 ## Last Observed State
-Iymrith does not appear in the evidence for chapter 86 [ch 086 / entry]. She is mentioned by Thistle, who names her as the dragon responsible for the chaos in the North and the disappearance of 200 notables from the Royal Theater [ch 086 / 086.02]. Lord Aerasumé and others refer to her as the "Doom of the Desert" and debate whether she was behind the Giant Civil War [ch 086 / 086.04]. The party expresses intent to return to her lair to rescue other hostages and "end" her tyranny, with Orsik declaring his intent to kill her or die trying [ch 086 / 086.03; ch 086 / 086.04; ch 086 / 086.05; ch 086 / 086.08]. Status not established in the summaries.
+
+**Defeated on the material plane and escaped to another plane through an infernal pact.** Five Silverymoon mages delivered the decisive attack. Iymrith vanished in a puff of smoke, leaving no corpse or harvestable scales [ch 089 / entry; ch 089 / 089.02].
+
+Her destination beyond the material plane and the identity of her infernal patron remain unknown. The GM established that her plans on the material plane were disrupted for at least part of a human lifespan [ch 089 / 089.02].
+
+Her remaining four clerics were killed. Laela subsequently returned to Thistle and explained the mistaken premise behind Iymrith's experiments. Later accounts discuss Iymrith's defeat and the disposition of an artifact from her hoard without establishing another appearance [ch 089 / 089.04; ch 091 / 091.03; ch 091 / 091.07; ch 091 / 091.08].
 
 ## Relationships
-**The Party (3HPP):** Iymrith has a complex and adversarial relationship with the party. She disguises herself as Adimond Kroskas to manipulate Thistle, giving him "dragon eyes" and True Seeing [ch 067 / 067.04; ch 070 / 070.01]. She engages in direct combat with them, attacking Harshnag and Orsik before escaping [ch 058 / 058.08; ch 069 / 069.03]. In later chapters, she attempts to negotiate, inviting them to a festival and proposing they fight her captive, Laela, in exchange for information and access to her lair [ch 084 / 084.03; ch 084 / 084.06]. Orsik views her as a dragon that must be killed, while Thistle acknowledges her manipulative utility despite his personal distress over her gifts [ch 081 / 081.03; ch 083 / 083.01].
 
-**Laela:** Laela is Iymrith’s "girlfriend" and captive, held in Iymrith’s lair [ch 069 / 069.06; ch 084 / 084.05]. Iymrith uses Laela as the centerpiece of her hybridization experiment, admitting failure in transforming her into a dragon due to Laela’s "fey-fullness" [ch 084 / 084.05].
-
-**Queen Serissa and Imperator Uthor:** Iymrith infiltrated the Storm Giant court, advising Queen Serissa on hybridization experiments to maintain power against other giants [ch 067 / 067.04; ch 069 / 069.06]. Serissa and Uthor are deceived by Iymrith’s disguise as Adimond Kroskas until the party reveals her true nature [ch 069 / 069.04; ch 069 / 069.05].
-
-**King Hekaton:** Hekaton identifies Iymrith as the dragon who attempted to steal his kingdom and kidnapped him, expressing a willingness to join the party in a final battle against her [ch 081 / 081.04; ch 082 / 082.05].
-
-**Investors and Allies:** Iymrith maintains precarious alliances with Szass Tam, Red Wizards, and both Seelie and Unseelie Courts, admitting she deceives giant lords and entities like the SEER to secure funding [ch 084 / 084.03; ch 084 / 084.04; ch 084 / 084.07]. The demon Bob seeks to disgrace her by exposing her fraud at her festival [ch 085 / 085.07].
+- **Thistle Wendrod.** Longstanding nemesis. Iymrith altered his eyes, granting him True Seeing and causing considerable distress. His pursuit of her centered on rescuing Laela and obtaining revenge [ch 070 / 070.01; ch 081 / 081.03; ch 084 / 084.03].
+- **Laela.** Thistle's girlfriend and Iymrith's former captive. Iymrith mistakenly believed Laela could transform into a dragon and subjected her to torture and experiments. Laela ultimately escaped and reunited with Thistle [ch 069 / 069.06; ch 087 / 087.02; ch 091 / 091.03].
+- **Orsik.** Enemy and temporary theatrical director. Iymrith admired his coaching and exploited his desire for a heroic death. He helped sabotage her exhibition, rallied the storm giants against her, and claimed the glory of her defeat [ch 087 / 087.01; ch 087 / 087.02; ch 087 / 087.08; ch 089 / 089.02].
+- **Vardis and Unla Key.** Participants in the deception and magical assault. Vardis encouraged investor expectations and recruited Bob with the party. Unla Key helped redirect the storm giants and exhausted Iymrith's final legendary resistance [ch 085 / 085.07; ch 087 / 087.03; ch 087 / 087.08; ch 088 / 088.04].
+- **Serissa and Uthor.** Iymrith infiltrated their court and offered hybrid dragons as weapons against rival giants. Uthor supported accepting her assistance. During the final battle, Iymrith severely wounded Serissa to influence Hekaton [ch 069 / 069.05; ch 069 / 069.06; ch 089 / 089.01].
+- **Mirran and Nym.** Allied with Iymrith during Serissa's reign. Thistle observed Iymrith directing their conduct in the throne room. Hekaton subsequently condemned their betrayal [ch 067 / 067.04; ch 069 / 069.08; ch 082 / 082.04].
+- **King Hekaton.** Enemy who joined the assault on her lair. Thistle theorized that Iymrith engineered Hekaton's kidnapping, Neri's death, and the Giant war. Hekaton attributed the breaking of the Ordning to the All-Father [ch 081 / 081.04; ch 082 / 082.05; ch 085 / 085.04].
+- **Tiamat and the Cult of the Dragon.** The Imperator described the fairy-dragon experiments as part of a deal with Tiamat. Sandesyl attributed the commission to Severin. Iymrith's precise standing within the Cult is disputed [ch 037 / 037.01; ch 057 / 057.05; ch 069 / 069.04; ch 069 / 069.07].
+- **Investors.** Iymrith named giant lords, the Red Wizards, and both the Seelie and Unseelie Courts as financial backers. She claimed Queen Titania knew of the experiments and acknowledged a deal with Szass Tam. Mind flayers also attended as investors, though their involvement remained unexplained [ch 084 / 084.04; ch 084 / 084.07; ch 087 / 087.05].
+- **Chromatic dragons.** Claugiyliamatar expected a usable weapon from her investment. Following the failed demonstration, the dragons prioritized recovering wealth from Iymrith's hoard [ch 087 / 087.03; ch 087 / 087.08].
+- **Bob.** The demon impersonated Laela, publicly humiliated Iymrith, and drew her attacks during the battle. His return to the Abyss brought him considerable prestige. His possible connection to her infernal pact remains unconfirmed [ch 087 / 087.07; ch 089 / 089.02; ch 091 / 091.07].
+- **Worshipers and priests.** Yuan-ti worshiped an idol bearing her likeness. Dragon priests healed her during combat, and her Archpriest remained loyal after her disappearance [ch 087 / 087.01; ch 088 / 088.03; ch 089 / 089.04].
+- **Knazreponnium Ketternoppapux.** Sought a component from Iymrith's hoard for modifications to interplanar storage technology. After failing to obtain it directly, he arranged assistance from the red dragon [ch 091 / 091.08].
 
 ## Notable Quotes
 > "I am just an alchemist doing the Queen's bidding." — Adimond [ch 067 / moment]
@@ -215,23 +250,79 @@ Iymrith does not appear in the evidence for chapter 86 [ch 086 / entry]. She is 
 
 > "It's how my story ends. Heroically defeating a dragon or dying." — Orsik [ch 086 / 086.08]
 
+> "In fact, in fact, I will make sure you never die from a dragon, even if I have to protect you from dragons myself."
+> — Iymrith [ch 087 / moment]
+
+> “Every time I want to think about what I, what a success I am, I just fantasize about that meal.”
+> — Iymrith [ch 087 / 087.01]
+
+> “I want to show all of those who've doubted me and all of my investors that I have achieved the impossible.”
+> — Iymrith [ch 087 / 087.01]
+
+> "My artistic vision is being compromised."
+> — Orsik [ch 087 / moment]
+
+> "I'm really going to be disappointed if I have to kill you."
+> — Iymrith [ch 087 / moment]
+
+> “Just get the creature to fly and we will all be okay.”
+> — Iymrith [ch 087 / 087.05]
+
+> “You invested not in my vision, but in your own fears. You placed your trust in the laws of the world that I was meant to rewrite.”
+> — Iymrith [ch 087 / 087.06]
+
+> "And now, I present to you, the perfect assassin, the fairy dragon."
+> — Iymrith [ch 087 / moment]
+
+> “Turn into a dragon!”
+> — Iymrith [ch 087 / 087.07]
+
+> "THE JOKE'S ON YOU, DOOM OF THE DESERT!"
+> — Bob [ch 087 / moment]
+
+> "Iymrith is to blame, and once Iymrith is dead, there will be gold for everyone!"
+> — Orsik [ch 087 / moment]
+
+> “Everyone's stealing your gold, Iymrith.”
+> — Orsik [ch 088 / 088.04]
+
+> “I'm not going to kill you. In fact, I'm not going to fight you. If you want to die from a dragon, there's three over there. Go kill them.”
+> — Iymrith [ch 089 / 089.01]
+
+> “Your daughter will die.”
+> — Iymrith [ch 089 / moment]
+
+> “It doesn't have to end this way.”
+> — Iymrith [ch 089 / moment]
+
+> “You get all the money. I get all the glory.”
+> — Orsik [ch 089 / 089.02]
+
+> “Iymrith shall rise again.”
+> — Archpriest [ch 089 / moment]
+
+> “Yeah, I do not think we would have succeeded without Bob.”
+> — Orsik [ch 091 / 091.07]
+
 ## Arc-Score Candidates
-*   Iymrith transforms into an Ancient Blue Dragon and ignores the party to attack Harshnag [ch 058 / 058.08].
-*   Iymrith freezes upon recognizing the 3HPP from the description of the "assassins" [ch 067 / 067.04].
-*   Iymrith reveals the dragon-fairy hybrid experiment to Queen Serissa [ch 067 / 067.04].
-*   Orsik strikes Iymrith in storm giant form twice, drawing blood before she transforms [ch 069 / 069.03].
-*   Iymrith sends out wave after wave of dragon fear, causing all party members except Orsik and Thistle to succumb [ch 069 / 069.03].
-*   Iymrith escapes the throne room by diving into the pool [ch 069 / 069.03].
-*   Adimond Kroskas manipulates Thistle into receiving dragon eyes and True Seeing [ch 070 / 070.01].
-*   Thistle identifies Iymrith as the Doom of the Desert and the architect of the conspiracy [ch 081 / 081.01; ch 081 / 081.03].
-*   Orsik declares his intent to kill Iymrith or die trying [ch 083 / 083.01].
-*   Iymrith interrupts the party's fight and initiates a negotiation by healing them [ch 084 / 084.02].
-*   Iymrith proposes the demonstration involving Laela as a deal with the party [ch 084 / 084.03].
-*   Iymrith provides proof of life via a sending stone [ch 084 / 084.05].
-*   The party agrees to the deal and plans to rescue Laela during the "play" [ch 084 / 084.06].
-*   The party recruits Bob to expose Iymrith's fraud during the event [ch 085 / 085.07].
-- "We are here to do something other than cause disaster!" [ch 086 / 086.02]
-- "It is time the fairies became a goodly race of Silverymoon." [ch 086 / 086.07]
+
+- “Adimond Kroskas sees Harshnag and transforms into an Ancient Blue Dragon.” [ch 058 / 058.08]
+- “My Queen, the experiment to create a new dragon-fairy hybrid is proceeding.” [ch 067 / 067.04]
+- “Iymrith, struck twice by Orsik, turns into a blue dragon in front of the storm giant court, then dives into the pool and escapes.” [ch 069 / moment]
+- “HE GAVE ME DRAGON EYES!” [ch 070 / 070.01]
+- “Iymrith steps through a portal, and as Thistle aims his arrows at her, she starts clapping.” [ch 084 / moment]
+- “It would be awesome if you four fought Laela at this festival.” [ch 084 / 084.03]
+- “I admit it. I can’t get her to turn into a dragon.” [ch 084 / 084.05]
+- “Take everyone and attack Iymrith.” [ch 085 / 085.04]
+- “Orsik successfully convinces Iymrith that Laela needs to be out of her cage for the artistic vision of the rehearsal to be realized.” [ch 087 / 087.01]
+- “Bob drops his disguise mid-performance, revealing himself as a demon and publicly humiliating Iymrith in front of the assembled chromatic dragon families and her investors.” [ch 087 / moment]
+- “Orsik delivers a rousing speech to the already allied storm giants, persuading them to turn from the other giants and attack Iymrith.” [ch 087 / moment]
+- “Iymrith continues spending legendary actions on Bob, finally striking him down.” [ch 088 / 088.04]
+- “Unla Key casts another low-level Fireball, forcing Iymrith to spend her fifth and final legendary resistance.” [ch 088 / 088.04]
+- “Hekaton agrees to stand down for one round.” [ch 089 / 089.02]
+- “Five mages of Silverymoon unleash thirty-five Magic Missiles for 124 damage, defeating Iymrith after an extended struggle with the arithmetic.” [ch 089 / moment]
+- “Iymrith vanishes into a puff of smoke, leaving no corpse or scales to harvest.” [ch 089 / moment]
+- “Laela explains that Iymrith mistakenly believed she could transform into a dragon, based on a misidentified incident involving another dragon burning a caravan.” [ch 091 / 091.03]
 
 ## Secrets
 _(none authored)_

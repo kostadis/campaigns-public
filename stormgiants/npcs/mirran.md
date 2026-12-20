@@ -1,25 +1,30 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Mirran | range: ch001-086 | draft run: 20261111T075218Z | draft sha256: cafd1bec7408406a13e3ce41eac20f27345aeb841f50fc30f09946b39045536b | authored sha256: none | verify: pass | published sha256: 429b2ad2e56e650f6b3f84ca207425d588393d534ca7c8805701ff835730a21e -->
+<!-- summary_native npc gm | npc: Mirran | draft sha256: 9236d98e824d93bf1e169bde5efaf035bd8d8d11f6f36a97eab5c57fec21b122 | authored sha256: none | composed sha256: e5abb30620e7545b191cfb16e91b6d702d13fbe9a01061c3a6ccd470772152f9 -->
 ---
 subject: Mirran
 type: npc
 global: true
 exclusion: null
-aliases_used: [Mirran]
+aliases_used: []
 first_seen: 66
-last_seen: 82
-chapters: [66, 67, 68, 69, 82]
-n_entries: 3
-n_scenes: 13
-n_moments: 3
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [66, 67, 68, 69, 82, 91]
+n_entries: 4
+n_scenes: 15
+n_moments: 2
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Mirran is the eldest daughter of King Hekaton and the sister of Queen Serissa [ch 066 / entry; ch 067 / entry]. The Imperator Uthor identifies her as "tempestuous and prone to emotional outbursts," noting that she was deemed unfit to rule by King Hekaton years prior to his disappearance [ch 069 / 069.07].
+
+Mirran is a storm giant, the eldest daughter of King Hekaton and the elder sister of Serissa. Nym is her sister [ch 066 / entry; ch 066 / 066.01; ch 067 / entry; ch 069 / 069.07]. She sings with a voice described as "soaring with the power of a storm" [ch 066 / 066.01].
 
 ## Personality and Motivations
-Mirran is ambitious but prone to public displays of frustration and pouting, such as stamping her foot to demand the throne in front of the Imperator and Queen Serissa [ch 067 / 067.04]. She employs deception and manipulation, stalling suitors with mock warmth [ch 066 / 066.02] and luring enemies into traps with feigned kindness [ch 066 / 066.03]. She is quick to accuse others of treason, falsely labeling the party as assassins to justify violence [ch 066 / 066.04; ch 069 / 069.04]. Her desire for power led her to ally with the blue dragon Adimond Kroskas, accepting his magical weapons to support her claim against Serissa [ch 069 / 069.08].
+
+- **Ambition.** Mirran resented Serissa’s succession and openly argued that she and Nym should rule in her place [ch 067 / 067.04; ch 069 / 069.08].
+- **Temperament.** The Imperator described Mirran as "tempestuous and prone to emotional outbursts." She pouted and stamped her foot while challenging Serissa’s authority in the throne room [ch 069 / 069.07; ch 067 / 067.04].
+- **Deception.** Mirran used mock warmth to stall Orsik’s suitor claim, then lured the party into an ambush and accused them of being assassins [ch 066 / entry; ch 066 / 066.03; ch 066 / 066.04].
+- **Attitude toward small folk.** Mirran showed visible disgust before referring to Orsik as a dwarf [ch 066 / 066.04].
 
 ## History with the Party
 - Mirran is the eldest daughter of King Hekaton and sister to Queen Serissa [ch 066 / entry; ch 067 / entry].
@@ -35,17 +40,20 @@ Mirran is ambitious but prone to public displays of frustration and pouting, suc
 - Imperator Uthor dismissed Mirran’s claims, ordered guards to take her and Nym to their quarters, and later provided context stating that Mirran was "tempestuous and prone to emotional outbursts" and had been deemed unfit to rule by King Hekaton years prior [ch 069 / 069.04; ch 069 / 069.07].
 - Upon King Hekaton’s return, Mirran falsely exclaimed her happiness to see him alive, only to be corrected by Unla Key [ch 082 / 082.04].
 - King Hekaton learned of Mirran and Nym’s betrayal and alliance with a dragon, ordering them to go to their chambers while he decided their fates later [ch 082 / 082.04].
+- After the final battle at Iymrith’s lair, Mirran exchanged a heavy look with King Hekaton and departed with him, facing a reckoning over her past betrayal [ch 091 / 091.01; ch 091 / 091.02].
 
 ## Last Observed State
-Mirran’s last recorded appearance was in the throne room during King Hekaton’s return [ch 082 / 082.04]. She attempted to falsely express happiness at seeing her father alive, a claim corrected by Unla Key [ch 082 / 082.04]. Upon learning of Mirran and Nym’s betrayal and alliance with the dragon, King Hekaton ordered them to their chambers, stating he would decide their fates later [ch 082 / 082.04]. Status not established in the summaries.
+
+Mirran departed Iymrith’s lair with King Hekaton after the giant civil war ended [ch 091 / 091.01; ch 091 / 091.02]. They exchanged looks, and Hekaton shook his head. A long and awkward discussion about her betrayal awaited them on the journey home [ch 091 / entry; ch 091 / 091.02]. The outcome of that discussion and Hekaton’s final judgment are not established in the summaries [ch 082 / 082.04; ch 091 / 091.02].
 
 ## Relationships
-*   **King Hekaton:** Mirran is his eldest daughter. He previously deemed her unfit to rule [ch 069 / 069.07]. In Chapter 082, she betrayed him by allying with a dragon, resulting in his command for her to go to her chambers [ch 082 / 082.04].
-*   **Queen Serissa:** Mirran’s younger sister and the current Queen. Mirran consistently undermines Serissa, claiming the sisters should be Queen instead [ch 067 / 067.04; ch 069 / 069.08]. Serissa noted that Mirran and her sister Nym allied with Adimond after being furious about the succession [ch 069 / 069.08].
-*   **Nym:** Mirran’s sister and co-conspirator. They act in concert, stalling suitors [ch 066 / 066.02] and claiming the throne together [ch 067 / 067.04; ch 082 / 082.04]. Nym was observed screaming at Mirran about "loose ends" regarding the missing party members [ch 067 / 067.02].
-*   **Adimond Kroskas:** A blue dragon who allied with Mirran and Nym, providing them with magical weapons to support their claim to the throne [ch 069 / 069.08].
-*   **The Party (3HPP):** Mirran deceived Orsik regarding his suitor status [ch 066 / 066.02], led the party into an ambush by the giant lords [ch 066 / 066.04], and accused them of being assassins on multiple occasions [ch 066 / 066.04; ch 069 / 069.04].
-*   **The Killer Whale:** A whale in the Maelstrom regards Mirran as its "pet," bringing her back to its pool when she wanders into awkward spaces without water [ch 068 / 068.06].
+
+- **King Hekaton.** Her father judged Mirran and Nym unfit to rule and named Serissa his heir. Upon his return, he condemned their betrayal and deferred judgment. Mirran subsequently departed the desert with him [ch 069 / 069.07; ch 082 / 082.04; ch 091 / 091.02].
+- **Serissa.** Her younger sister and rival for the throne. Mirran challenged Serissa’s right to rule. After Hekaton appointed Serissa Imperator, Serissa ordered guards to escort Mirran and Nym to their chambers [ch 067 / 067.04; ch 082 / 082.04].
+- **Nym.** Her sister and political ally. They performed together, stalled Orsik’s attempt to meet Serissa and allied with Adimond. Nym criticized Mirran over unresolved loose ends after the ambush [ch 066 / 066.01; ch 066 / 066.02; ch 067 / 067.02; ch 069 / 069.08].
+- **Adimond Kroskas.** The blue dragon who offered magical weapons and gained the sisters’ allegiance. Thistle observed him directing their behavior at court. When Serissa asked whether they knew he was a dragon, both sisters shook their heads [ch 067 / 067.04; ch 069 / 069.04; ch 069 / 069.08].
+- **The 3HPP.** Mirran ordered four giant lords to kill the party and personally attacked Orsik, Vardis and Unla Key. Thistle prevented Orsik from killing her because her death would lend credibility to the assassination accusation [ch 066 / 066.04; ch 066 / 066.05; ch 066 / moment].
+- **Mirran's whale.** The killer whale regards Mirran as its pet. It said she usually feeds it and visits its pool to rest after frustrating days [ch 068 / 068.06; ch 068 / moment].
 
 ## Notable Quotes
 > "She's waiting for you! Come, come!" — Mirran [ch 066 / entry]
@@ -69,14 +77,17 @@ Mirran’s last recorded appearance was in the throne room during King Hekaton�
 > "Daddy, we’re so happy to see you!" — Nym and Mirran [ch 082 / 082.04]
 
 ## Arc-Score Candidates
-- Mirran stalls Orsik's suitor claim with mock warmth and lures the party out [ch 066 / entry].
-- Mirran turns four giant lords on the party and shouts in Giant that they are assassins [ch 066 / entry; ch 066 / 066.04].
-- Mirran hurls a lightning bolt as a "parting gift" before leaving the battle [ch 066 / entry; ch 066 / 066.05].
-- Mirran incorrectly assumes the giant lords killed the party and spread rumors about Serissa [ch 067 / 067.02].
-- Mirran claims the sisters should be Queen in front of Serissa and Uthor [ch 067 / 067.04; ch 069 / entry].
-- Mirran charges in and claims the party were trying to assassinate the Queen, leading to her confinement [ch 069 / entry; ch 069 / 069.04].
-- Mirran is deemed "tempestuous and prone to emotional outbursts" and unfit to rule by the Imperator's historical account [ch 069 / entry; ch 069 / 069.07].
-- Mirran betrays King Hekaton and Serissa by allying with a dragon, resulting in her being sent to her chambers pending judgment [ch 082 / 082.04].
+
+- "Hekaton judged Mirran and Nym unfit to rule, named Serissa heir apparent, and made this known to the two elder sisters years before his disappearance." [ch 069 / 069.07]
+- "Mirran and Nym allied with him, and who knows what they promised or offered." [ch 069 / 069.08]
+- "She's waiting for you! Come, come!" [ch 066 / 066.03]
+- "They are assassins. Kill them all. Show your loyalty." [ch 066 / 066.04]
+- "Mirran's parting lightning bolt hits Vardis and Unla Key." [ch 066 / 066.05]
+- "They are all gone. Well, I suppose they killed those little people and decided to go back to their homelands and spread rumors about Serissa." [ch 067 / 067.02]
+- "They were assassins. We dealt with them. See, Imperator, we should be Queen, not Serissa." [ch 067 / 067.04]
+- "They were trying to assassinate you." [ch 069 / 069.04]
+- "Go to your chambers. I will decide your fates later." [ch 082 / 082.04]
+- "Mirran, noted for her past antagonistic behavior, departs with her father for a reckoning at home." [ch 091 / 091.02]
 
 ## Secrets
 _(none authored)_

@@ -1,25 +1,33 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: The SEER | range: ch001-086 | draft run: 20261111T111225Z | draft sha256: a4a492f4c3d597d7b4d8b6a8a5367e9520010083a00f0c498ab1401f7a7e9534 | authored sha256: none | verify: pass | published sha256: 88ec26d13a04debcd82e15d2d113679bc9700fe1ffc50af99e5340609cba8087 -->
+<!-- summary_native npc gm | npc: The SEER | draft sha256: ffa602459bab7082dc6fad2c7b179726bc8f2e5356a2ecfcd2be8149464ae86a | authored sha256: none | composed sha256: 2ed6460b4e6c7c3cefe8e5af23e6756f8997c0faf7041097025dd68e312f5887 -->
 ---
 subject: The SEER
 type: npc
 global: true
 exclusion: null
-aliases_used: [SEER, The SEER]
+aliases_used: []
 first_seen: 10
-last_seen: 84
-chapters: [10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 23, 24, 56, 57, 81, 83, 84]
-n_entries: 6
-n_scenes: 27
-n_moments: 14
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 23, 24, 56, 57, 81, 83, 84, 91]
+n_entries: 7
+n_scenes: 30
+n_moments: 8
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-The SEER is a Shou woman wearing a blue robe who serves as the head of secret police and spymaster for the Lords’ Alliance [ch 013 / 013.08; ch 019 / 019.05]. She is identified as the top Spymaster of the organization, commanding "the spies, assassins, and cut-throats" [ch 013 / 013.08]. While some, like Wallace, imply the SEER could be of any gender ("she, he or they"), the SEER reveals herself physically as a female Shou [ch 014 / moment; ch 019 / 019.05]. She claims to have manipulated events for decades, operating through intermediaries like her emissary Hsing (a golden pseudodragon) and agents like Azam [ch 010 / entry; ch 010 / 010.08; ch 014 / 014.01; ch 019 / 019.05]. Iymrith, a chromatic dragon, identifies the SEER as the "real power of the Lords’ Alliance" rather than a mere figurehead [ch 084 / 084.03].
+The SEER is a Shou woman of approximately 50, wearing a blue robe embroidered with birds and carrying a silver staff topped with a crane’s head. [ch 019 / entry]
+
+She manages the interests of the Lords’ Alliance and heads its secret police. Wallace identifies her as the Alliance’s top Spymaster and describes her organization as comprising spies, assassins and cut-throats. [ch 010 / entry; ch 013 / 013.08; ch 056 / 056.07; ch 091 / entry]
+
+She commands Hsing, a golden pseudodragon, and operates through an extensive network of agents. Her demonstrated magical capabilities include divination, countering spells and escaping a forcecage. [ch 010 / 010.08; ch 013 / 013.01; ch 083 / 083.04; ch 083 / 083.05]
 
 ## Personality and Motivations
-The SEER operates with a long-term strategic focus, often prioritizing political alliances and stability over the immediate desires or moral qualms of the party [ch 017 / 017.04; ch 083 / 083.04]. She believes in imposing order and utilizes "impeccable" intelligence gathering to exploit the weak points and desires of those she hires [ch 083 / 083.04]. She is confident in her abilities, stating, "I have manipulated events for some time," and relies on divination to locate targets [ch 019 / 019.05; ch 083 / 083.04]. When faced with refusal, she can become furious and threatening, as seen when she warned Orsik that his name would be "cursed for a thousand generations" [ch 083 / 083.04]. Despite this, she is pragmatic and willing to leave conciliatory notes after conflicts to keep future options open [ch 083 / 083.05]. Iymrith describes her as "evil" and committed to imposing her own order on the realms [ch 084 / 084.03].
+- **Long-term planning.** Her organization spent 30 years searching for Narcellia. She manipulated events surrounding the replacement statue of Angharradh to draw Narcellia out and used the party’s recovered manuscripts to locate the headband’s owner. [ch 019 / 019.05]
+- **Political stability.** She prioritizes protecting Parnast, resolving the Ordning crisis and securing lasting peace between the Giants and the kingdoms of the North. Resolving the crisis took precedence during her negotiations with KP. [ch 017 / 017.04; ch 083 / 083.04; ch 091 / 091.08]
+- **Personalized persuasion.** She demonstrates her intelligence network’s reach by revealing private information and tailors offers to individual desires and vulnerabilities. She was genuinely confused when all four adventurers refused her carefully researched offers. [ch 019 / 019.05; ch 083 / 083.04]
+- **Courtesy and impatience.** She offers tea and cookies during briefings but scowls at interruptions. Refusal can provoke fury and threats. [ch 019 / entry; ch 083 / 083.04]
+- **Pragmatism.** She accommodated Orsik’s objections by performing the headband ritual in Parnast, withdrew her threat against his reputation after escaping the forcecage, and subsequently promised to secure his recognition as a hero. [ch 023 / 023.06; ch 083 / 083.05; ch 091 / 091.05]
 
 ## History with the Party
 *   The SEER is identified as Hsing's mistress and the top Spymaster of the Lords' Alliance, seeking the Wizard's manuscripts and help against Bad Fruul. [ch 010 / entry]
@@ -51,18 +59,34 @@ The SEER operates with a long-term strategic focus, often prioritizing political
 *   During a battle with blue dragon—purple worm hybrids, Thistle briefly considered calling the SEER for help while alone against two adult dragons [ch 084 / 084.01].
 *   Iymrith stated that she does not work with the SEER, identifying the SEER as the real power of the Lords’ Alliance and describing her as evil [ch 084 / 084.03; ch 084 / entry].
 *   Thistle wondered if he should call the SEER during the battle, and later considered the suggestion when facing a lack of resources against Iymrith [ch 084 / 084.01; ch 084 / entry].
+- Following the final battle at Iymrith’s lair, Hekaton acknowledged unfinished business involving the SEER, the Lords’ Alliance and the free peoples of the North. He intended to speak with her eventually. She was absent from the battlefield. [ch 091 / 091.01]
+- The SEER visited the party in Parnast. After unsuccessfully attempting to explain matters to Orsik, she addressed Vardis and praised both adventurers for their service to the North in averting the giant crisis. [ch 091 / 091.05]
+- She granted Parnast permanent privileged standing within the Lords’ Alliance in recognition of the party’s service. [ch 091 / 091.05]
+- She promised to resolve Orsik’s outstanding troubles and ensure that he would be remembered as a hero of the realms. [ch 091 / entry; ch 091 / 091.05]
+- She disclosed that Unla Key had disrupted some of her other plans and reserved that discussion for the wizard himself. [ch 091 / 091.05]
+- Unla Key’s subsequent investigation revealed that Knazreponnium Ketternoppapux (KP) had attempted to negotiate with the SEER for the artifact from Iymrith’s hoard. They could not agree on a price, and her immediate priority was resolving the Ordning crisis. [ch 091 / 091.08]
 
 ## Last Observed State
-The SEER appeared at the party's camp in Chapter 083 alongside her pseudodragon, Hsing, to propose a deal regarding the giants [ch 083 / 083.04]. After all four party members refused her offers, the situation turned violent; Orsik attempted to strike her, Vardis cast a fireball, and Unla Key trapped her in a forcecage [ch 083 / 083.04; ch 083 / 083.05]. The SEER was protected by a sanctuary spell during the initial assault and countered the fireball [ch 083 / 083.05]. She escaped the forcecage moments later, presumably using *time stop* and teleportation, and left a physical note for Orsik advising him to consider that defeating Iymrith might be a favor to the realms [ch 083 / 083.05]. Status not established in the summaries following this escape; she is absent in Chapter 084, where Thistle considers calling her but does not do so [ch 084 / entry].
+The SEER’s latest personal appearance was in Parnast following the resolution of the giant crisis. She praised the party, granted Parnast lasting privileged standing within the Lords’ Alliance and rehabilitated Orsik’s public reputation. She promised to address his remaining troubles. [ch 091 / entry; ch 091 / 091.05]
+
+Her objection to Unla Key’s interference with her plans remains unresolved. The later account of her unsuccessful negotiations with KP describes earlier dealings concerning the artifact. [ch 091 / entry; ch 091 / 091.08]
+
+Hekaton intended to speak with her about outstanding political matters. The outcome of those prospective negotiations is unrecorded. [ch 091 / 091.01]
+
+Status not established in the summaries.
 
 ## Relationships
-*   **Hsing:** The SEER’s golden pseudodragon emissary who acts as a primary intermediary, delivering messages, payments, and contracts [ch 010 / 010.08; ch 013 / 013.06; ch 014 / 014.01; ch 083 / 083.04].
-*   **Azam:** An agent of the SEER who relays information regarding Thistle’s uncle and commissions the alliance with the Ettin Gralm [ch 014 / 014.01].
-*   **Wallace:** A former contact who warns the party that the SEER can teleport items or beings and that her enmity is dangerous [ch 010 / 010.08; ch 012 / 012.01; ch 013 / 013.08].
-*   **The Party (3HPP):** The party has a complex, often adversarial relationship with the SEER. They have previously tried to kill her [ch 057 / 057.01]. In Chapter 083, they explicitly refused her bribe to divert from their dragon hunt, leading to a physical confrontation [ch 083 / 083.04; ch 083 / 083.05]. Orsik harbors deep distrust, fearing she seeks to use the evil soul in the headband of intellect and accusing her of creating "fake" heroes [ch 023 / 023.03; ch 083 / 083.04].
-*   **Hekaton:** The King of the Giants and a "friend" of the Lords’ Alliance, whose trust allowed the SEER to locate the party and propose an alliance [ch 083 / 083.04].
-*   **Iymrith:** A chromatic dragon who explicitly denies working with the SEER, calling her "evil" and a rival force for imposing order [ch 084 / 084.03].
-*   **Clarion:** A silver dragon working with the Lords’ Alliance who recognizes Thistle’s claim of working for the SEER as legitimate business [ch 024 / 024.02; ch 024 / 024.03].
+- **Hsing.** Her golden pseudodragon emissary delivers commissions, intelligence and payments on her behalf. Despite his loyalty, he conceded that Orsik had grounds to distrust a spymaster. [ch 010 / 010.08; ch 013 / 013.06; ch 023 / 023.05]
+- **Azam.** Her intermediary for the Gralm mission and the protection of Parnast. He also considered recruiting Unla Key into the Lords’ Alliance. [ch 014 / 014.01; ch 016 / 016.04; ch 017 / 017.04]
+- **Wallace.** He repeatedly defended the importance of her organization to Parnast and warned Orsik against making her an enemy. [ch 012 / 012.01; ch 013 / 013.08; ch 023 / 023.04]
+- **Orsik.** Deeply distrustful of her motives, he opposed surrendering the headband, rejected her offer of manufactured fame and attempted to strike her. She subsequently withdrew her threat against his reputation and recognized his service as heroic. [ch 023 / 023.03; ch 083 / 083.04; ch 083 / 083.05; ch 091 / 091.05]
+- **Unla Key.** She supplied him with a book of prophecies and later offered him his cloud castle and casino privileges. He refused her offers and trapped her in a forcecage. His interference with her other plans remains an outstanding matter between them. [ch 019 / 019.05; ch 083 / 083.04; ch 083 / 083.05; ch 091 / entry]
+- **Vardis.** She offered to resolve his difficulties with Corellon and secure his friend’s survival. He refused and later cast a fireball at her. In Parnast, she addressed him directly and acknowledged his service to the North. [ch 083 / 083.04; ch 083 / 083.05; ch 091 / 091.05]
+- **Thistle.** Her network supplied information about Uncle Joon and Laela. He refused her offer of dragon-slaying equipment but later considered calling her for help during the battle against Iymrith’s hybrids. [ch 017 / 017.04; ch 019 / 019.05; ch 083 / 083.04; ch 084 / 084.01]
+- **Hekaton.** She described him as a friend of the Lords’ Alliance and sought a permanent alliance with him. He warned that she was dangerous to make deals with and remained reluctant to begin further negotiations after the giant civil war ended. [ch 083 / 083.04; ch 091 / entry; ch 091 / 091.01]
+- **Iymrith.** She denied working with the SEER and characterized her as evil, committed to imposing order and the real power behind the Lords’ Alliance. [ch 084 / 084.03]
+- **Knazreponnium Ketternoppapux (KP).** Their negotiations over the artifact from Iymrith’s hoard failed because they could not agree on a price. [ch 091 / 091.08]
+- **Clarion and Diana.** Thistle’s claim to be conducting official SEER business prompted their strike team to reconsider its attack on Zephyros’ castle. [ch 024 / 024.02; ch 024 / 024.03]
 
 ## Notable Quotes
 > "so who is Bad Fruul? Why does the SEER think there may be books in an ancient tower to help them? And there is no way the SEER is getting this spell book." — Unla Key [ch 011 / moment]
@@ -102,16 +126,24 @@ The SEER appeared at the party's camp in Chapter 083 alongside her pseudodragon,
 > "Orsik is right to distrust her. She is evil." — Iymrith [ch 084 / 084.03]
 
 ## Arc-Score Candidates
-*   "the SEER needs any kind of help to deal with Bad Fruul." [ch 010 / 010.08]
-*   "Hsing pays 150 gold pieces. Orsik: 'I deserve more.' Hsing refuses to exceed what the SEER commands and teleports away." [ch 013 / 013.06]
-*   "Azam relays that 'the protection of Parnast from Bad Fruul is of paramount importance to the Lords' Alliance,' promising 'the admiration and support of a most powerful personage.'" [ch 017 / 017.04]
-*   "The job: protect Chandra, determine when Bad Fruul will attack, defend Parnast, bring her the headband. The offer: 600 gold, plus 200 if no one dies, plus 100 if Chandra is kept safe." [ch 019 / 019.05]
-*   The SEER appears with Hsing to offer deals in exchange for dealing with the Giants first [ch 083 / entry].
-*   The SEER is confused that her impeccable information and exploitation of weak points failed to secure a deal [ch 083 / 083.04].
-*   The SEER threatens to curse Orsik's name for a thousand generations upon refusal [ch 083 / 083.04; ch 083 / entry].
-*   The SEER is trapped in a forcecage by Unla Key but escapes moments later [ch 083 / 083.05].
-*   The SEER leaves a note for Orsik after escaping, leaving a final conciliatory thought [ch 083 / 083.05; ch 083 / entry].
-*   Thistle considers calling the SEER for help while losing the battle against two hybrids [ch 084 / 084.01].
+- "Hsing relays the SEER's interest in \"the tower of the Wizard of the Crag\" and its manuscripts on ancient forms of magic." [ch 010 / 010.08]
+- "Hsing refuses to exceed what the SEER commands and teleports away." [ch 013 / 013.06]
+- "Thistle and Unla Key convene and agree to the quest." [ch 014 / 014.01]
+- "Gralm agrees Bad Fruul is his enemy; Thistle offers the SEER's contract." [ch 015 / 015.04]
+- "I have manipulated events for some time, and now I need you to actively participate in my plans." [ch 019 / 019.05]
+- "The job: protect Chandra, determine when Bad Fruul will attack, defend Parnast, bring her the headband." [ch 019 / 019.05]
+- "Orsik tries to switch Bad Fruul's headband for a fake and is caught by Thistle." [ch 023 / 023.03]
+- "Why, then, I will perform the ritual in this town tomorrow morning!" [ch 023 / 023.06]
+- "A few moments later, Orsik is holding a headband of intellect." [ch 023 / 023.07]
+- "The SEER tries to buy the party off the dragon hunt, and every one of them refuses." [ch 083 / 083.04]
+- "If you do this, I will guarantee that your name is cursed for a thousand generations." [ch 083 / 083.04]
+- "Unla Key traps her in a forcecage, turning ruby dust in his pocket like a key." [ch 083 / 083.05]
+- "She smiles and escapes moments later, leaving a note for Orsik." [ch 083 / 083.05]
+- "Maybe I can call the SEER now?" [ch 084 / 084.01]
+- "The Seer declares that Parnast will become a privileged member of the Lords’ Alliance due to the party’s service." [ch 091 / 091.05]
+- "The Seer promises to ensure Orsik is remembered as a hero of the realms rather than a villain, rehabilitating his public reputation." [ch 091 / 091.05]
+- "The Seer mentions that Unla Key’s actions disturbed some of her other plans, noting that conversation is for the wizard, not the others." [ch 091 / 091.05]
+- "The Seer and KP could not agree on a price; her priority was resolving the Ordning crisis." [ch 091 / 091.08]
 
 ## Secrets
 _(none authored)_

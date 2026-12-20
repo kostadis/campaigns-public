@@ -1,27 +1,35 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Bob Saget | range: ch001-086 | draft run: 20261111T111225Z | draft sha256: 6582e97465f1db9b2878d9ae4ccefbc76cbe1a60715ed9998436e8ffa5bddb19 | authored sha256: none | verify: pass | published sha256: 1c724ad14d7fa638b93d5dbb627774cb9a20b3f4aa03adaf328f056393231fb7 -->
+<!-- summary_native npc gm | npc: Bob Saget | draft sha256: 07ade2031d09d64a5086fd26fc1aba15fb8891905be28806deb19e47d1a00ec3 | authored sha256: none | composed sha256: 772fc69b429d49fc0492ee3a7958020ce731d2f1eaad64fbca2a0c3c39d785b9 -->
 ---
 subject: Bob Saget
 type: npc
 global: true
 exclusion: null
-aliases_used: [Bob, Bob Saget]
+aliases_used: []
 first_seen: 35
-last_seen: 86
-chapters: [35, 36, 42, 47, 48, 53, 55, 56, 57, 59, 62, 63, 64, 65, 73, 74, 81, 84, 85, 86]
-n_entries: 12
-n_scenes: 46
-n_moments: 17
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [35, 36, 42, 47, 48, 53, 55, 56, 57, 59, 62, 63, 64, 65, 73, 74, 81, 84, 85, 86, 87, 88, 91]
+n_entries: 15
+n_scenes: 55
+n_moments: 12
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Bob Saget is a demon from the Abyss, characterized by purple skin, jagged teeth, white gloves, and a purple top hat with a jacket featuring living tassels [ch 035 / 035.07]. He refers to himself as "the tormentor of the kings who killed their jesters" [ch 035 / 035.07]. His primary function, as described in Chapter 85, involves cracking bad jokes at souls requiring punishment, a role he insists is a "portfolio change" rather than a demotion [ch 085 / 085.06]. He identifies as male, stating his pronouns are "he, him" [ch 035 / 035.07].
+
+Bob Saget is a powerful Balor demon from the Abyss who identifies himself as "the tormentor of the kings who killed their jesters." His pronouns are he, him. His original appearance featured purple skin, giant purple-irised eyes, jagged teeth, white gloves, a purple top hat and a formal jacket with living tassels [ch 035 / 035.07; ch 088 / entry].
+
+Kaelen’s summoning ritual brought him into the world through a theatrical production. His subsequent demonic portfolio involves punishing souls with bad jokes, supplemented by traditional punishments when necessary [ch 056 / 056.03; ch 085 / 085.06].
+
+The account of a demon or magical doppelganger killing and replacing a human actor originated in the party’s proposed explanation for the Silverymoon disaster. Orsik subsequently presented that account to Lord Zymorven [ch 063 / 063.12; ch 064 / 064.03].
 
 ## Personality and Motivations
-Saget is theatrical, narcissistic, and obsessed with performance and status. He describes the Abyss as "so - boring" and expressed love for his "new job" of performing comedy on Toril [ch 035 / 035.07]. He views the 3HPP’s use of amateurs in his play as beneficial because "the authenticity of their terror" enhanced the performance [ch 056 / 056.03]. While he claims to cause "chaos and mayhem," he also frames his actions as solving societal problems or providing entertainment [ch 056 / 056.03].
 
-He is highly sensitive to insults regarding his power or relevance, reacting with anger when questioned about his strength or status, demanding, "ARE YOU QUESTIONING BOB SAGET!!!!" [ch 085 / 085.07]. He is driven by the desire to remain the center of attention, stating, "this is my show. I share my stage light with no one" [ch 085 / 085.08]. Despite his demonic nature, he displays a degree of bureaucratic concern and fear regarding interplanar treaties, such as the "1489 Treaty on Export Regulation of Interplanar Storage Devices," fearing that Toril's violation invites invasion by three other empires [ch 085 / 085.05]. He is also prone to boredom, describing time in the Astral Plane as "the longest, most boring hour of my existence" [ch 085 / 085.05].
+- **Theatrical ambition.** Bob loves performing for new audiences, demands speaking lines and resents sharing the spotlight. He regards boredom as a particular torment, whether in the Abyss or the Astral Plane [ch 035 / 035.07; ch 085 / 085.05; ch 085 / 085.07; ch 085 / 085.08].
+- **Cruelty and chaos.** He delights in genuine terror, mocks his victims and treats their deaths as entertainment. He justified targeting people who attracted the Spellguard’s attention by claiming that their disappearance solved a problem for the city [ch 056 / 056.03; ch 056 / 056.04].
+- **Pride and reputation.** Challenges to his power provoke immediate outrage. Other powers of the Abyss considered him a joke after his portfolio changed, making the opportunity to humiliate Iymrith especially attractive [ch 085 / 085.07; ch 085 / 085.08].
+- **Self-preservation.** He appeared frightened by Toril’s reported violation of the 1489 Treaty on Export Regulation of Interplanar Storage Devices. He also acknowledged that he would use all the powers of the Abyss to win if endangered [ch 085 / 085.05; ch 085 / 085.08].
+- **Reluctance to acknowledge obligations.** After the battle with Iymrith, Bob recognized that the party had done him a good turn. Uncomfortable with the possibility of owing them a debt, he decided he owed them nothing [ch 091 / 091.07].
 
 ## History with the Party
 *   Bob Saget is a demon in purple (purple top hat, jacket with living tassels, white gloves, purple skin, jagged teeth) who was summoned through a play's ending, which served as a ritual to tempt him through a gate from the Abyss [ch 035 / 035.07; ch 055 / entry; ch 056 / 056.03].
@@ -60,17 +68,30 @@ He is highly sensitive to insults regarding his power or relevance, reacting wit
 - Bob agreed to time the release of the prisoners for 9 am the following day at the door of the Royal Theater in Silverymoon [ch 085 / 085.08].
 - The 200 prisoners emerged from a magical door at the Royal Theater in Silverymoon at 9 am as Bob had promised, confused to find the theater burned down [ch 086 / 086.05].
 - Bob's play at the theater had preceded the destruction of the Royal Theater and the disappearance of the 200 notables, an event Lord Aerasumé cited as the cause of their crisis [ch 086 / 086.02].
+- The 3HPP brought Bob to Iymrith’s lair as Laela’s body double. Their rescue plan depended on his ability to monopolize the audience’s attention while Thistle retrieved Laela [ch 087 / entry; ch 087 / 087.01; ch 087 / 087.02]
+- Bob flew up disguised as Laela during Iymrith’s presentation. He told bad jokes, ignored the expected transformation and revealed himself after Iymrith issued a five-second ultimatum. He claimed her entire experiment had been his elaborate prank, while the party encouraged the crowd’s ridicule [ch 087 / 087.07]
+- Bob joined the party, allied mages and seven storm giants against Iymrith. His performance also provided cover for Laela’s escape through a side passage [ch 087 / 087.08; ch 088 / 088.02]
+- Bob opened the battle by rushing Iymrith and landed two attacks for 36 damage. Iymrith struck him down with a legendary action, and he vanished in a puff of smoke as he returned to his home plane [ch 088 / 088.03; ch 088 / 088.04]
+- The party later recalled that Bob had absorbed approximately 260 hit points of damage, was immune to Iymrith’s lightning breath and drew her fury away from them. His intervention proved essential to their victory [ch 091 / entry; ch 091 / 091.07]
+- Bob returned to the Abyss with newfound credibility among demons. He considered whether he owed the party a debt and ultimately decided he owed them nothing [ch 091 / 091.07]
 
 ## Last Observed State
-In the final chapters, Bob Saget was summoned to Ascore by the 3HPP via the *Planar Ally* spell to fight Iymrith and free prisoners [ch 085 / 085.05]. He arrived frightened of the legal implications of the party's previous storage device usage but eventually agreed to the deal [ch 085 / 085.05]. He accepted payment of two hybrid zombie purple worm/dragon hybrids in exchange for performing at Iymrith's reveal disguised as a dragon and freeing 200 prisoners [ch 085 / 085.07; ch 085 / 085.08].
 
-Bob fulfilled his end of the bargain regarding the prisoners. He opened a magical door at the Royal Theater in Silverymoon at 9 am as promised, releasing 200 confused but happy guests [ch 085 / 085.08; ch 086 / 086.05]. Following this, he summoned several additional demons to assist with upcoming battles, though he insisted on remaining the sole focus of the main event [ch 085 / 085.08]. The party intends to polymorph him into a dragon for the performance against Iymrith, though they must first return to Silverymoon as they lack the necessary spell at that moment [ch 085 / 085.07].
+**Returned to the Abyss.** Iymrith killed Bob during the battle, triggering his return to his home plane. The battle summary explicitly confirms that his death was temporary [ch 088 / 088.04; ch 091 / 091.07].
+
+His public humiliation of Iymrith and contribution to her defeat earned him credibility among demons. He acknowledged privately that the party had helped him, then decided he owed them nothing [ch 091 / 091.07].
 
 ## Relationships
-*   **The 3HPP:** Bob views them as patrons and fellow performers, though he mocks their competence, noting the "fool Kaelen’s summoning spell brought me here" [ch 056 / 056.03]. Orsik considers him an "old friend" and admits he "kind of liked Bob" because he was funny and profitable [ch 073 / 073.01; ch 073 / moment]. Unla Key frequently needles Bob, asserting intellectual superiority and dismissing his fears, such as telling Bob the hours he spent in the Astral Plane felt like only one hour [ch 085 / 085.05]. Vardis uses Planar Ally to summon him and debates the ethical implications of his agency [ch 059 / 059.01; ch 085 / 085.05].
-*   **Lord Methrammar Aerasumé:** The Lord blames Bob’s play for the disappearance of 200 notables and the destruction of the Royal Theater, viewing Bob as the cause of his current crisis [ch 086 / 086.02].
-*   **Kaelen:** Bob holds him in contempt, identifying him as the playwright whose ritual summoned him, though the spell was "partly thwarted" [ch 056 / 056.03; ch 064 / 064.07].
-*   **Iymrith:** Bob is excited by the prospect of humiliating Iymrith by exposing her fraud during her reveal, viewing the performance as a chance to prove he is not a "joke of a demon" [ch 085 / 085.07].
+
+- **The 3HPP.** Former theatrical partners, adversaries in Silverymoon and temporary allies against Iymrith. Bob remains conflicted about the party because their actions benefited him despite his belief that he should hate them [ch 055 / 055.07; ch 065 / 065.01; ch 088 / entry; ch 091 / 091.07].
+- **Orsik.** Appreciated Bob’s humor and profitability, repeatedly advocated summoning him as an ally and negotiated the release of the Silverymoon prisoners. Bob threatened him if deprived of his promised performance [ch 073 / 073.01; ch 074 / 074.03; ch 085 / 085.08].
+- **Vardis.** Questioned Bob’s capacity for free will and opposed giving him control of a dracolich. Later summoned him through Planar Ally and helped persuade him to humiliate Iymrith [ch 059 / 059.01; ch 073 / 073.03; ch 085 / 085.05; ch 085 / 085.07].
+- **Unla Key.** Helped send Bob to the Astral Plane, later teased him about his fears and challenged his power. Proposed Iymrith’s hybrid dragons as compensation for his assistance [ch 065 / 065.01; ch 085 / 085.05; ch 085 / 085.07; ch 085 / 085.08].
+- **Thistle and Laela.** Thistle incorporated Bob into Laela’s rescue plan. Bob impersonated Laela during the presentation while Thistle returned for her [ch 087 / 087.02; ch 087 / 087.07].
+- **Kaelen.** The playwright whose summoning spell brought Bob into the world. Bob openly expressed contempt for him [ch 056 / 056.03].
+- **Lord Methrammar Aerasumé.** Supported the successful theatrical production and later faced the disappearance of 200 notables following the Royal Theater’s destruction [ch 055 / 055.06; ch 086 / 086.02].
+- **Iymrith.** Bob sought to disgrace her publicly and restore his own reputation. His performance humiliated her, and he drew her fury during the ensuing battle until she struck him down [ch 085 / 085.07; ch 087 / 087.07; ch 088 / 088.04; ch 091 / 091.07].
+- **Other demons.** The powers of the Abyss mocked his revised portfolio. His involvement in Iymrith’s defeat subsequently earned him credibility among demons [ch 085 / 085.07; ch 091 / 091.07].
 
 ## Notable Quotes
 > "I am Bob Saget, my pronouns are he, him, and I am the tormentor of the kings who killed their jesters." — Bob Saget [ch 035 / 035.07; ch 035 / moment]
@@ -136,21 +157,28 @@ Bob fulfilled his end of the bargain regarding the prisoners. He opened a magica
 > "No, this is my show. I share my stage light with no one." — Bob [ch 085 / 085.08]
 
 ## Arc-Score Candidates
-*   "I am the tormentor of the kings who killed their jesters" [ch 035 / 035.07]
-*   "Imagine how much money we will make from the merchandising of the demon Bob Saget." [ch 042 / moment]
-*   "The play has become a spiritual investigation." [ch 055 / 055.06]
-*   "We have a Bob problem." [ch 059 / moment]
-*   "Bob Saget is in Silverymoon, and the demon is planning to destroy the city." [ch 063 / entry]
-*   "Orsik decides: 'We kill Bob.'" [ch 063 / entry]
-*   "A real demon, or doppelganger with magical powers, that killed and replaced the real Bob. Has built a portal at the Theater and is making zombies of the theatergoers." [ch 064 / entry]
-*   "Bob, the Red Wizard, and Thuul were caught in the blast; several still-living citizens of Silverymoon were caught too, briefly outraging Lord Zymorven." [ch 065 / 065.01]
-*   "Darathra and Lord Zymorven both fear he will be back." [ch 065 / entry]
-*   "Orsik proposes Bob Saget as 'a potential ally—an old friend, you might say.'" [ch 073 / 073.01]
-*   "Let's leave Bob where he is and go kill a vampire." [ch 074 / entry]
-*   "Pow recalls Bob 'always in his demon costume,' shows in Yartar, and rumours that the theater in Silverymoon burned down." [ch 081 / 081.06]
-- Bob Saget summoned via Planar Ally in Ascore [ch 085 / 085.05].
-- Bob Saget agrees to perform at Iymrith's reveal [ch 085 / 085.07].
-- Bob Saget frees 200 prisoners in Silverymoon [ch 086 / 086.05].
+
+- "He thanks them for arranging his escape from the Abyss." [ch 035 / 035.07]
+- "Imagine how much money we will make from the merchandising of the demon Bob Saget." [ch 042 / moment]
+- "The play has become a spiritual investigation." [ch 055 / 055.06]
+- "I’ve been casting my magic to twist the folks of Silverymoon against their fascist oppressors, the Spellguards." [ch 056 / 056.03]
+- "The four look-alikes are killed and raised to join the audience." [ch 056 / 056.04]
+- "We have a Bob problem." [ch 059 / moment]
+- "We kill Bob." [ch 063 / moment]
+- "Bob, the Red Wizard, and Thuul were caught in the blast." [ch 065 / 065.01]
+- "Darathra and Lord Zymorven both fear he will be back." [ch 065 / entry]
+- "Meanwhile, somewhere in the Astral Plane, Bob wonders why he hears the faint sounds of his name." [ch 073 / moment]
+- "Let's leave Bob where he is and go kill a vampire." [ch 074 / 074.03]
+- "Vardis casts Planar Ally; a portal opens, and Bob appears." [ch 085 / 085.05]
+- "And that would disgrace Iymrith forever? When they discover her fraud? THIS IS PERFECT!" [ch 085 / 085.07]
+- "Thistle speaks the words and Bob's 200 prisoners walk free." [ch 086 / 086.05]
+- "Bob flew up disguised as Laela while Thistle returned below for the real prisoner." [ch 087 / 087.07]
+- "Bob approached, revealed himself, and claimed the entire experiment had been his elaborate prank at her expense." [ch 087 / 087.07]
+- "The battle erupted when Bob, the Balor demon, rushed Iymrith." [ch 088 / 088.03]
+- "He vanished in a puff of smoke; the table confirmed that this was a return to his home plane rather than permanent death." [ch 088 / 088.04]
+- "Bob had been killed in the battle with Iymrith and returned to the Abyss with an unexpected reward: credibility among demons." [ch 091 / 091.07]
+- "His intervention had humiliated the dragon and proved essential to the victory." [ch 091 / 091.07]
+- "He resolved the uncomfortable possibility of owing them a debt by deciding that he owed them nothing." [ch 091 / 091.07]
 
 ## Secrets
 _(none authored)_

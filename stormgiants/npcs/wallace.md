@@ -1,25 +1,33 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Wallace | range: ch001-086 | draft run: 20261111T111225Z | draft sha256: 21f8f5629c373c8a1a0a8cdbf25c2f77a93a7e53c3e48c532d4ed4ccd0ea3b75 | authored sha256: none | verify: pass | published sha256: 0b6e9273994be01e314f0ac175efa26c418476e9e4e9d2092a69669435b3a6da -->
+<!-- summary_native npc gm | npc: Wallace | draft sha256: 9f8e8bf0d68f2d394be06a4a67a0657f88d4875bf1b6f0f75a17d3ffb2147d2a | authored sha256: none | composed sha256: 91f901a8548b17b6b0f4ac41a6ae9db8a376bb4e261a73ca081e5e66079dda78 -->
 ---
 subject: Wallace
 type: npc
 global: true
 exclusion: null
-aliases_used: [Wallace]
+aliases_used: []
 first_seen: 9
-last_seen: 64
-chapters: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 57, 64]
-n_entries: 14
-n_scenes: 49
-n_moments: 8
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 57, 64, 91]
+n_entries: 15
+n_scenes: 51
+n_moments: 7
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Wallace is a young local resident of Parnast who serves as the town's guard captain and travels with Orsik's group [ch 009 / entry; ch 023 / entry]. He is identified as the childhood friend of Eryn, a local who tends horses, and has been known since birth by Chandra Stol, who loves him like a son [ch 017 / entry; ch 022 / entry]. He is the son of a local father who is sometimes suspected by Orsik of colluding with the Lords' Alliance, though Wallace dismisses these accusations [ch 017 / 017.04]. He functions as Orsik’s protégé, explicitly referring to Orsik as his mentor [ch 023 / entry].
+
+Wallace is a young fighter from Parnast, a former member of the town guard, and Orsik’s protégé and friend. He traveled with Orsik’s group and helped defend his hometown against Bad Fruul. [ch 009 / entry; ch 013 / entry; ch 022 / entry; ch 023 / entry; ch 091 / entry]
+
+He has extensive knowledge of the roads, terrain, politics, and inhabitants of Parnast. In combat, he has an unusual ability to judge distances within a 60-foot radius and plan charging paths. [ch 009 / 009.01; ch 020 / 020.02; ch 022 / 022.09]
 
 ## Personality and Motivations
-Wallace resents being treated as a boy and is eager to prove his competence, often internally resolving to "step up my game" after combat failures [ch 009 / entry; ch 010 / 010.05]. He possesses a pragmatic, cautious streak that frequently checks Orsik's impulses, warning against offending powerful factions like the SEER, the Zhentarim, or the Lords' Alliance [ch 010 / 010.08; ch 012 / 012.01; ch 013 / 013.06]. He values stability and institutional support, arguing that the town requires the backing of the Lords' Alliance via the SEER [ch 023 / 023.04]. He is physically capable, using a freaky ability to understand distances within a 60-foot radius to plan his charges, and is willing to use brute strength in combat, such as punching an ogre to death [ch 016 / 016.01; ch 018 / 018.03; ch 022 / 022.02; ch 022 / 022.09]. He is romantically interested in Elspeth, a woman in Parnast, which eventually drives his decision to resign from his official duties [ch 013 / 013.06; ch 023 / 023.07].
+
+- **Independence and ambition.** Wallace wants to make his own mark and resents being dismissed as an ignorant boy. Early in his travels, he privately considers offering the treasure’s location to Orsik’s Zhentarim contact. [ch 009 / entry; ch 009 / 009.01]
+- **Enthusiasm and pride.** He delights in his first adventuring discoveries, resolves to improve after missing attacks, and celebrates his combat victories exuberantly. [ch 010 / 010.05; ch 011 / entry; ch 016 / 016.01]
+- **Practical judgment.** He repeatedly anticipates the consequences of Orsik’s impulses, particularly when dealing with Hsing, the SEER, and the Zhentarim. He also favors scouting before attacking. [ch 012 / 012.01; ch 013 / 013.08; ch 014 / 014.06; ch 018 / 018.02]
+- **Loyalty to Parnast.** Protecting his village, his father, and Elspeth motivates him to persuade Orsik to undertake the Gralm mission. He considers the Lords’ Alliance’s support essential to the town’s security. [ch 014 / 014.02; ch 023 / 023.04]
+- **Sardonic humor.** His private observations can be sharply critical, including of Orsik. He responds to accusations against his father with open sarcasm. [ch 009 / entry; ch 017 / 017.04]
 
 ## History with the Party
 - Wallace is a young local from Parnast who travels with Orsik’s group, knowing the area well and resenting being treated as a boy [ch 009 / entry].
@@ -75,16 +83,28 @@ Wallace resents being treated as a boy and is eager to prove his competence, oft
 *   Status not established in the summaries beyond his departure from the guard captaincy [ch 023 / entry; ch 023 / 023.07].
 *   Unla Key included Wallace and his dad in a list of the party's allies while preparing to land on the Cloud Giant Castle [ch 057 / 057.01].
 *   During a discussion on the castle about summoning discreet allies, Orsik considered fetching guards from Parnast but then remembered Wallace and decided against it, stating, "Let the folks in Parnast be in peace" [ch 064 / 064.02].
+- Wallace sent Orsik a letter inviting him to visit Parnast. The invitation prompted Orsik to reflect on their friendship before he acquired the Headband of Intellect. [ch 091 / entry; ch 091 / 091.04]
+- Orsik decided to permanently discard the headband and retire to Parnast, intending to live near Wallace as a farmer or possibly serve on the city guard. He invited Vardis to accompany him. [ch 091 / 091.04]
+- During the concluding campaign discussion, Wade singled out Wallace as a recurring character he remembered fondly. [ch 091 / entry; ch 091 / 091.09]
 
 ## Last Observed State
-As of Chapter 023, Wallace was present in Parnast for the celebration following the ritual that granted Orsik the headband of intellect. During this event, he formally announced his resignation from the position of guard captain to Orsik, stating, "Elspeth and I decided to hook up, and the town needs a new guard captain," which Orsik approved with a grunt [ch 023 / 023.07]. In Chapter 057, Unla Key listed Wallace and his father among the party's current allies while preparing to land on the Cloud Giant Castle [ch 057 / 057.01]. In Chapter 064, Wallace was not physically present; Orsik considered calling on the Parnast guards for aid but refrained, remembering Wallace’s departure and stating, "Let the folks in Parnast be in peace" [ch 064 / 064.02]. Status established: Active in Parnast as of Chapter 023, no longer guard captain.
+
+Wallace is living in Parnast and remains a friend of Orsik. His latest recorded action is sending Orsik a letter inviting him to visit. [ch 091 / entry; ch 091 / 091.04]
+
+He previously quit the guard after he and Elspeth decided to pursue a relationship. His subsequent occupation and the later course of that relationship are not established in the summaries. [ch 023 / entry; ch 023 / 023.07; ch 091 / entry]
+
+Orsik’s retirement is confirmed. He intends to settle near Wallace, although their reunion is not recorded. [ch 091 / 091.04]
 
 ## Relationships
-**Orsik**: Wallace identifies Orsik as his mentor and serves as his protégé, often preventing Orsik from making reckless diplomatic or tactical errors [ch 012 / 012.01; ch 013 / 013.08; ch 014 / 014.02; ch 023 / entry]. Orsik approved of Wallace’s resignation from the guard without emotional display [ch 023 / 023.07].
-**Elspeth**: Wallace is in a romantic relationship with Elspeth; they share a kiss in Parnast and later decide to "hook up," leading to his resignation [ch 017 / 017.04; ch 023 / 023.07].
-**Eryn**: Eryn is Wallace’s childhood friend and a local resident of Parnast who tends the horses [ch 017 / entry; ch 017 / 017.05].
-**Chandra Stol**: Chandra has known Wallace since birth and regards him with maternal affection [ch 022 / entry].
-**The Party (Vardis, Unla Key, Thistle, Blasius)**: Wallace travels with this group, frequently advising them on local politics and combat tactics. He is friendly with them but distinct from their adventurer class, often reacting to their absurdities or protecting them from local dangers [ch 010 / 010.01; ch 015 / 015.01; ch 020 / 020.05].
+
+- **Orsik.** Mentor and close friend. Wallace initially looked up to Orsik while resenting his dismissiveness. Orsik eventually declared that Wallace and Vardis were both his best friend. Wallace’s friendship predates the Headband of Intellect, a fact central to Orsik’s decision to discard it and return to Parnast. [ch 009 / entry; ch 010 / 010.01; ch 021 / 021.03; ch 023 / entry; ch 091 / 091.04]
+- **Elspeth.** Wallace initially dreaded marrying her and described her as a friend. They subsequently kissed and decided to pursue a relationship, prompting his resignation from the guard. [ch 013 / 013.06; ch 014 / 014.02; ch 017 / 017.04; ch 023 / 023.07]
+- **His father.** Wallace admires his father’s survival instincts, defends him against accusations of betrayal, and supports his efforts to secure protection for Parnast. Unla Key later counted both father and son among the party’s allies. [ch 009 / 009.01; ch 013 / 013.06; ch 017 / 017.04; ch 057 / 057.01]
+- **Chandra Stol.** She has known Wallace since birth and loves him like a son. She blessed him during the defense of Parnast. [ch 022 / entry; ch 022 / 022.08]
+- **Eryn.** Childhood friend who teased Wallace over his dramatic announcement of the horses’ poisoning. [ch 017 / entry; ch 017 / 017.05]
+- **Vardis.** Fellow adventurer and fellow recipient of Orsik’s declaration of friendship. Vardis teased Wallace about his victory over the bear and joked that Wallace had replaced him in Orsik’s affections. [ch 016 / 016.01; ch 021 / 021.03]
+- **Thistle.** Fellow adventurer who restored Wallace to consciousness with a healing potion during the Red Fang encounter. [ch 021 / 021.03]
+- **Unla Key.** Fellow adventurer who helped Wallace land a critical hit against the Ogre. His fireball later caught Wallace in the magically dark cave. He subsequently named Wallace among the party’s allies. [ch 018 / 018.03; ch 021 / 021.03; ch 057 / 057.01]
 
 ## Notable Quotes
 > "Azam belongs to the pseudo-dragon." — Wallace [ch 009 / moment]
@@ -137,34 +157,41 @@ As of Chapter 023, Wallace was present in Parnast for the celebration following 
 
 > "Let the folks in Parnast be in peace." — Orsik [ch 064 / 064.02]
 
+> “I'm going to Parnast.”
+> — Orsik [ch 091 / 091.04]
+
 ## Arc-Score Candidates
-- "What the hell! Bugbears?" [ch 009 / 009.01]
+
 - "I gotta step up my game." [ch 010 / 010.05]
-- "My first tower," [ch 011 / 011.01; ch 011 / moment]
-- "My name is Wallace." [ch 011 / 011.06]
-- "who are you calling little?" [ch 013 / 013.04]
-- "Elspeth? Shit. Why did we come here?" [ch 013 / 013.06]
-- Wallace breaks free of the entangle spell [ch 016 / 016.01]
-- Wallace kills the Unseelie halfling mage [ch 016 / 016.01]
-- Wallace kills the bear [ch 016 / 016.01]
-- Wallace kisses Elspeth [ch 017 / 017.04]
-- Wallace discovers the poisoned horses [ch 017 / 017.05]
-- Wallace slashes the orc with the necklace of skulls [ch 018 / 018.03]
-- Wallace lands a critical hit on the Ogre [ch 018 / entry; ch 018 / 018.03]
-- Wallace kills the Ogre with a punch [ch 018 / entry; ch 018 / 018.03]
-- Wallace confirms the direction of Bad Fruul's attack using local knowledge [ch 020 / entry; ch 020 / 020.02]
-- Wallace kills enemies in the caves to save Unla Key [ch 020 / entry; ch 020 / 020.05]
-- Wallace is knocked unconscious by a Red Fang orc [ch 021 / entry; ch 021 / 021.03]
-- Wallace is caught in Unla Key's fireball [ch 021 / entry; ch 021 / 021.03]
-- Wallace is revived by Thistle's potion [ch 021 / entry; ch 021 / 021.03]
-- Wallace kills the last orc in the cave, dispelling the darkness [ch 021 / entry; ch 021 / 021.03]
-- Wallace plots charge paths using his sense of distance [ch 022 / entry; ch 022 / 022.02]
-- Wallace kills an orc with one blow [ch 022 / entry; ch 022 / 022.02]
-- Wallace is struck by an orc [ch 022 / entry; ch 022 / 022.09]
-*   Argument supporting the SEER as an essential member of the Lords’ Alliance [ch 023 / 023.04]
-*   Resignation from the Parnast guard to be with Elspeth [ch 023 / 023.07; ch 023 / entry]
-*   Inclusion in Unla Key's list of allies [ch 057 / 057.01]
-*   Invocation by Orsik as the reason to leave Parnast out of a potential call to arms [ch 064 / 064.02]
+- "My first tower," [ch 011 / moment]
+- "Wallace finds gems and coins totaling 200 GP." [ch 011 / 011.08]
+- "Wallace, what do you think?" [ch 013 / 013.02]
+- "He charges up the cliffs and kills a goblin." [ch 013 / 013.04]
+- "Make an enemy of the SEER; even the Zhentarim won’t protect you." [ch 013 / moment]
+- "we gotta do this. I need to protect my village." [ch 014 / 014.02]
+- "Wallace tells him to reread the notice from the Zhentarim." [ch 014 / 014.06]
+- "Wallace kills the halfling mage and dodges the bear." [ch 016 / 016.01]
+- "Wallace kills the bear." [ch 016 / 016.01]
+- "Wallace kisses Elspeth and promises to talk later." [ch 017 / 017.04]
+- "My Gods! The animals must have been poisoned." [ch 017 / 017.05]
+- "Unla Key helps Wallace land a critical hit on the Ogre." [ch 018 / 018.03]
+- "Wallace punches the Ogre, who dies." [ch 018 / 018.03]
+- "Wallace uses his local knowledge to confirm the most likely direction." [ch 020 / 020.02]
+- "Orsik, Wallace, and Thistle kill the enemy." [ch 020 / 020.05]
+- "An orc of the Red Fang drops him." [ch 021 / 021.03]
+- "Unla Key casts a fireball into the darkness for 29 points of damage, catching both assassins and Wallace." [ch 021 / 021.03]
+- "you’re BOTH my best friend!" [ch 021 / 021.03]
+- "Thistle forces a potion of healing down Wallace's throat." [ch 021 / 021.03]
+- "Wallace rises and kills the last orc" [ch 021 / 021.03]
+- "Wallace plots a path (20 feet north, a sharp turn, 10 feet east) and kills an orc with one blow, knocking it 10 feet." [ch 022 / 022.02]
+- "An orc strikes Wallace" [ch 022 / 022.09]
+- "Wallace argues the SEER is an essential member of the Lords’ Alliance and that the town needs their support" [ch 023 / 023.04]
+- "I’m going to call it quits. Elspeth and I decided to hook up, and the town needs a new guard captain." [ch 023 / 023.07]
+- "Unla Key adds Wallace and his dad, Queen Titania, Prince Thornacious, and Uncle Joon" [ch 057 / 057.01]
+- "Let the folks in Parnast be in peace." [ch 064 / 064.02]
+- "Orsik receives a letter from Wallace in Parnast inviting him to visit." [ch 091 / 091.04]
+- "Orsik reflects that Wallace knew him before he wore the Headband of Intellect." [ch 091 / 091.04]
+- "He planned to live near Wallace as a farmer or perhaps serve on the city guard." [ch 091 / 091.04]
 
 ## Secrets
 _(none authored)_

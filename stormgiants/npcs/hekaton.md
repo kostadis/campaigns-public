@@ -1,27 +1,34 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Hekaton | range: ch001-086 | draft run: 20261111T101606Z | draft sha256: f4b7d397b1ec8e65915fc5c1290c5f1b2dd12edd102b2b36ab53da33b0df88a0 | authored sha256: none | verify: pass | published sha256: c09dc30644986f612834e937fd9fcb029fc0191a232a29a22b4d21ab2f8b08c7 -->
+<!-- summary_native npc gm | npc: Hekaton | draft sha256: e48410ef29fd083d79f4bb5d631c998e9268fd084c0cea748181688f9b06ccf7 | authored sha256: none | composed sha256: b614b18302f158d1f62af0354b3a9790f51907c230f851a47139ee72e95735b0 -->
 ---
 subject: Hekaton
 type: npc
 global: true
 exclusion: null
-aliases_used: [Hekaton, King Hekaton]
+aliases_used: []
 first_seen: 5
-last_seen: 85
-chapters: [5, 37, 38, 46, 47, 48, 65, 66, 69, 70, 76, 77, 79, 80, 81, 82, 83, 85]
-n_entries: 6
-n_scenes: 35
-n_moments: 5
-range: 1-86
-source_kind: summary_native_npc_link
+last_seen: 91
+chapters: [5, 37, 38, 46, 47, 48, 65, 66, 69, 70, 76, 77, 79, 80, 81, 82, 83, 85, 87, 88, 89, 90, 91]
+n_entries: 11
+n_scenes: 50
+n_moments: 4
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-Hekaton is the King of the Storm Giants, a quasi-divine figure of immense size and power described as "arguably the most powerful of all Storm Giants" [ch 069 / entry]. Before the shattering of the Ordning, he presided over a court that included representatives of every race of giant, using his strength to bully weaker giants into submission to hold that court together [ch 069 / 069.07]. He is the husband of the missing Queen Neri and the father of Mirran, Nym, and Serissa [ch 069 / 069.07; ch 066 / 066.01]. Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].
+Hekaton is the King of the Storm Giants, described by the Imperator as arguably the most powerful of all Storm Giants. Before the shattering of the Ordning, he presided over a court representing every race of giant at the Maelstrom [ch 069 / entry; ch 069 / 069.07; ch 082 / 082.03].
+
+He has thunderhead-purple skin marked with lightning-like scars, winter-moonlight hair, storm-sea eyes, enormous scale armor, and a belt of woven lightning. He wears an obsidian crown and rules from the Wyrmskull Throne [ch 082 / 082.03; ch 082 / 082.04; ch 082 / 082.05].
+
+He is the widower of Queen Neri, father of Mirran, Nym, and Serissa, and brother of Uthor [ch 069 / 069.07; ch 082 / 082.04]. Following his rescue from the Kraken Society and the defeat of the assembled rebellious giant lords, he restored the traditional Ordning and declared the giant civil war over [ch 082 / 082.03; ch 091 / 091.01].
 
 ## Personality and Motivations
-Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, "I am King, and I make the decisions!" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, "The affairs of the heart are paramount, but the realms are in danger," when dismissing Thistle’s personal quests [ch 082 / 082.04].
-
-He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a "rage-filled quest" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid "losing face," relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04]. He believes his actions are guided by the All-Father and that the party’s involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04].
+- **Royal authority.** Hekaton insists on speaking first and defending his authority to make decisions. After the Ordning shattered, he bullied weaker giants into submission to preserve his court [ch 069 / 069.07; ch 085 / 085.01; ch 085 / 085.02].
+- **Peace and hierarchy.** He favors peaceful coexistence with other peoples while maintaining the traditional hierarchy among giants. His eventual peace declaration preserves both principles [ch 090 / 090.03; ch 091 / 091.01].
+- **Grief and guilt.** Queen Neri’s murder drove him to seek vengeance. He later felt guilty about the resulting chaos and struggled to acknowledge his mistakes during his confrontation with Serissa [ch 069 / 069.07; ch 085 / 085.03; ch 085 / 085.04].
+- **Pride and judgment.** He can question suspected disloyalty carefully even when angry. When his pride prevented him from resolving a strategic disagreement with Serissa, he asked Unla Key to divine the better course [ch 082 / 082.04; ch 085 / 085.04].
+- **Protectiveness.** Iymrith’s attacks on Serissa persuaded him to suspend his assault for one round. He later acknowledged Vardis for healing her [ch 089 / 089.01; ch 089 / 089.02; ch 089 / 089.04].
+- **Divine purpose.** According to the SEER, Hekaton regarded the party’s involvement as a sign from the All-Father and insisted that they personally resolve his problems [ch 083 / 083.04].
 
 ## History with the Party
 - Kraddock mentions that King Hekaton has advocated for a "newer, inclusive way of talking about all people" [ch 005 / 005.07].
@@ -67,21 +74,39 @@ He is deeply affected by the shattering of the Ordning and the death of his wife
 *   Hekaton listens to Thistle’s proposal to attack Iymrith’s lair while his enemies are gathered, though the conversation is punctuated by further arguments with Serissa [ch 085 / 085.03].
 *   To avoid losing face, Hekaton asks Unla Key to divine the better strategic option between striking at the lair or killing enemies one by one [ch 085 / 085.04].
 *   After Unla Key advises attacking Iymrith’s lair with all available troops, Hekaton agrees to the plan [ch 085 / 085.04; ch 085 / entry].
+- Hekaton arrives at the amphitheater as leader of the storm giants, drawing the attention of the other giant factions [ch 087 / entry].
+- He leads the assault against Iymrith, vaporizing two gargoyles with lightning, disabling their trebuchet, and subsequently hitting the dragon with a boulder [ch 088 / 088.03; ch 088 / 088.04].
+- When Iymrith severely wounds Serissa and threatens to kill her, Hekaton orders his giants to pause for one round. He remains on the battlefield while the Silverymoon mages defeat Iymrith [ch 089 / 089.01; ch 089 / 089.02].
+- Hekaton leads the Storm Giants against the Fire Giants and Frost Giants. Orsik initially regards his earlier withdrawal as a betrayal but concedes that a hero could forgive it [ch 089 / 089.03; ch 089 / entry].
+- Hekaton acknowledges Vardis for healing Serissa. After another Storm Giant kills Duke Zalto, Hekaton demands the surviving Fire Giants surrender. One complies immediately [ch 089 / 089.04; ch 089 / 089.05].
+- Having exhausted his boulders and failed to recharge his lightning, Hekaton advances toward the Frost Giant Jarl and exchanges insults with him [ch 089 / 089.05].
+- After their leaders fall, Hekaton persuades the remaining fire and frost giants to stop fighting. Countess Sansuri and the cloud giants exploit his weakened condition to challenge his rule [ch 090 / 090.03].
+- Cloud giant boulders severely wound Hekaton. Vardis restores 19 hit points, and two party-supplied healing potions restore another 20 and 18 [ch 090 / entry; ch 090 / 090.04; ch 090 / 090.05].
+- Hekaton approves Orsik’s plan and arranges for a nearby storm giant to throw him toward Sansuri. Orsik destroys her Wall of Force, and Vardis’s djinn eventually kills her [ch 090 / 090.04; ch 090 / 090.05].
+- Hekaton and Serissa survive the battle. Unla Key alone hears the red dragon claim an arrangement with “your king” concerning the artifact and treasure. The alleged agreement with Hekaton remains unverified [ch 090 / entry; ch 090 / 090.07].
+- Hekaton declares the giant civil war over, restores the traditional Ordning, and announces peace between giants and the humanoid peoples of Faerûn [ch 091 / 091.01].
+- He thanks the party for their alliance, welcomes future visits through their existing magical conch, offers assistance, and gifts them Iymrith’s hoard. The party recognizes that accepting the gift leaves them indebted to him [ch 091 / 091.01].
+- Hekaton departs Iymrith’s lair with his daughters, anticipating a difficult discussion with Mirran about her betrayal [ch 091 / 091.02].
+- Months later, Unla Key learns that Hekaton’s interference in the dragon confrontation disrupted an arrangement between Knazreponnium Ketternoppapux and the red dragon to procure the artifact [ch 091 / 091.08].
 
 ## Last Observed State
-Status established: Hekaton is alive and active in the Maelstrom [ch 082 / entry].
+**Alive and reigning.** Hekaton survived the battle at Iymrith’s lair and departed the desert with his daughters [ch 090 / 090.07; ch 091 / 091.02].
 
-*   **Release and Reintegration:** After being held prisoner on the ship *Morkoth*, Hekaton was freed from his chains by the party in Chapter 82 [ch 082 / 082.02; ch 082 / moment]. Upon waking in the Maelstrom's grotto, he was disoriented ("Where am I? Who are you?") but quickly demanded to go to the throne room [ch 082 / 082.03].
-*   **Court Reformation:** In the throne room, he dismissed the old Imperator, Uthor, named Serissa as the new Imperator, and confined his rebellious daughters Nym and Mirran to their chambers without immediate judgment ("I will decide your fates later") [ch 082 / 082.04].
-*   **Strategic Engagement:** In Chapter 83, he teleported the party to Ironslag after failing to send them back to their cloud castle due to a *forbiddance* ward [ch 083 / 083.01; ch 083 / 083.02]. In Chapter 85, upon the party's return to the Maelstrom, he asserted his dominance over the conversation, welcomed them, and endured an emotional outburst from Serissa [ch 085 / 085.01; ch 085 / 085.02].
-*   **Current Plan:** Confronted with the choice between a piecemeal assassination plot or a direct assault, he asked the diviner Unla Key to determine the better plan [ch 085 / 085.04]. After Unla Key advised a full-force attack, Hekaton agreed to strike at Iymrith’s lair, with the party setting a meeting time for five days later [ch 085 / 085.04].
+- **Kingdom.** He restored the traditional Ordning and declared the civil war over. The hill giants and stone giants were absent from the final battle, and the party had not defeated every giant enemy [ch 091 / 091.01].
+- **Diplomacy.** He pledged peace with the humanoid peoples of Faerûn. Matters involving the Seer, the Lords’ Alliance, and the free peoples of the North remain unresolved. He intends to speak with the Seer eventually [ch 091 / 091.01].
+- **Family.** He departed with Mirran expecting a reckoning over her betrayal. The outcome of that discussion is not established [ch 091 / 091.02].
+- **Party access.** He welcomed future visits through the party’s existing conch and offered his assistance [ch 091 / 091.01].
 
 ## Relationships
-*   **Serissa (Daughter/Imperator):** Hekaton named Serissa Imperator to replace Uthor [ch 082 / 082.04]. Their relationship is strained; Serissa accuses him of abandoning his post and declaring her sisters unfit to rule, which fueled their rebellion [ch 085 / 085.02]. Hekaton responds defensively, asserting his royal prerogative [ch 085 / 085.02].
-*   **Nym and Mirran (Daughters):** Hekaton judged these two eldest daughters unfit to rule years before his disappearance [ch 069 / 069.07]. Upon his return, he confined them for betraying him and Serissa and allying with a dragon, leaving their final judgment pending [ch 082 / 082.04].
-*   **Uthor (Brother/Former Imperator):** Hekaton publicly dismissed his brother Uthor, accusing him of insufficient effort in the search for him [ch 082 / 082.04].
-*   **Iymrith (The Doom of the Desert):** Hekaton identifies Iymrith as the primary threat to the realms and the architect of the conspiracy against him [ch 082 / 082.04; ch 085 / 085.04]. He views the dragon as a personal and political enemy that must be defeated to restore the Ordning [ch 082 / 082.05].
-*   **The Party (3HPP):** Hekaton views the party as "heroic" and essential to his political and military goals [ch 083 / 083.04]. He offered an alliance contingent on them dealing with the five giant lords, but the party declined his partnership, choosing to act independently [ch 082 / 082.05]. Despite this, he insists on their specific involvement to satisfy the Lords' Alliance and the All-Father's perceived will [ch 083 / 083.04].
+- **Queen Neri — wife.** Neri encouraged Hekaton to respect small folk. Her murder prompted his threats of vengeance against the Coastal territories and his subsequent investigation [ch 069 / 069.07].
+- **Serissa — daughter, heir apparent, and Imperator.** Hekaton selected her over her elder sisters and later appointed her Imperator. She condemned his abandonment of his responsibilities and challenged his reluctance to confront his enemies. They subsequently fought together, and her safety proved a powerful influence on his decisions [ch 069 / 069.07; ch 082 / 082.04; ch 085 / 085.02; ch 089 / 089.01].
+- **Mirran and Nym — elder daughters.** Hekaton judged them unfit to rule and later confined them for betraying him and Serissa and allying with a dragon. Mirran accompanied him home for a further reckoning. Nym’s final judgment is not established [ch 069 / 069.07; ch 082 / 082.04; ch 091 / 091.02].
+- **Uthor — brother and former Imperator.** Hekaton dismissed Uthor after the party exposed his lack of support for the search and transferred his office to Serissa [ch 082 / 082.04].
+- **Iymrith — enemy.** Hekaton sought to defeat the Doom of the Desert and led the storm giant assault against her. She exploited his concern for Serissa before the Silverymoon mages defeated her [ch 082 / 082.05; ch 088 / entry; ch 089 / 089.01; ch 089 / 089.02].
+- **Countess Sansuri — rival claimant.** Sansuri sought to overthrow the wounded king and replace his policy of coexistence with giant domination across the North. Vardis’s djinn killed her [ch 090 / 090.03; ch 090 / 090.05].
+- **The 3HPP — rescuers and allies.** Hekaton trusted the party despite their initial refusal to address his rebellious lords. Their alliance survived disagreements over his conduct in battle. He rewarded them with Iymrith’s hoard and offered future assistance [ch 083 / 083.04; ch 089 / 089.03; ch 091 / 091.01].
+- **The Seer and the Lords’ Alliance.** The SEER reported that Hekaton would consider a permanent alliance if the party resolved his problems. Following his victory, he acknowledged outstanding negotiations but showed little eagerness to meet with the Seer [ch 083 / 083.04; ch 091 / 091.01].
+- **The red dragon and Knazreponnium Ketternoppapux.** The red dragon alleged an agreement with “your king.” Later evidence establishes that Knazreponnium Ketternoppapux arranged for the dragon to obtain the artifact and intended to prevent Hekaton’s interference. Hekaton’s personal agreement to those terms remains unverified [ch 090 / 090.07; ch 091 / 091.08].
 
 ## Notable Quotes
 > "The ordning has been broken, the storm giants no longer have the power to keep the smaller giants in check, and King Hekaton is missing." — Harshnag [ch 037 / 037.04]
@@ -150,15 +175,50 @@ Status established: Hekaton is alive and active in the Maelstrom [ch 082 / entry
 
 > "I am asking you to divine what the better plan is. To strike at Iymrith’s lair when all of my enemies are present, or my plan to hire agents of chaos and kill them one by one?" — Hekaton [ch 085 / 085.04]
 
+> “Your daughter will die.”
+
+— Iymrith [ch 089 / 089.01]
+
+> “And is this really how you want it to end when we could together fight your enemies?”
+
+— Iymrith [ch 089 / 089.01]
+
+> “It doesn't have to end this way.”
+
+— Iymrith [ch 089 / moment]
+
+> “I guess a hero would forgive such things.”
+
+— Orsik [ch 089 / 089.03]
+
+> “If only I had a rock.”
+
+— Hekaton [ch 089 / moment]
+
+> “There's literally rocks everywhere.”
+
+— Orsik [ch 089 / moment]
+
 ## Arc-Score Candidates
-- "The chapter speaks of his 'capture' and his 'kidnappers'; the party seeks to restore him to his throne." [ch 076 / entry]
-- "The goal is 'to uncover information about Hekaton's capture.'" [ch 076 / 076.04]
-*   "The Storm Giant King, freed from his chains." [ch 082 / entry]
-*   "He is careful even when angry: he questions the Imperator, makes Serissa the Imperator, dismisses his brother Uthor, confines Nym and Mirran, and offers the 3HPP an alliance against Iymrith once the five giant lords kneel." [ch 082 / entry]
-*   "Hekaton rushes after Unla Key into the teleportation chamber behind the throne room" [ch 083 / 083.01]
-*   "King Hekaton teleports them just outside the great doors of Ironslag." [ch 083 / 083.02]
-*   "Per the SEER, he insisted the party handle his problems and sees it as a sign from the All-father." [ch 083 / entry]
-*   "He insists on speaking first, scolds and welcomes the party, fights bitterly with his daughter, and — unable to find a way out without losing face — asks Unla Key to divine the better plan. He agrees to attack Iymrith's lair." [ch 085 / entry]
+- "King Hekaton of the Storm Giants has disappeared" [ch 038 / 038.01]
+- "We've been keeping Hekaton prisoner on the Morkoth." [ch 079 / 079.06]
+- "Vardis's spiritual weapon slashes through two chains and his magical mace destroys the last, freeing Hekaton." [ch 082 / moment]
+- "He is careful even when angry: he questions the Imperator, makes Serissa the Imperator, dismisses his brother Uthor, confines Nym and Mirran, and offers the 3HPP an alliance against Iymrith once the five giant lords kneel." [ch 082 / entry]
+- "King Hekaton teleports them just outside the great doors of Ironslag." [ch 083 / 083.02]
+- "Per the SEER, he insisted the party handle his problems and sees it as a sign from the All-father." [ch 083 / entry]
+- "He agrees to attack Iymrith's lair." [ch 085 / entry]
+- "Hekaton destroys two gargoyles with a lightning blast, disabling their trebuchet, then advances another 40 feet." [ch 088 / 088.03]
+- "Hekaton agrees to stand down for one round." [ch 089 / 089.02]
+- "Hekaton hails Vardis for healing his daughter." [ch 089 / 089.04]
+- "After Duke Zalto’s death, Hekaton demands that the surviving Fire Giants surrender." [ch 089 / 089.04]
+- "The fire and frost giants sit down and stop fighting; they are removed from the active combat order." [ch 090 / 090.03]
+- "He approves Orsik's plan and helps arrange the dwarf's launch toward Sansuri." [ch 090 / entry]
+- "Hekaton and Serissa survived, Sansuri was dead, and the red dragon remained at large." [ch 090 / 090.07]
+- "Hekaton reaffirms the traditional hierarchy of the Ordning to the remaining fire, cloud, and frost giants." [ch 091 / 091.01]
+- "The Storm Giant King announces a new era of peace between giants and the humanoid races of Faerûn." [ch 091 / 091.01]
+- "The King welcomes future visits using the party’s existing magical conch and offers help if they need him." [ch 091 / 091.01]
+- "Hekaton gifts the party the vast dragon hoard found beneath the lair as a reward for their alliance." [ch 091 / 091.01]
+- "His interference in the dragon confrontation disrupted the arrangement associated with KP’s artifact procurement." [ch 091 / entry]
 
 ## Secrets
 _(none authored)_

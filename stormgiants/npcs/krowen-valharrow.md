@@ -1,36 +1,33 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Krowen Valharrow | range: ch001-086 | draft run: 20261111T145533Z | draft sha256: 651de5bd040ff3227fc346ffb1bff12c979dedaf6bd5fb86f5c89e3760929933 | authored sha256: none | verify: pass | published sha256: dc8f4be679743ba74313f154f2b64019cefca0cce514866c777f5f391a54aba6 -->
+<!-- summary_native npc gm | npc: Krowen Valharrow | draft sha256: 337953d69befc68011bdeab277674e19b0b4cdcc8bcef3b7c0f3f1074d06805d | authored sha256: none | composed sha256: b9326f8f3d91a9384543640d07390eeddf4f67284481d754de7439df80260595 -->
 ---
 subject: Krowen Valharrow
 type: npc
 global: true
 exclusion: null
-aliases_used: [Krowen Valharrow]
+aliases_used: []
 first_seen: 29
-last_seen: 64
-chapters: [29, 30, 33, 37, 38, 40, 41, 47, 48, 64]
-n_entries: 6
-n_scenes: 12
+last_seen: 91
+chapters: [29, 30, 33, 37, 38, 40, 41, 47, 48, 64, 91]
+n_entries: 7
+n_scenes: 13
 n_moments: 1
-range: 1-86
-source_kind: summary_native_npc_link
+range: ch001-091
+source_kind: delta
 ---
 
 ## Identity
-- Krowen Valharrow is a Turami man and a Harper [ch 029 / entry]. He named himself to the party at Moongleam Tower, after Vardis recognised him as a Harper [ch 029 / 029.10].
-- He is an old-timer Harper who believes in the old ways [ch 030 / entry; ch 030 / 030.01]. Harshnag called him "the Harper Agent Krowen Valharrow" [ch 038 / 038.01] and "the mage" [ch 041 / 041.03].
-- He has a tower with an inner sanctum [ch 030 / 030.01], an apprentice, Nespril Menk [ch 033 / 033.10], and an agent in Yartar [ch 030 / 030.01].
-- Gauche the Young said Krowen follows the school of Ezra [ch 033 / 033.08].
-- He acted on screen only in chapters 029–030. Every later appearance is a mention, a report, or a message carried by someone else.
+- Krowen Valharrow is a Turami man, Harper archmage and 18th-level mage who serves as the party’s Harper contact. [ch 029 / entry; ch 091 / entry; ch 091 / 091.06]
+- He received the party in Moongleam Tower in Everlund, where his apprentice Nespril Menk also works. He has an agent in Yartar. [ch 029 / 029.10; ch 030 / 030.01; ch 033 / 033.10]
+- He is a veteran Harper who believes in the old ways but adopted Ezra’s practice of hiring adventurers for Harper missions. [ch 030 / 030.01; ch 033 / 033.08]
 
 ## Personality and Motivations
-- **Strategic concern about the giants.** He holds that the factions are busy watching one another while "no one is paying attention to the giants" [ch 029 / moment]. He wants the cause of the fall of the Ordning uncovered, and saw the party as a possible tool for that [ch 030 / 030.01].
-- **Reluctant pragmatist.** He believes in the old ways, but accepted hired adventurers because the times are desperate and Darathra herself had sent the group [ch 030 / 030.01]. Privately he worried that he was "coming off desperate" [ch 030 / 030.01]. His own apprentice says he backs "the Ezra model" [ch 033 / 033.10], and so does Gauche [ch 033 / 033.08].
-- **Covert and manipulative.** He used a teleport ruse to keep the party from being seen at his door [ch 029 / 029.10]. He then tried to send them out by the front door to "burn Orsik," whom reports placed close to the Zhentarim. When the elf caught the contradiction, he feigned forgetfulness: "I can’t believe I forgot that!" [ch 030 / 030.01].
-- **Big-picture over detail.** Nespril says Krowen, "doing the big picture stuff, never pays attention to the details." He did not tell the party about the sewer exit [ch 033 / 033.10].
-- **Generous terms at first.** He asked no payment ("Nothing!") [ch 030 / 030.01]. He gave the party the map of circles and Darathra's coffer of scrolls [ch 029 / 029.10].
-- **Protective toward the party.** He talked Vardis out of fighting a cloud giant [ch 030 / 030.01].
-- **Impatient once the party drifted.** Through a messenger he demanded that they "stop this random questing and go save the North." He did not renew their contract [ch 048 / entry; ch 048 / 048.07].
-- **Judgment of the party.** Darathra remembers him saying "They betrayed the circles" [ch 064 / 064.05].
+- **Concern for the North.** Krowen believed that factional surveillance distracted everyone from the giants. He wanted the party to uncover the cause of the Ordning’s fall and find a remedy. [ch 029 / moment; ch 030 / 030.01]
+- **Pragmatism.** Despite his traditional beliefs, desperate circumstances and Darathra’s endorsement persuaded him to recruit the party. He privately worried that his desperation was showing. [ch 030 / 030.01]
+- **Deception.** He explained the need to conceal the party’s arrival, then tried to expose Orsik because of reports connecting him to the Zhentarim. When the elf challenged his instructions, Krowen feigned forgetfulness. [ch 029 / 029.10; ch 030 / 030.01]
+- **Attention to strategy.** Nespril Menk complained that Krowen overlooked details, citing his failure to tell the party about the secret sewer exit. [ch 033 / 033.10]
+- **Protectiveness.** He deliberately discouraged Vardis from attempting to fight a cloud giant. [ch 030 / 030.01]
+- **Impatience with delays.** He sent a messenger demanding that the party resume its work against the giants, offering treasure maps as an incentive. [ch 048 / entry; ch 048 / 048.07]
+- **Judgment of the party.** He condemned their betrayal of the circles but ultimately regarded their restoration of the Ordning’s balance as vindication of his decision to back them. [ch 064 / 064.05; ch 091 / entry; ch 091 / 091.06]
 
 ## History with the Party
 - Krowen Valharrow is described as a Turami man and a Harper. [ch 029 / entry]
@@ -57,45 +54,24 @@ source_kind: summary_native_npc_link
 - The messenger said the party's contract would not be renewed. Orsik declared, "We’re done," and the party agreed. The elf left with the maps. [ch 048 / 048.07]
 - Orsik joked about approaching the Harpers in his father persona, then laughed that Krowen Valharrow would not go for it. Krowen was mentioned only. [ch 064 / 064.02]
 - Darathra Shendrel had vouched for the party to Krowen, and it blew up in her face. She remembers Krowen saying, "They betrayed the circles." Krowen was remembered only, not present. [ch 064 / 064.05; ch 064 / entry]
+- Krowen expressed delight at the party’s success in restoring the balance of the Ordning and claimed credit for backing the four adventurers. [ch 091 / 091.06]
+- The Harpers overlooked the party’s past betrayals through the political fiction that the headband-wearing traitor was dead. They assigned an agent near Parnast to check periodically on Orsik and Vardis. [ch 091 / 091.06]
 
 ## Last Observed State
-- **Last seen in person:** chapter 030. He teleported the party to his agent in Yartar [ch 030 / 030.01].
-- **Last action, through an intermediary:** chapter 048. His elf Harper messenger gave the party an ultimatum: move that day or lose access to the magical pathways. The messenger offered treasure maps on Krowen's behalf and said the contract would not be renewed. The party declared "We’re done," and the elf left with the maps [ch 048 / 048.07].
-- **Latest mention:** chapter 064.
-  - Orsik joked that Krowen would not go for his "father" ruse [ch 064 / 064.02].
-  - Darathra Shendrel recalled that her vouching for the party to Krowen had blown up in her face, and remembered his words "They betrayed the circles" [ch 064 / 064.05].
-  - He was remembered only, not present [ch 064 / entry].
-- **Standing with the party:** the relationship is ended. The contract lapsed and the party quit [ch 048 / 048.07].
-- **Location and condition:** status not established in the summaries.
+- **Assessment of the mission.** Krowen considers the mission a smashing success and his decision to support the four adventurers vindicated. [ch 091 / entry]
+- **Standing with the party.** The party quit its Harper contract, but Krowen subsequently claimed credit for its success. The Harpers overlooked the betrayals while retaining periodic surveillance of Orsik and Vardis near Parnast. [ch 048 / 048.07; ch 091 / 091.06]
+- **Location and condition.** Status not established in the summaries.
 
 ## Relationships
-- **The party (3HPP):**
-  - He recruited them as Harper contractors, and the dwarf accepted [ch 030 / 030.01].
-  - He gave them the teleportation circles on a quid pro quo, as Harshnag described it [ch 038 / 038.01].
-  - He tried to expose Orsik, through the front-door ruse he called a plan to "burn Orsik" [ch 030 / 030.01].
-  - The partnership ended in chapter 048 [ch 048 / 048.07].
-  - He later judged that the party "betrayed the circles" [ch 064 / 064.05].
-- **Darathra Shendrel:**
-  - She sent the group to him and supplied the gift coffer [ch 029 / 029.10; ch 030 / 030.01].
-  - She vouched for the party to him, and that cost her when the arrangement failed [ch 064 / 064.05].
-- **Dral (Dral Thelev):**
-  - Dral teleported the party to Krowen as part of the ruse [ch 029 / 029.10].
-  - He later told the party he was sure Krowen "chose you for a reason" [ch 047 / 047.04].
-- **Nespril Menk:**
-  - Nespril is his apprentice in Moongleam Tower [ch 033 / 033.10].
-  - He openly disagrees with Krowen's support for the Ezra model [ch 033 / 033.10].
-- **Gauche the Young:**
-  - A Harper who identified the party as Krowen's hired agents [ch 033 / 033.08].
-  - He dislikes the mercenary policy that Krowen follows [ch 033 / 033.08].
-- **Ezra:**
-  - Ezra's program of hiring adventurers is the model Krowen follows [ch 033 / 033.08].
-  - Krowen privately wondered how Ezra "pulled this off" [ch 030 / 030.01].
-  - His messenger blamed the contractor idea on Ezra [ch 048 / 048.07].
-- **Harshnag:**
-  - Krowen told Harshnag that the party had taken on the giant quest [ch 037 / 037.04].
-  - Krowen insisted to Harshnag that they were his agents [ch 038 / 038.01].
-  - Harshnag planned to bring their bodies to Krowen if they died [ch 041 / 041.03].
-- **Unnamed elf Harper messenger:** carried his ultimatum and his offer of treasure maps [ch 048 / 048.07].
+- **The party (3HPP).** Krowen recruited them as contractors and granted access to the teleportation circles in exchange for investigating the Ordning. Their contractual relationship ended when they rejected his messenger’s ultimatum. He subsequently celebrated their success. [ch 030 / 030.01; ch 038 / 038.01; ch 048 / 048.07; ch 091 / 091.06]
+- **Orsik and Vardis.** Krowen initially tried to expose Orsik over suspected Zhentarim ties. Following the party’s victory, the Harpers assigned an agent to monitor both adventurers near Parnast. [ch 030 / 030.01; ch 091 / 091.06]
+- **Darathra Shendrel.** She recommended the party to Krowen and supplied their coffer of spell scrolls. She later recalled his accusation that they had betrayed the circles and reported that several agents had been killed. [ch 029 / 029.10; ch 030 / 030.01; ch 064 / 064.05]
+- **Dral Thelev.** Dral concealed the party’s arrival at Krowen’s tower by teleporting them there. He later expressed confidence that Krowen had chosen them for a reason. [ch 029 / 029.10; ch 047 / 047.04]
+- **Nespril Menk.** Krowen’s apprentice openly opposed his support for hiring contractors and criticised his attention to detail. [ch 033 / 033.10]
+- **Gauche the Young.** Gauche identified the party as Krowen’s hired agents and objected to the mercenary policy Krowen followed. [ch 033 / 033.08]
+- **Ezra.** Krowen adopted Ezra’s approach to hiring adventurers and privately wondered how Ezra had managed to recruit the First Faction. [ch 030 / 030.01; ch 033 / 033.08]
+- **Harshnag.** Krowen told Harshnag that the party had accepted the giant quest as his agents. Harshnag invoked their agreement when pressing them to consult the oracle and expected Krowen to find replacement heroes if they died. [ch 037 / 037.04; ch 038 / 038.01; ch 041 / 041.03]
+- **Elf Harper messenger.** He carried Krowen’s demand and offer of treasure maps, warned the party about losing access to magical pathways and announced that their contract would not be renewed. [ch 048 / 048.07]
 
 ## Notable Quotes
 > "Each faction is busy monitoring every other faction, and no one is paying attention to the giants." — Krowen Valharrow [ch 029 / moment]
@@ -123,12 +99,17 @@ source_kind: summary_native_npc_link
 > "They betrayed the circles." — Krowen Valharrow [ch 064 / 064.05]
 
 ## Arc-Score Candidates
-- "So, are you in?" Krowen recruits the party, and the dwarf accepts. [ch 030 / 030.01]
-- "he saw through my ruse to burn Orsik": the elf exposes Krowen's front-door ruse. [ch 030 / 030.01]
-- "Nothing!" Krowen asks no payment for the circles and the mission. [ch 030 / 030.01]
-- "If you don’t start moving today, you will lose access." Krowen's messenger delivers an ultimatum. [ch 048 / 048.07]
-- "We’re done." The party rejects Krowen's contract and his treasure maps. [ch 048 / 048.07]
-- "They betrayed the circles." Krowen's verdict on the party, as remembered by Darathra Shendrel. [ch 064 / 064.05]
+- "Well if you are willing to find out and fix it or tell me how, I can help you quite a bit." [ch 029 / 029.10]
+- "These circles will provide instantaneous travel through the North." [ch 029 / 029.10]
+- "So, are you in?" [ch 030 / 030.01]
+- "he saw through my ruse to burn Orsik" [ch 030 / 030.01]
+- "Nothing!" [ch 030 / 030.01]
+- "If you don’t start moving today, you will lose access." [ch 048 / 048.07]
+- "We’re done." [ch 048 / 048.07]
+- "They betrayed the circles." [ch 064 / 064.05]
+- "Harper archmage Krowen Valharrow expresses delight at the party’s success in restoring the balance of the Ordning." [ch 091 / 091.06]
+- "The Harpers decide to overlook past betrayals through the convenient political fiction that the headband-wearing traitor was dead." [ch 091 / 091.06]
+- "A Harper agent stationed near Parnast must periodically check that Orsik and Vardis are not undertaking anything disastrous." [ch 091 / 091.06]
 
 ## Secrets
 _(none authored)_
