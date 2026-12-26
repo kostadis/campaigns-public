@@ -4,7 +4,7 @@
 
 The fight in the Crypt of Eleven resumed with Muskin Silvu losing troops and singling out Calmer as a false prophet. Muskin killed Calmer, and Maeris Dorn healed him. When Muskin stunned the party in the crowded hallway, Zinnia and the Air bugbear dragged their companions into the main chamber. The retreat drew out the mummy priest, whom Calmer destroyed. Muskin advanced and killed Calmer again. Despite her wounds, Maeris healed Calmer a second time before she fled. When Muskin tried to escape under cover of grave dust, Zephyr killed him. Sequoia beheaded him afterward.
 
-Clearing the lower temple brought the party to level 10 and put them in a position to claim Air Temple territory for Earth. Every Air Temple troop in the crypt assault died, yet its priest Kelno was already collecting the weapons of the dead. The party entrusted the claim and the question of weapons tribute to Dren. Supreme Commander Hedrack expects the party the next morning, with Barkinar’s demand for an Earth Temple sacrifice still outstanding.
+Clearing the lower temple brought the party to level 10. Every Air Temple troop in the crypt assault died, yet its priest Kelno was already collecting the weapons of the dead. The party tasked Dren with clearing the bodies and negotiating the question of weapons tribute. Supreme Commander Hedrack expects the party the next morning, with Barkinar’s demand for an Earth Temple sacrifice still outstanding.
 
 ## Scenes
 
@@ -12,7 +12,7 @@ Clearing the lower temple brought the party to level 10 and put them in a positi
 
 #### Calmer survives Muskin, and the lower temple falls
 
-Vurakhal, Zephyr’s Fire Temple salamander, fought on the party’s side with his magical flaming spear. The Air vanguard’s bugbear was also in the crypt. As his troops fell, Muskin turned his fury on Calmer. He denounced the cleric as a false prophet and killed him. Maeris Dorn came to Calmer’s aid and healed him. Muskin also killed Prisoner D during the battle to restore his own hit points.
+Vurakhal, Zephyr’s Fire Temple salamander, fought on the party’s side with his magical flaming spear. The Air vanguard’s bugbear was also in the crypt. As his troops fell, Muskin turned his fury on Calmer. He denounced the cleric as a false prophet and killed him. Maeris Dorn came to Calmer’s aid and healed him. Muskin also killed Prisoner D during the battle to restore his own hit points, and the fourth of the chained prisoners died during the combat as well.
 
 The narrow hallway kept the party within reach of Muskin’s Dreadful Glare. Muskin spoke the Earth Temple’s burial rite backwards. His Rite of the Unquiet Earth stunned everyone packed into the hall. [Muskin’s stat block](../../notes/statblocks/141-earth-crypt-necromancer.md#actions) Sequoia called for a withdrawal to the main chamber. From there the party could use cover and ranged attacks, and an enemy following them would have to come out of the hallway. Zinnia dragged Calmer into the chamber. The bugbear dragged both Sequoia and Zephyr out while they were stunned. The bugbear died in the fighting.
 
@@ -56,13 +56,13 @@ All four party members advanced from level 9 to level 10 after clearing the lowe
 >
 > GM: You find a Short Sword +2. Now you can fight with two magical weapons.
 
-### Earth claims Air Temple territory
+### Aftermath in the crypt
 
 #### Kelno collects the arms, and Hedrack sends for the party
 
 Dren Halveth catalogued the dead. Every Air Temple troop in the crypt assault died, while the Fire Temple escaped comparable losses. Kelno, the Air priest, began gathering weapons and equipment from the fallen, saying he needed to perform the proper rites. On an Investigation check of 21, Sequoia could tell that acquiring the arms mattered more to Kelno than the rites did. Sequoia suspected Kelno meant to raise an army against the party. What Kelno intended to do with those weapons remained open.
 
-The party formally claimed the Air Temple’s territory for Earth and put Dren in charge of clearing the bodies and consolidating control. They also instructed him to negotiate with Kelno for the tribute of weapons owed to the Earth Temple.
+The party put Dren in charge of clearing the bodies and instructed him to negotiate with Kelno for the tribute of weapons owed to the Earth Temple.
 
 A black-cloaked messenger arrived from Supreme Commander Hedrack. Hedrack had expected the party that evening. In light of the fighting, he would receive them the following morning. The messenger also conveyed Barkinar’s demand for a sacrificial killing in the manner of the Earth Temple after the audience. Calmer reportedly had an idea for avoiding the sacrifice, but it would come at a cost.
 
@@ -102,7 +102,7 @@ pursued the party out of the hallway. Calmer destroyed it after its Spiritual We
 
 ### Dren Halveth
 
-counted the dead and took responsibility for the territory Earth claimed.
+counted the dead and was tasked with clearing the bodies and negotiating weapons tribute with Kelno.
 
 ### Kelno
 

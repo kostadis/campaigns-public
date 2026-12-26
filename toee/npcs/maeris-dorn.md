@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Maeris Dorn | range: ch000-044 | draft run: 20261123T030442Z | draft sha256: 091b5856e65a59236df4e7535177eb739ec748802852c809e8c8df4267cf67ae | authored sha256: none | verify: pass | published sha256: 95c6cb9697d1c498a24949781ccbc55077ee24b6d78c6f75f6bf4826c5566e11 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Maeris Dorn | range: ch000-046 | draft run: 20261220T230544Z | draft sha256: e3d38da8c0cc793a364c4e971dfec2af9c90d5246ee1fc32b810dafcdc68c291 | authored sha256: none | verify: pass | published sha256: 9a6dec38ed8f15fff28072f77baf6f705be498d57e77fe42eeeabcf791a5c2f6 -->
 ---
 subject: Maeris Dorn
 type: npc
@@ -6,23 +6,24 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 33
-last_seen: 44
-chapters: [33, 36, 43, 44]
-n_entries: 3
-n_scenes: 4
-n_moments: 1
-range: ch000-044
+last_seen: 46
+chapters: [33, 36, 43, 44, 46]
+n_entries: 4
+n_scenes: 5
+n_moments: 2
+range: ch000-046
 source_kind: delta
 ---
 
 ## Identity
 
-Maeris Dorn is a fire cleric whom the party appointed head of the Fire Temple under its authority. At her appointment, she confirmed she was the last surviving fire cleric. [ch 033 / entry; ch 033 / 033.05]
+Maeris Dorn is the new High Priestess of the Fire Temple under the party’s authority. At her appointment, she confirmed she was the last surviving fire cleric. [ch 033 / entry; ch 033 / 033.05; ch 046 / entry]
 
 ## Personality and Motivations
 
 - She was furious over the destruction of her temple and accepted the party’s terms while restrained. She said she never really liked Alrrem. [ch 033 / 033.05; ch 033 / moment]
-- Before the assault, she described healing and supporting others as her intended role and chose to remain behind the fighting. [ch 043 / entry; ch 043 / 043.02]
+- She described healing and supporting others as her intended role and chose to remain behind the fighting. [ch 043 / entry; ch 043 / 043.02]
+- She expressed satisfaction at Calmer’s survival with a sharp smile and a pointed reminder that she had rescued him twice. [ch 046 / entry; ch 046 / 046.03]
 
 ## History with the Party
 - The party discovered Maeris looting a lavishly decorated chamber in the Fire Temple while attempting to flee with valuables after the temple's takeover [ch 033 / entry; ch 033 / 033.05].
@@ -35,16 +36,17 @@ Maeris Dorn is a fire cleric whom the party appointed head of the Fire Temple un
 - She explained that she would remain behind the fighting to heal and provide support, then cast Bless and Aid before the assault [ch 043 / 043.02].
 - She blessed Vurakhal as well as the party, excluded the air goblins from her blessing, and brought fire arrows suited to the enemy’s newly discovered weakness [ch 043 / entry].
 - After Calmer fell unconscious in the Earth Temple Crypt, Sequoia called for Maeris Dorn to help him. The DM said she would arrive next round. Play paused with Calmer still awaiting her help. [ch 044 / entry; ch 044 / 044.01]
+- Maeris Dorn pulled Calmer back from death twice during the crypt battle and returned to the Fire Temple badly wounded. [ch 046 / entry]
+- The following morning, she greeted Calmer wearing her predecessor’s robes, already altered to fit her, and teased him about surviving the battle and warned him to avoid a repeat in front of the new recruits. [ch 046 / entry; ch 046 / 046.03]
 
 ## Last Observed State
 
-Maeris Dorn cast Bless and Aid before the assault and stayed at the rear to provide healing and support. Sequoia called for her during the fight, and the DM said she would arrive next round. She had yet to arrive when play paused. [ch 043 / 043.02; ch 044 / entry; ch 044 / 044.01]
-
-Status not established in the summaries.
+Maeris Dorn returned to the Fire Temple badly wounded after the crypt battle. The following morning, she appeared wearing the former Prophet of Fire’s robe, which she had altered to fit herself, and greeted Calmer as the party headed toward its meeting with Hedrack. The extent of her recovery is not established. [ch 046 / entry; ch 046 / 046.03]
 
 ## Relationships
 
 - **The party.** Appointed her head of the Fire Temple after restraining her and securing her agreement. She later cast Bless and Aid to support the assault. [ch 033 / 033.05; ch 043 / 043.02]
+- **Calmer.** Demanded that she acknowledge the Earth Temple’s supremacy. She later pulled him back from death twice in the crypt and teased him about it the following morning. [ch 033 / 033.05; ch 046 / entry; ch 046 / moment]
 - **Alrrem.** Her former leader. She said she never really liked him. [ch 033 / 033.05; ch 033 / moment]
 - **Varek Solain.** Told Vurakhal that Maeris Dorn headed the Fire Temple. The party confirmed her appointment. [ch 036 / 036.02]
 - **Vurakhal.** Arrived with her from the Fire Temple and received her blessing. [ch 043 / entry; ch 043 / 043.02]
@@ -57,6 +59,9 @@ Status not established in the summaries.
 > "No."
 > — Maeris Dorn [ch 033 / 033.05]
 
+> "Still standing, Prophet. Good. Try not to die twice in front of the new ones."
+> — Maeris Dorn [ch 046 / moment]
+
 ## Arc-Score Candidates
 
 - “She was subdued by a group-hug grapple, with a dagger at her throat.” [ch 033 / entry]
@@ -65,6 +70,8 @@ Status not established in the summaries.
 - “Maeris explains that she will remain behind the fighting to heal and provide support. She casts Bless and Aid before the assault.” [ch 043 / 043.02]
 - “Brings fire arrows suited to the enemy’s newly discovered weakness.” [ch 043 / entry]
 - “Sequoia shouted for Maeris Dorn to help Calmer.” [ch 044 / 044.01]
+- “Badly wounded, she returned to the Fire Temple after pulling Calmer back from death twice in the previous day’s battle.” [ch 046 / entry]
+- “Maeris Dorn emerges wearing the former Prophet of Fire's robe, which she has already altered to fit her.” [ch 046 / 046.03]
 
 ## Secrets
 _(none authored)_

@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Dawnbringer | range: ch002-081 | draft run: 20261216T233027Z | draft sha256: 17811cc9697165108f2f46d5ef9fc73d0bb05ae0bcdea48a705170921089e839 | authored sha256: none | verify: pass | published sha256: 2b881327987426a4694e7876c8bb3e86d56260d3a89e4046881d7e16f16796ef -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Dawnbringer | range: ch002-082 | draft run: 20261225T025456Z | draft sha256: 6dc0b160ef7ca8564d52982871c9e2ad0d7e3312ed9e9b1dfb3c0868ff96726c | authored sha256: none | verify: pass | published sha256: 442f6596af7eb0b90767372a0959e1964a7fcf211a080a0cd613d8cc622f99c4 -->
 ---
 subject: Dawnbringer
 type: npc
@@ -6,26 +6,29 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 29
-last_seen: 81
-chapters: [29, 30, 31, 32, 34, 35, 37, 41, 42, 43, 45, 46, 47, 49, 50, 52, 53, 54, 55, 56, 57, 62, 63, 64, 65, 68, 69, 70, 72, 73, 75, 76, 77, 80, 81]
+last_seen: 82
+chapters: [29, 30, 31, 32, 34, 35, 37, 41, 42, 43, 45, 46, 47, 49, 50, 52, 53, 54, 55, 56, 57, 62, 63, 64, 65, 68, 69, 70, 72, 73, 75, 76, 77, 80, 81, 82]
 n_entries: 31
-n_scenes: 7
-n_moments: 3
-range: ch002-081
+n_scenes: 9
+n_moments: 4
+range: ch002-082
 source_kind: delta
 ---
 
 ## Identity
 
-- Dawnbringer is a sentient sunblade of late Netherese origin. She identifies as female, speaks Common in a kind feminine voice, reads and understands Common, and communicates telepathically with Thorin. [ch 029 / entry; ch 031 / entry; ch 032 / entry; ch 056 / entry; ch 072 / entry]
-- Her first wielder was Dynaphyse, a servant of Lathander. Brysis of Khaem killed Dynaphyse and imprisoned Dawnbringer. Thorin found and claimed the sword in Brysis's sarcophagus. [ch 029 / entry; ch 072 / entry]
-- Her gilded longsword hilt manifests a blade of pure radiance as a bonus action. She is a +2 weapon, deals radiant damage with an extra 1d8 against undead, and can cast lesser restoration once per day. Two entries give her light a 15-foot radius. A later entry gives it a 20-foot radius. [ch 031 / entry; ch 042 / entry; ch 047 / entry]
+- Dawnbringer is a sentient sunblade of late Netherese origin. She identifies as female, speaks in a kind feminine voice, reads and understands Common, and communicates telepathically with Thorin. [ch 029 / entry; ch 031 / entry; ch 032 / entry; ch 056 / entry; ch 072 / entry]
+- Her first wielder was Dynaphyse, a servant of Lathander. Brysis of Khaem killed Dynaphyse and imprisoned Dawnbringer. Thorin found and claimed her in Brysis's sarcophagus. [ch 029 / entry; ch 072 / entry]
+- Her gilded longsword hilt manifests or dismisses a blade of pure radiance as a bonus action. She is a +2 weapon, deals radiant damage with an extra 1d8 against undead, and can cast *Lesser Restoration* once per day. Two entries give her sunlight a 15-foot radius. A later entry gives her light a 20-foot radius. [ch 031 / entry; ch 042 / entry; ch 047 / entry]
+- Dawnbringer invoked a deity she worshipped long ago when curing Yantha. The scene does not name that deity. [ch 082 / 082.05]
 
 ## Personality and Motivations
 
 - Dawnbringer takes pride in her effectiveness as a weapon. She objected to serving as a ritual implement, enjoyed the attention her blade drew from children, and took pleasure in healing orphans and others in need in Waterdeep. [ch 045 / entry; ch 053 / entry; ch 055 / entry]
+- She enjoys opportunities to display her abilities. Gyrgum anticipated that she would appreciate performing Yantha's restoration, and Dawnbringer delivered the cure with a dramatic proclamation. [ch 082 / 082.05; ch 082 / moment]
 - She cares about the craftsmanship of her scabbard. She proposed designs to Thorin, wanted embellishments for the Vaultmaster locking scabbard, and expects Valimor Brightgem to make her another. [ch 041 / entry; ch 045 / entry; ch 081 / 081.04]
-- Millennia of confinement left her afraid of darkness and abandonment. Naming Dynaphyse in therapy let her mourn her first wielder and overcome her fear of the dark. Protective of her reputation, she told Thorin to keep her tears private. [ch 031 / entry; ch 056 / entry; ch 072 / entry]
+- She readily advocates lethal action against enemies. Even after hearing Thorin's concerns about the hostages, she maintained that they should kill Valimor's captors. [ch 081 / entry; ch 081 / moment]
+- Millennia of confinement left her afraid of darkness and abandonment. Naming Dynaphyse in therapy allowed her to mourn her first wielder and overcome her fear of the dark. Protective of her reputation, she told Thorin to keep her tears private. [ch 031 / entry; ch 056 / entry; ch 072 / entry]
 
 ## History with the Party
 - Found in Brysis's sarcophagus, atop her mummified corpse, as a sentient, talking magic sword. She speaks, reads and understands Common, and manifests a blade of pure radiance when the hilt is grasped and activated. [ch 029 / entry]
@@ -79,20 +82,23 @@ source_kind: delta
 - Thorin wielded Dawnbringer against a grappled Hooked Horror while carrying his shield, dealing eight and ten damage. Her additional damage against undead did not apply. Thorin also knocked the creature prone and frightened it; Gyrgum subsequently killed it with Guiding Bolt. The party completed the crossing without pursuing the surviving Horror. [ch 077 / 077.04]
 - At the deep gnome enclave in Mantol-Derith, Thorin wielded Dawnbringer against the first of four Duergar trying to breach the doors. He dealt 17 damage on the first strike and 13 on the second, killing the attacker. [ch 080 / 080.04]
 - During the East Market standoff, the duergar war leader named Valimor Brightgem among his hostages. Dawnbringer recognized him as the craftsman who made her scabbard and urged Thorin to kill his captors. Thorin explained that an immediate attack could cost the hostages their lives. [ch 081 / 081.04; ch 081 / moment]
+- During the confrontation with a duergar sentry in the fungi grove of Mantol-Derith, Thorin raised Dawnbringer in support of Daz and deliberately made her shine brightly enough for everyone to notice. [ch 082 / 082.01]
+- After leaving Ghuldur's chambers, Thorin channeled *Lesser Restoration* through Dawnbringer at Gyrgum's suggestion. She invoked the deity she had worshipped long ago and pronounced the cure. Yantha's compulsion broke, leaving her with a severe headache and able to explain that she had entrusted the gemstone to Flink Thunderbonk. [ch 082 / 082.05]
 
 ## Last Observed State
 
-Dawnbringer was with Thorin in the East Market. She heard him out about the danger to the hostages and told him she still favored killing the captors. Thorin refused to leave a weapon at the pool and continued negotiating. The commander let Octavia stand apart. Valimor Brightgem’s fate remained unresolved. [ch 081 / entry; ch 081 / 081.04]
+Dawnbringer was with Thorin in Mantol-Derith, traveling back toward deep gnome territory after leaving Ghuldur's chambers. She successfully cured Yantha's madness through *Lesser Restoration*. The party subsequently decided to seek out the drow to rescue Flink Thunderbonk and prevent the impending assault. [ch 082 / 082.05]
 
 ## Relationships
 
-- **Thorin** is her wielder and counseling partner. Dawnbringer granted him Lathander's Dawn after mourning Dynaphyse. Thorin calls them a package deal and chose the Helm of the Citadel when offered another sentient weapon. [ch 072 / entry; ch 075 / entry; ch 075 / 075.05]
-- **Valimor Brightgem** made her scabbard. Dawnbringer admires his work and said he would make her another. Thorin wanted to bring him home alive. [ch 081 / entry; ch 081 / 081.04]
-- **Dynaphyse** was her first and true wielder. **Brysis of Khaem** killed Dynaphyse and became Dawnbringer’s captor. [ch 072 / entry]
+- **Thorin** is her wielder and counseling partner. Dawnbringer granted him Lathander's Dawn after mourning Dynaphyse. Thorin considers them a package deal and chose the Helm of the Citadel when offered another sentient weapon. He continues to channel her restorative magic. [ch 072 / entry; ch 075 / entry; ch 075 / 075.05; ch 082 / 082.05]
+- **Dynaphyse** was her first and true wielder. **Brysis of Khaem** killed Dynaphyse and became Dawnbringer's captor. [ch 072 / entry]
 - **Master Archivist Philemon** identified the arcane stress caused by her confinement and began her therapy at Candlekeep. Dawnbringer felt a connection in their first session and later grieved for Dynaphyse during a session with him. [ch 056 / entry; ch 062 / entry; ch 072 / entry]
+- **Valimor Brightgem** made her scabbard. Dawnbringer admires his work and said he would make her another. She urged Thorin to kill his captors. The party later recalled that Berg had released hostages, though the account does not identify Valimor individually among those released. [ch 081 / entry; ch 081 / 081.04; ch 082 / 082.01]
 - **Eldeth and Clan Feldrun** welcomed her. Eldeth invited her to the clan gathering, and the clan gave her farewell gifts. Thorin includes Dawnbringer in his clan ties. When she asked about formal membership, he deferred the question until their next visit. [ch 073 / 073.02; ch 075 / entry; ch 076 / 076.02]
 - **Daral** pleased her by promising to research sentient magical swords after she cured his suspected poisoning. [ch 062 / entry]
-- **Zalthir and Valen** received restorative magic through her. Thorin used it to cure Zalthir’s spore-induced madness and halt Valen’s fungal infection. [ch 032 / entry; ch 049 / entry]
+- **Gyrgum** recognized that Dawnbringer would likely enjoy a ceremonial opportunity to demonstrate her restorative power and suggested letting her perform Yantha's cure. [ch 082 / 082.05]
+- **Zalthir, Valen and Yantha** received restorative magic through her. Thorin used it to cure Zalthir's spore-induced madness, halt Valen's fungal infection, and break Yantha's compulsion. [ch 032 / entry; ch 049 / entry; ch 082 / 082.05]
 
 ## Notable Quotes
 > "Dawnbringer here! Let me show you what I can do!" — Dawnbringer [ch 029 / entry]
@@ -115,6 +121,10 @@ Dawnbringer was with Thorin in the East Market. She heard him out about the dang
 
 > “what we usually do, kill them all.” — Dawnbringer [ch 081 / moment]
 
+> "I got your back, man, I got your back." — Thorin [ch 082 / moment]
+
+> "I cure thee of thy madness!" — Dawnbringer [ch 082 / moment]
+
 ## Arc-Score Candidates
 
 - “She reluctantly assisted in purifying Ilvara's corrupted scourge after being reminded of her prestigious Vaultmaster Locking Scabbard.” [ch 053 / entry]
@@ -125,6 +135,8 @@ Dawnbringer was with Thorin in the East Market. She heard him out about the dang
 - “Dawnbringer asks whether she is a member of the clan.” [ch 076 / 076.02]
 - “Thorin postpones settling her formal status until their next visit; meanwhile, she graciously accepts the clan’s kindness.” [ch 076 / 076.02]
 - “She heard Thorin out when he explained the risk to the hostages, then made sure he understood that she still favored killing.” [ch 081 / entry]
+- “Thorin raised Dawnbringer in solidarity, the holy blade flooding the grove with brilliant light.” [ch 082 / 082.01]
+- “The sentient sword invoked her deity and dramatically pronounced the cure.” [ch 082 / 082.05]
 
 ## Secrets
 _(none authored)_
