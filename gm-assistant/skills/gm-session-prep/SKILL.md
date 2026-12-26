@@ -395,6 +395,11 @@ Everything the GM needs at the table, built on the settled structure: rooms, sta
    - **Never says.** From the voice file or strategy doc.
 
    Then run the **knowledge check** (Style notes): for every line, does this NPC have a source for each fact in it? For every handout a beat hands over, is its trigger written? Rewrite or flag any line that fails.
+11a. **Build the Social AI & relationship tracker for social scenes (default)** (GM, 2026-12-20). For every scene that is a negotiation, interrogation, stand-off, or multi-NPC social encounter, write `notes/session_prep/{prep-stem}/scene-{NN}-social-tracker.md` by default and link it from the scene's **Lines** entry (so `gm-prep-view` folds it right under the scene). Built on `/gm-social-encounter` (`~/src/mytools/flexai-social/RULES.md`):
+   - **5-step relationship ladder (FlexAI Social Roles):** `[1] Opponent` ⇄ `[2] Bystander` ⇄ `[3] Acquaintance` ⇄ `[4] Asset` ⇄ `[5] Ally`.
+   - **Live cast tracker table:** one row per speaking NPC (plus any crowd group), with Role × Size × Context, starting state, blank `Now` column for mid-session tracking, concrete **+1 step (Up)** and **−1 step (Down)** triggers, and breaking point / won't-budge line (including any active tell or lie/truth field).
+   - **6-choice PC action cheatsheet** (`Diplomacy`, `Intimidate`, `Sense Motive`, `Mislead`, `Gather Info`, `Subject Info`): call the live `flexai-social` API (`localhost:5105`) when running; when cold, supply level-appropriate baseline estimates clearly flagged as simulated (with the exact start command `cd ~/src/mytools/flexai-social && python3 app.py`) plus a **d12 NPC-turn / result fallback table**.
+   - **Session log block** at the bottom for opening states, key truths/lies spoken, and stickies carried forward.
 12. **Write the Table setup checklist**, as the prep's last section before Open decisions. One row per NPC in THE CAST, plus companions who travel with the party (an optional NPC the party may bring, a mount, a familiar):
 
     | ☐ | Who | Token art | AC | HP | Init | Link | Placement |

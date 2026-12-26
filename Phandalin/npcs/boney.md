@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-066 | draft run: 20261217T033216Z | draft sha256: add6f30f331c30ff57649821b9c38f47962aa198288c130e605b63d7ba46f4c7 | authored sha256: none | verify: pass | published sha256: d9c53bcee4e29e815809cf45cf4c4b17144cb7b9f6534084d2911f136e27e5a8 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Boney | range: ch002-067 | draft run: 20261226T063735Z | draft sha256: 5289f189c7874618a36e11bd5823040fe5b930e4231ad7cba134348bf4dd3886 | authored sha256: none | verify: pass | published sha256: 6622e2838acb9788792a52f0452a28cd8eb62a382e0ffe5ee4e8c96bcb5a951a -->
 ---
 subject: Boney
 type: npc
@@ -6,12 +6,12 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 35
-last_seen: 66
-chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57, 65, 66]
-n_entries: 15
-n_scenes: 37
+last_seen: 67
+chapters: [35, 36, 37, 40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 56, 57, 65, 66, 67]
+n_entries: 16
+n_scenes: 40
 n_moments: 9
-range: ch002-066
+range: ch002-067
 source_kind: delta
 ---
 
@@ -19,13 +19,16 @@ source_kind: delta
 
 Boney is a sentient skeletal horse, formerly named Barney, who once served Lady Alagondar. He adopted the name Boney after meeting the party and prefers to describe himself as “recently unalived.” [ch 035 / entry; ch 051 / 051.06; ch 051 / moment]
 
-He is bonded to Soma and serves as the party’s mount, Warrior sidekick and record keeper. He identifies himself as a member of the livery staff. [ch 040 / 040.02; ch 043 / entry; ch 056 / entry; ch 065 / entry]
+He is bonded to Soma and serves as the party’s mount, Warrior sidekick and record keeper. He identifies himself as a member of the livery staff. He now has a dedicated sidekick stat block reflecting his equine abilities. [ch 040 / 040.02; ch 043 / entry; ch 056 / entry; ch 065 / entry; ch 067 / entry]
+
+Boney cannot swim but can walk underwater at half speed without breathing. His Large size prevents water weirds from grappling him under the GM’s ruling. [ch 067 / 067.01; ch 067 / 067.02]
 
 If destroyed, Boney returns the following day. [ch 040 / 040.02]
 
 ## Personality and Motivations
 
 - **Loyalty.** Boney retained his sentience through years of waiting for Lady Alagondar to return. He enthusiastically accepted Soma as her reincarnation and has shown protective instincts toward her. [ch 035 / entry; ch 044 / entry]
+- **Protection of civilians.** Boney independently reminded Soma that civilians needed protection and entered the water to defend them against elemental creatures. [ch 067 / entry; ch 067 / 067.01]
 - **Genealogy.** Boney spent centuries studying gravestones and family relationships. His fascination with noble succession is matched by his caution about conclusions the evidence cannot establish. [ch 051 / 051.05; ch 052 / 052.04]
 - **Professional dignity.** He takes appointments, clean clothing, bathing and bone health seriously. His manner resembles that of a pompous British butler, although he objects to the title. [ch 056 / entry; ch 057 / entry]
 - **Humor and habits.** Boney makes horse puns, jokes about the conveniences of his skeletal condition and still pretends to eat pumpkins out of habit. [ch 036 / entry; ch 036 / moment; ch 048 / entry]
@@ -54,16 +57,19 @@ If destroyed, Boney returns the following day. [ch 040 / 040.02]
 - On the High Road, Boney dashed into range of the archers accompanying the Dark Tide Knights. Knight 2 struck him for 9 damage. Knight 1 missed once, then hit him for 13. [ch 065 / 065.04]
 - When the High Road battle resumed, Boney missed his first attack and held his position. He subsequently kicked the surviving knight for 9 damage, reduced to 4 by Uncanny Dodge. Both retaliatory attacks missed him. [ch 066 / 066.01]
 - During the surprise assault at the fishery, Soma passed Boney’s turn, saying he would not participate. [ch 066 / 066.04]
+- When the fighting resumed at Leilon’s southwestern fishery, Boney reminded Soma that civilians needed protection. He skirted Valphine’s Doomtide and advanced along the bottom of the water toward the townspeople. [ch 067 / 067.01]
+- Boney intercepted Water Weird 2 and struck it with his hooves for 7 damage. Water Weirds 2, 3 and 5 each struck him for 13 damage. The GM reversed an initial grapple ruling because Boney was too large for the creature to hold. [ch 067 / 067.02]
+- Boney destroyed Water Weird 2 with two consecutive hoof attacks and continued fighting in the water despite his wounds. [ch 067 / 067.03]
 
 ## Last Observed State
 
-At the fishery, Soma declined to have Boney participate in the assault on Nixoxious. Combat paused during the first round. [ch 066 / 066.04]
+**Wounded and still fighting** in the water at Leilon’s southwestern fishery. Boney destroyed Water Weird 2. Soma subsequently destroyed the water elemental, leaving four water weirds in the fight. [ch 067 / entry; ch 067 / 067.03]
 
-Boney’s last explicitly recorded health was **23 HP** on the High Road. Both subsequent attacks against him missed. [ch 065 / 065.04; ch 066 / 066.01]
+Boney’s remaining HP is unresolved because the recorded figures conflict. Wade’s remark about Boney going down was explicitly identified as figurative. Boney remained active, and no death saves or stabilization attempts occurred before the session ended. His ultimate fate in the encounter remains unresolved. [ch 067 / entry; ch 067 / 067.02; ch 067 / 067.03]
 
 ## Relationships
 
-- **Soma.** Boney chose to bond with Soma after accepting her as Lady Alagondar reincarnated. Soma freed him from animated roots at personal risk and later rode him away from hostile orcs. [ch 035 / 035.02; ch 036 / 036.01; ch 042 / 042.07; ch 043 / 043.03]
+- **Soma.** Boney chose to bond with Soma after accepting her as Lady Alagondar reincarnated. Soma freed him from animated roots at personal risk and later rode him away from hostile orcs. At the fishery, Boney urged her to consider the civilians’ safety while leaving the decision to her. [ch 035 / 035.02; ch 036 / 036.01; ch 042 / 042.07; ch 043 / 043.03; ch 067 / 067.01]
 - **Lady Alagondar.** His former mistress, whose anticipated return sustained his sentience. Boney recognized her ghost and subsequently wore her tackle in Neverwinter. [ch 035 / entry; ch 036 / 036.03; ch 051 / 051.06; ch 053 / 053.02]
 - **Brewbarry.** Intercepted an orc’s attack intended for Boney and took the damage himself. [ch 043 / 043.02]
 - **Valphine.** Cast Silence on Boney’s saddle, enabling him to suppress enemy spellcasting as he moved across the battlefield. [ch 046 / 046.01; ch 046 / 046.02]
@@ -105,11 +111,13 @@ Boney’s last explicitly recorded health was **23 HP** on the High Road. Both s
 
 > “Seeing as we’ve decided to not return Bimble to the Harpers, did we think we can still secure some clean clothes?” — Boney [ch 057 / moment]
 
+> “He doesn't have lungs!” — Soma [ch 067 / 067.02]
+
 ## Arc-Score Candidates
 
 - “The creature immediately bonds with Soma.” [ch 035 / 035.02]
 - “Boney admits he held onto his sentience for years because he believed Lady Alagondar would return.” [ch 035 / 035.02]
-- “The discovery confirms that Boney’s recollection about the sword being ‘across the way’ was correct.” [ch 035 / 035.07]
+- “The discovery confirms that Boney’s recollection about the sword being “across the way” was correct.” [ch 035 / 035.07]
 - “The party confirms that Soma’s skeletal horse, Boney, remains bonded to her. If destroyed, Boney returns the following day.” [ch 040 / 040.02]
 - “Boney was caught fast and battered by the roots, while the others scrambled clear. Soma rushed back to free Boney, only to be caught in turn.” [ch 042 / 042.07]
 - “Boney charged through the melee and struck the prone anchorite for 13 damage.” [ch 043 / entry]
@@ -123,6 +131,9 @@ Boney’s last explicitly recorded health was **23 HP** on the High Road. Both s
 - “Boney took blows from both surviving knights.” [ch 065 / 065.04]
 - “Boney landed a kick on the surviving knight and escaped both retaliatory strikes.” [ch 066 / 066.01]
 - “When Boney's turn comes up, Soma passes, saying Boney would not take part, and the session ends before Vukradin's turn arrives.” [ch 066 / 066.04]
+- “Boney, now represented by his own dedicated sidekick statistics, reminds Soma that civilians need protection and leaves the decision about their safety to her.” [ch 067 / 067.01]
+- “Boney advances another 15 feet through the water to intercept Water Weird 2.” [ch 067 / 067.02]
+- “Meanwhile outside, Boney brought down Water Weird 2 while continuing to fight in the water, and Soma finally destroyed the water elemental with another sweep of her moonbeam, leaving four water weirds still in the fight.” [ch 067 / 067.03]
 
 ## Secrets
 _(none authored)_

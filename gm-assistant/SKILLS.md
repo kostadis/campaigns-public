@@ -114,6 +114,16 @@ Finds places where one failed die roll the players can't work around blocks a le
 
 ---
 
+#### `gm-treasure` — running treasure tally
+
+Turns one line from the GM ("party gets 1,100 cp, 160 sp, five malachites each worth 10 gp…") into a ledger entry and prints the party purse. A deterministic script (`treasure.py`) does all the arithmetic; the origin is `<campaign>/docs/treasure/ledger.json`, rendered to `ledger.md`. Spending, sales and splits are `out` entries; mistakes are fixed with correcting entries, never edits.
+
+**Triggers:** "party gets …" • "loot: …" • "they spent / sold / split …" • "what's in the purse" • `/gm-treasure`
+
+**Use when:** Treasure changes hands at or after the table.
+
+---
+
 ### Mechanics & social-encounter cluster
 
 #### `gm-statblock` — 5e stat blocks (the only lit-RPG skill)
@@ -273,6 +283,16 @@ Rewrites each PC's verbatim quote blocks in a session's `scene_extractions_new/`
 **Triggers:** "voice reconstruct the scenes" • "clean up the dialogue against the voice files" • "apply voice files to scene extractions" • `/gm-voice-reconstruction`
 
 **Use when:** A session's scene extractions are VTT-clean but the PCs don't yet sound like themselves. One session directory at a time.
+
+---
+
+#### `gm-wiki-sync` — publish updates to `campaigns-public`, Kanka, and World Anvil
+
+Mirrors new/updated session summaries and NPC dossiers from `kostadis/campaigns` to `kostadis/campaigns-public` via `sync-from-campaigns.sh`, then runs idempotent syncs to World Anvil (`Interconnected Realms`) and Kanka (`Interconnected Realms`, `Temple of Elemental Evil`, `Hillsfar`), honoring `disambiguate:` and `merge_into:` rules in `kanka/kanka-world.yaml`, and opens/merges the `campaigns-public` PR.
+
+**Triggers:** "push new content to kanka and worldanvil" • "sync to kanka and world anvil" • "publish updates to wikis" • `/gm-wiki-sync`
+
+**Use when:** You've merged new chapters, NPC dossiers, or calendar updates into `kostadis/campaigns` and want Kanka and World Anvil updated to match.
 
 ---
 

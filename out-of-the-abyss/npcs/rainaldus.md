@@ -1,4 +1,4 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Rainaldus | range: ch002-081 | draft run: 20261216T233408Z | draft sha256: 6b7724c29a1a3e632e11f012d3acf05588db48efbf4918b1d187526c527f1c44 | authored sha256: none | verify: pass | published sha256: b1d3d7da42f274e1aa4d8ebaf0c68aa07e75db6ebe8b515e079a8e50e2129520 -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Rainaldus | range: ch002-082 | draft run: 20261225T025456Z | draft sha256: 085f6596e86fe2cf1b1c91c0b15d409a29602a555de4b2aeb950ab0f413e4475 | authored sha256: none | verify: pass | published sha256: 9247659415c61be8982b794d79fbd9a367770b28412f628348822835a19b2c9e -->
 ---
 subject: Rainaldus
 type: npc
@@ -6,25 +6,26 @@ global: true
 exclusion: null
 aliases_used: []
 first_seen: 76
-last_seen: 81
-chapters: [76, 77, 78, 79, 80, 81]
-n_entries: 6
-n_scenes: 27
+last_seen: 82
+chapters: [76, 77, 78, 79, 80, 81, 82]
+n_entries: 7
+n_scenes: 30
 n_moments: 3
-range: ch002-081
+range: ch002-082
 source_kind: delta
 ---
 
 ## Identity
 
-Rainaldus is Davra’s senior Zhentarim guide and fixer. He and his gnome trainee, Octavia, introduced themselves as Davra’s employees when she assigned them to escort the party safely to Mantol-Derith. His work there included investigating the breach of the market’s peace and relaying Davra’s instructions to recover her missing envoy. [ch 076 / 076.02; ch 079 / 079.04; ch 080 / entry]
+Rainaldus is Davra’s senior Zhentarim guide and fixer. He and his gnome trainee, Octavia, were assigned to escort the party safely to Mantol-Derith. His responsibilities there include investigating the breakdown of the market’s peace, recovering Davra’s missing envoy, and preserving the possibility of negotiations between the factions. [ch 076 / 076.02; ch 079 / 079.04; ch 080 / entry; ch 081 / 081.03]
 
 ## Personality and Motivations
 
-- Rainaldus reads at every halt and keeps notes on the road. Somewhat cynical and protective of Octavia, he teaches from what goes wrong. A forgotten tool prompts a reminder to make lists, and a cavern full of unexpected fungus prompts him to question the written route. [ch 076 / entry; ch 076 / 076.06; ch 076 / 076.08; ch 077 / 077.07]
-- He trusts Zhentarim maintenance enough to act on it. At an unfamiliar rope bridge, he gave a qualified assurance that it would hold, then crossed it himself after the ravine floor was clear. [ch 078 / 078.01; ch 078 / 078.04]
-- Rainaldus takes pride in Mantol-Derith’s food, trade, and long peace. Open fighting shocked him into drawing his sword, though he listened when Gyrgum questioned what another fight would accomplish. He later identified a change in the merchants themselves. Traders who once bluffed for advantage now seemed to believe their own lies. [ch 079 / 079.01; ch 079 / 079.02; ch 081 / 081.03]
-- Recovering Octavia mattered more to him than anything else in the cavern. Even during her captivity, he insisted that the party keep both chief negotiators alive so they could restore the peace and honor Davra’s deal. [ch 081 / entry; ch 081 / 081.03]
+- Experienced, somewhat cynical, and protective of Octavia, Rainaldus reads at every halt and keeps notes on the road. He uses her mistakes to teach practical lessons about preparation, discretion, and the limitations of written guides. [ch 076 / entry; ch 076 / 076.06; ch 076 / 076.08; ch 077 / 077.07]
+- He trusts Zhentarim maintenance. Despite his uncertainty about an unfamiliar rope bridge, he crossed it himself on principle after the ravine floor was clear. [ch 078 / 078.01; ch 078 / 078.04]
+- He takes pride in Mantol-Derith’s food, trade, and long peace. Open fighting shocked him into drawing his sword, though he listened when Gyrgum questioned whether further fighting would help. He later recognized that merchants accustomed to bluffing had begun believing their own lies. [ch 079 / 079.01; ch 079 / 079.02; ch 081 / 081.03]
+- Recovering Octavia mattered more to him than anything else in the cavern. Even during her captivity, he insisted that the party preserve both chief negotiators so they could restore peace and honor Davra’s deal. [ch 081 / entry; ch 081 / 081.03]
+- He is willing to reconsider his understanding of the party’s methods. Initially bewildered by the negotiations with Ghuldur, he was surprised and impressed when Thorin explained the strategy of exposing the underlying evil while keeping the factions alive. [ch 082 / entry; ch 082 / 082.04]
 
 ## History with the Party
 
@@ -53,17 +54,26 @@ Rainaldus is Davra’s senior Zhentarim guide and fixer. He and his gnome traine
 - Took the escort west through the stalls to reach Ghazrim DuLoc. Rainaldus returned with his sword drawn and his cloak torn at the shoulder, accompanied by Sigrun and Tuva. He reported that invisible, enlarged duergar had taken Octavia and called for the Witch Drow and the Ember Vanguard to come find her. [ch 081 / 081.03]
 - Told the party they could break the crew that took Octavia, but Ghuldur Flagonfist and Ghazrim DuLoc had to survive. He believed killing either chief negotiator would end the chance of peace and cost the party Davra’s deal. [ch 081 / 081.03]
 - After Gyrgum paid two hundred gold in restitution, Octavia ran to him, hugged him, and slipped coin from his pocket. Gyrgum caught her and made her return it. Rainaldus witnessed the exchange. [ch 081 / entry; ch 081 / 081.05]
+- Observed the negotiations in Ghuldur Flagonfist’s chamber without intervening. The party’s fabricated accusation against House Mizzrym secured Yantha Coaxrock’s release but prompted Ghuldur and Yantha to prepare a joint assault on the drow. [ch 082 / 082.04]
+- Asked Thorin what the party had accomplished. Thorin explained their intention to uncover the underlying evil while preventing the factions from killing one another. Rainaldus admitted he had not considered that approach and was impressed by it. [ch 082 / 082.04; ch 082 / entry]
+- Explained that only the drow faction’s leader needed to survive for the peace negotiations, making a personal exception for Daz. [ch 082 / 082.05]
+- Raised the possibility that House Baenre had contributed to House DeVir’s destruction. He suggested that Daz’s survival could threaten House Baenre if Daz’s understanding of his ancestry proved correct. [ch 082 / entry; ch 082 / 082.05]
 
 ## Last Observed State
 
-Rainaldus was present at the end of the hostage negotiation in Mantol-Derith. Octavia was free, and he looked on in disappointment as she handed Gyrgum’s coin back. The GM confirmed that the war leader had released all his captives. Yantha Coaxrock remained in Ghuldur’s hands. [ch 081 / 081.05]
+Rainaldus was accompanying the party in Mantol-Derith after Yantha’s release and the removal of her compulsion. He advised them on whom they needed to preserve for negotiations and raised his suspicions about House Baenre. The party planned to visit the drow quarter to rescue Flink Thunderbonk and prevent the impending assault. [ch 082 / entry; ch 082 / 082.05]
+
+Status not established in the summaries.
 
 ## Relationships
 
-- **Octavia.** Rainaldus supervises her preparation, cautions her about disclosing information, and entrusts her with passengers on the Zhentarim lift. When the duergar took her, he returned to the party to report the abduction and the captors’ challenge. [ch 076 / entry; ch 076 / 076.07; ch 079 / 079.01; ch 081 / 081.03]
-- **Davra and the Zhentarim.** Rainaldus used Davra’s papers to get the expedition through the checkpoint. He explained her stake in the market, delivered her instructions, and offered Black Road trading access as the reward for restoring safe trade. [ch 076 / 076.03; ch 079 / 079.04; ch 081 / 081.02]
-- **The Ember Vanguard.** Rainaldus identified the Hooked Horrors and warned the party of their blindsight. In Mantol-Derith, Gyrgum persuaded him to hear the party out during the market chase. When the Vanguard chose to aid the deep gnome enclave despite his wish to press on to Ghazrim, he let them lead. [ch 077 / 077.02; ch 077 / 077.04; ch 079 / 079.02; ch 080 / 080.02; ch 080 / 080.03]
-- **Ghazrim DuLoc and Ghuldur Flagonfist.** Ghazrim was Rainaldus’s contact for the route to Gravenhollow. Davra’s envoy failed to return from questioning him, leaving Rainaldus unsure whether Ghazrim was in trouble or involved. He still expected Ghazrim could be reasoned with and identified Ghuldur as the duergar negotiator equally necessary to a settlement. [ch 079 / 079.01; ch 079 / 079.04; ch 080 / entry; ch 081 / 081.03]
+- **Octavia.** His gnome trainee, whom he both protects and reprimands. He entrusted her with passengers on the Zhentarim lift and sought her recovery after the duergar abducted her. He watched in disappointment when she returned Gyrgum’s stolen coin. Gyrgum subsequently witnessed her stealing a gemstone from the duergar. [ch 076 / 076.02; ch 079 / 079.01; ch 081 / 081.03; ch 081 / 081.05; ch 082 / 082.04]
+- **Davra and the Zhentarim.** Rainaldus used Davra’s authority to secure the expedition’s passage, explained her commercial stake in Mantol-Derith, and relayed her instructions. He offered Black Road trading access and Black Network family rates for restoring safe trade. [ch 076 / 076.03; ch 079 / 079.04; ch 081 / 081.02]
+- **The Ember Vanguard.** Rainaldus provided tactical advice during the underground journey. In Mantol-Derith, he accepted Gyrgum’s intervention during the market chase and allowed the Vanguard to lead the expedition to the deep gnome enclave despite his preference for reaching Ghazrim first. [ch 077 / 077.02; ch 077 / 077.04; ch 079 / 079.02; ch 080 / 080.02; ch 080 / 080.03]
+- **Thorin.** Rainaldus sought Thorin’s explanation of the negotiations with Ghuldur. Thorin’s account of the party’s broader strategy surprised and impressed him. [ch 082 / entry; ch 082 / 082.04]
+- **Daz.** Rainaldus personally wants Daz to survive the impending conflict. He suspects House Baenre may have helped destroy House DeVir and considers Daz a potential threat to House Baenre if his suspected descent is genuine. [ch 082 / entry; ch 082 / 082.05]
+- **Ghazrim DuLoc and Ghuldur Flagonfist.** Ghazrim is Rainaldus’s contact for the route to Gravenhollow. Davra’s envoy failed to return from questioning him, leaving Rainaldus uncertain whether Ghazrim was in trouble or involved. Rainaldus considers both chief negotiators essential to restoring peace. [ch 079 / 079.01; ch 079 / 079.04; ch 080 / entry; ch 081 / 081.03; ch 082 / 082.02]
+- **Sigrun.** She shared his preference for reaching Ghazrim before undertaking the deep gnome rescue. After the negotiations with Ghuldur, she delivered a pointed criticism of Rainaldus’s leadership. [ch 080 / 080.02; ch 082 / 082.04]
 
 ## Notable Quotes
 
@@ -120,6 +130,11 @@ Rainaldus was present at the end of the hostage negotiation in Mantol-Derith. Oc
 - “Rainaldus had promised access to the Zhentarim’s Black Road if they could settle the trouble here.” [ch 081 / 081.03]
 - “He gave the party latitude to break the duergar crew, but named two people who had to survive, Ghuldur Flagonfist of the duergar and Ghazrim DuLoc of the Zhentarim.” [ch 081 / 081.03]
 - “She gave it back under Rainaldus’s disappointed eye.” [ch 081 / 081.05]
+- “Rainaldus, who observed the negotiations without intervening, asks what exactly happened in the chamber.” [ch 082 / 082.04]
+- “Rainaldus admits that he hadn't thought of that approach.” [ch 082 / 082.04]
+- “Speaking about the Zhentarim peace talks, Rainaldus explains that only the drow faction's leader needs to survive for the negotiations.” [ch 082 / 082.05]
+- “He pauses to make a personal exception for Daz as well.” [ch 082 / 082.05]
+- “Rainaldus wonders whether House Baenre had a hand in the fall of House DeVir.” [ch 082 / 082.05]
 
 ## Secrets
 _(none authored)_

@@ -1,25 +1,31 @@
-<!-- published by summary_native npc-publish | source: summary_native | npc: Eelrich Vane | range: ch000-041 | draft run: 20261027T055001Z | draft sha256: 49ec5631ba6263d330a14674060f185a2ac270693aee0054b092827db5b5f7e3 | authored sha256: none | verify: pass | published sha256: 4229d8bae32e977933fdcc1fdab2825c584708a9907f52124fecd24e1f9e1d2f -->
+<!-- published by summary_native npc-publish | source: summary_native | npc: Eelrich Vane | range: ch000-046 | draft run: 20261220T230544Z | draft sha256: c0d912324fca53e7e30f2731c50fe505887d060a7cfcbfeb8ae6b3e12b224bcd | authored sha256: none | verify: pass | published sha256: 9e272094129c3f06e756dcc5a636b24c924e8c3e9912f9ce59f0b5fc2b338f19 -->
 ---
 subject: Eelrich Vane
 type: npc
 global: true
 exclusion: null
-aliases_used: [Brother Eelrich, Brother Eelrich Vane]
+aliases_used: []
 first_seen: 34
-last_seen: 40
-chapters: [34, 35, 36, 37, 39, 40]
-n_entries: 6
-n_scenes: 6
-n_moments: 15
-range: 0-41
-source_kind: summary_native_npc_link
+last_seen: 46
+chapters: [34, 35, 36, 37, 39, 40, 46]
+n_entries: 7
+n_scenes: 8
+n_moments: 4
+range: ch000-046
+source_kind: delta
 ---
 
 ## Identity
-Brother Eelrich Vane (also referred to as Brother Eelrich) [ch 034 / entry]. He is described as a "soft, damp man" wearing cowled green robes with plate mail underneath. His robes feature a gold circle stitched on the front and back, and he carries a "deep stench of water." Water beads are perpetually present at his hairline and cuffs [ch 034 / entry]. He is the last remaining cleric of the Water Temple [ch 034 / entry].
+Brother Eelrich Vane, also called Brother Eelrich, was the last remaining cleric of the Water Temple when he defected to the party [ch 034 / entry; ch 034 / moment]. The party installed him as head of the Water Temple after Belsornig's death. His appointment is now permanent [ch 039 / entry; ch 046 / entry].
+
+He is a soft, perpetually damp man in cowled green robes with a gold circle stitched front and back and plate mail underneath. Water beads at his hairline and cuffs, and he carries a deep stench of water [ch 034 / entry].
 
 ## Personality and Motivations
-Vane is characterized as a "sycophantic opportunist" who engages in shameless flattery to secure his own position [ch 034 / entry]. He is motivated by self-preservation and ambition, specifically angling to secure the top job of Chief Water Cleric [ch 034 / entry]. He is nervous and stumbling, often over-explaining or pitching information as currency to avoid violence [ch 034 / moment]. He displays a pragmatic willingness to defect and betray former allies if it ensures his survival or gain [ch 034 / entry; ch 034 / moment]. He is compliant when threatened but prone to whining about the loss of personal comfort or religious materials when he feels they are owed to him [ch 035 / entry]. He may possess hidden depths of knowledge that he conceals, as ritual texts suggest he knew the true, sentient nature of the temple's water elemental long before the party discovered it [ch 036 / moment; ch 037 / entry].
+Vane is a sycophantic opportunist motivated by self-preservation and ambition. He offered treasure and information to secure his life and sought the robes of the chief water cleric [ch 034 / entry; ch 034 / 034.05]. His excessive flattery of Calmer has nearly caused political embarrassment in front of the lower temple escort [ch 046 / entry].
+
+He protests the loss of his possessions and religious materials but becomes frantically compliant when threatened [ch 035 / entry]. His professions of loyalty warrant caution. The DM confirmed that Vane sent the party into the pool knowing it was possessed by an evil creature [ch 039 / entry].
+
+He welcomes renewed river traffic as a recruiting opportunity and cares little about the origins of prospective boatmen provided they can pull an oar [ch 046 / entry; ch 046 / moment].
 
 ## History with the Party
 *   Vane was discovered by the party when they opened a door to find him standing there, where he began to ingratiate himself immediately [ch 034 / moment].
@@ -39,17 +45,22 @@ Vane is characterized as a "sycophantic opportunist" who engages in shameless fl
 *   Tolub, a former Water Temple operative, was noted to now report to Vane at best [ch 039 / entry; ch 039 / 039.05].
 *   Dren questioned Vane regarding a necromancer, resulting in Vane receiving a bruised eye [ch 040 / entry; ch 040 / 040.05].
 *   Dren offered to kill Vane, but Calmer advised against it to avoid drawing the suspicion of Barkinar [ch 040 / entry; ch 040 / 040.05].
+* Vane praised the reopening of trade with Nulb and reported recruiting boatmen who had lost their captains. The party connected this opportunity to Tolub's death [ch 046 / entry; ch 046 / 046.03].
+* After Calmer corrected his greeting to Supreme Prophet Calmer, Vane accidentally called him Supreme Commander while professing loyalty. Seeing the black-robed escort's reaction, Vane hurriedly restored the correct title and denied suggesting that Calmer sought a higher position [ch 046 / 046.03].
 
 ## Last Observed State
-Vane was alive but injured, having received a bruised eye from Dren after being questioned about a necromancer. Calmer advised the party to keep him alive to avoid arousing suspicion from Barkinar regarding the killing of subordinated personnel [ch 040 / entry; ch 040 / 040.05]. Status not established in the summaries beyond this interaction.
+Vane was alive and serving as permanent head of the Water Temple. He personally greeted the party on their way to meet Hedrack and reported recruiting boatmen from the renewed river traffic through Nulb [ch 046 / entry; ch 046 / 046.03].
+
+Varek Solain separately warned the party that the Water Temple was bidding on powerful monsters. Vane's personal involvement in those bids was not established [ch 046 / 046.03].
 
 ## Relationships
-*   **Belsornig**: Former master. Vane claims Belsornig is dead and expresses only regulated mourning. He provides information on Belsornig's secret stash and contracts [ch 034 / entry; ch 034 / moment].
-*   **Tolub**: A subordinate. Tolub previously reported to Belsornig and now, at best, reports to Vane [ch 039 / entry].
-*   **Calmer (Brother Calmer / Lord Master Calmer)**: The party leader to whom Vane submits. Calmer asserted dominance over Vane, demanding specific honorifics and managing Vane's compliance [ch 035 / 035.02; ch 035 / moment; ch 036 / entry].
-*   **Sequoia**: A party member who directly overruled Vane's protests regarding the looting of his bedroom and participated in the intimidation tactics against him [ch 035 / moment; ch 035 / 035.02].
-*   **Zephyr**: A party member who pragmatically accepted Vane's utility despite distrust, leading the intimidation that secured Vane's compliance [ch 035 / moment; ch 035 / entry].
-*   **Dren**: An associate or guard who questioned Vane physically, leaving him with a bruised eye [ch 040 / 040.05].
+* **Calmer** — Vane's superior and the principal target of his flattery. Calmer demanded formal respect, advised against killing Vane to avoid Barkinar's suspicion, and later insisted on the title Supreme Prophet Calmer [ch 035 / 035.02; ch 040 / 040.05; ch 046 / 046.03].
+* **Belsornig** — Former master. After Belsornig's death, Vane disclosed his hidden treasury and the unsigned troll contract to the party [ch 034 / entry; ch 034 / moment].
+* **Tolub** — Former Water Temple operative who reported to Belsornig and may subsequently have answered to Vane. The party connected Tolub's death to Vane's opportunity to recruit boatmen without captains [ch 039 / 039.05; ch 046 / entry].
+* **Zinnia** — Questioned Vane's trustworthiness and insisted that he prove himself before receiving a formal position [ch 034 / 034.05].
+* **Zephyr** — Considered Vane useful despite distrusting him. He led the warning that any further surprise would be directed at Vane himself [ch 035 / 035.02; ch 035 / moment].
+* **Sequoia** — Accepted Vane's offer of treasure and later overruled his objections to the plundering of his bedroom [ch 034 / moment; ch 035 / moment].
+* **Dren** — Questioned Vane about the necromancer, left him with a bruised eye and offered to kill him [ch 040 / entry; ch 040 / 040.05].
 
 ## Notable Quotes
 > "Before… Yeah. Hello! Hello."
@@ -91,10 +102,15 @@ Vane was alive but injured, having received a bruised eye from Dren after being 
 > "Brother, yes, yes, of course, of course, of course, yes, yes, yes, yes."
 > — Brother Eelrich [ch 035 / moment]
 
+> "We don't ask where they came from, only that they pull an oar."
+> — Brother Eelrich Vane [ch 046 / moment]
+
 ## Arc-Score Candidates
-*   "reveals Belsornig's secret getaway cache hidden in a sump within the Fourth Basin, producing a chest worth three thousand gold pieces to prove his loyalty." [ch 034 / moment]
-*   "The party discovers evidence in the ritual texts suggesting Brother Eelrich Vane knew all along that the pool was a sentient water elemental, casting a long shadow over how much the defeated priest can be trusted." [ch 036 / moment]
-*   "Dren questioned Brother Eelrich Vane and left him with a bruised eye. He offers to kill Eelrich, but Calmer advises against it because Barkinar might wonder why the party is killing its own newly subordinated personnel." [ch 040 / 040.05]
+* "reveals Belsornig's secret getaway cache hidden in a sump within the Fourth Basin, producing a chest worth three thousand gold pieces to prove his loyalty." [ch 034 / moment]
+* "The party discovers evidence in the ritual texts suggesting Brother Eelrich Vane knew all along that the pool was a sentient water elemental, casting a long shadow over how much the defeated priest can be trusted." [ch 036 / moment]
+* "Dren questioned Brother Eelrich Vane and left him with a bruised eye. He offers to kill Eelrich, but Calmer advises against it because Barkinar might wonder why the party is killing its own newly subordinated personnel." [ch 040 / 040.05]
+* "Eelrich is recruiting boatmen who have lost their captains, an opportunity the party connects to Tolub's death." [ch 046 / entry]
+* "His excessive flattery nearly creates a political embarrassment when he addresses Calmer as Supreme Commander in front of the lower temple escort." [ch 046 / entry]
 
 ## Secrets
 _(none authored)_
