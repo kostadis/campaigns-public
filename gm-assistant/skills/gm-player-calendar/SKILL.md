@@ -77,8 +77,21 @@ Show the GM the new or changed events, each with its source row, plus the flagge
 python3 <workspace>/gm-assistant/skills/gm-player-calendar/build_calendar.py <campaign>/notes/handouts/player_calendar.json
 ```
 - The script refuses to build on any bad date, out-of-order event, unknown group or unused group. Fix the JSON, never the HTML.
-- Publish `player_calendar.html` with the Artifact tool. **If `artifact_url` is set, publish to that URL** (read it first if this conversation hasn't), so the players' link keeps working. On a first publish, use icon `calendar`, then write the returned URL into the JSON.
-- Remind the GM the page is private until shared from its Share menu.
+- **Publish to the live Player Dashboard (`https://adventures.kostadis.com`):** rebuild and deploy the static site using `CampaignGenerator/player-dashboard/` (executed directly via its `uv` shebang, never `python3`):
+  ```bash
+  /home/antigravity/kostadis/CampaignGenerator/player-dashboard/build-dashboard.py \
+    --campaigns-repo <workspace> \
+    --public-repo /home/antigravity/campaigns-public \
+    --out /tmp/player-dashboard-dist
+
+  /home/antigravity/kostadis/CampaignGenerator/player-dashboard/deploy-hostgator.py \
+    --dist /tmp/player-dashboard-dist \
+    --host adventures.kostadis.com \
+    --protocol ftps \
+    --remote-dir /
+  ```
+  Requires `HOSTGATOR_USER` and `HOSTGATOR_PASSWORD` in the environment (never print or log secrets). The rebuilt `player_calendar.html` is automatically embedded in the campaign's **Calendar** tab and served standalone at `https://adventures.kostadis.com/assets/<campaign>/player_calendar.html`.
+- *(Optional)* Only publish a Claude Artifact if the GM explicitly asks for one; if `artifact_url` is set in the JSON and they ask to update the Claude artifact too, republish to that URL.
 
 ### 6. Commit
 The JSON and the rebuilt HTML go in the same commit, in the campaign's own branch and PR (campaign isolation). Only when the user asks.

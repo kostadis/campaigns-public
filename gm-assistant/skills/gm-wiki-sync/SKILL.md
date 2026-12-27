@@ -1,32 +1,33 @@
 ---
 name: gm-wiki-sync
-description: Publish newly added or updated campaign summaries, NPC dossiers, and calendars from kostadis/campaigns into kostadis/campaigns-public, then sync them idempotently to Kanka (Interconnected Realms 443045, ToEE 443487, Hillsfar 443499) and World Anvil (Interconnected Realms 028f1709-b199-4d8b-a1c9-fd8a8b295d76). Invoke when the user says "push new content to kanka and worldanvil", "sync to kanka and world anvil", "publish updates to wikis", or "/gm-wiki-sync".
+description: Publish newly added or updated campaign summaries, NPC dossiers, calendars, logs, comics, maps, sidekicks, and treasure from kostadis/campaigns into kostadis/campaigns-public, then sync them idempotently to Kanka (Interconnected Realms 443045, ToEE 443487, Hillsfar 443499), World Anvil (Interconnected Realms 028f1709-b199-4d8b-a1c9-fd8a8b295d76), and the live Player Dashboard on HostGator (https://adventures.kostadis.com). Invoke when the user says "push new content to kanka and worldanvil", "sync to kanka and world anvil", "publish updates to wikis", "update adventures.kostadis.com", or "/gm-wiki-sync".
 ---
 
 # gm-wiki-sync
 
-End-to-end publishing runbook for mirroring new session summaries, updated NPC dossiers, and calendar events from `kostadis/campaigns` → `kostadis/campaigns-public` → **Kanka** and **World Anvil**.
+End-to-end publishing runbook for mirroring new session summaries, updated NPC dossiers, calendar events, and weekly player handouts from `kostadis/campaigns` → `kostadis/campaigns-public` → **Kanka**, **World Anvil**, and the **Player Dashboard** (`https://adventures.kostadis.com`).
 
 ## When to invoke
 
 - "I just added more content, push it to Kanka and World Anvil"
 - "sync to Kanka and World Anvil"
-- "publish the new chapters / NPCs to the wikis"
+- "publish the new chapters / NPCs / calendar to the site"
 - `/gm-wiki-sync`
 
 ## Repositories & Credentials
 
 | Repo / Path | Role |
 |---|---|
-| `/home/antigravity/kostadis/campaigns` | Source of truth (summaries, `docs/npcs/`, `notes/handouts/player_calendar.json`, `kanka/*.yaml`). |
+| `/home/antigravity/kostadis/campaigns` | Source of truth (summaries, `docs/npcs/`, `notes/handouts/player_calendar.json`, `docs/treasure/ledger.json`, `kanka/*.yaml`). |
 | `/home/antigravity/campaigns-public` | Public mirror populated by `scripts/sync-from-campaigns.sh` + self-hosted portraits under `portraits/`. |
-| `/home/antigravity/kostadis/CampaignGenerator` | Sync scripts (`kanka/sync-to-kanka.py`, `kanka/sync-calendar-to-kanka.py`, `worldanvil/sync-to-worldanvil.py`). |
+| `/home/antigravity/kostadis/CampaignGenerator` | Sync & deploy scripts (`kanka/sync-to-kanka.py`, `kanka/sync-calendar-to-kanka.py`, `worldanvil/sync-to-worldanvil.py`, `player-dashboard/build-dashboard.py`, `player-dashboard/deploy-hostgator.py`). |
 | `~/.local/state/campaigns-public/` | Local idempotency state JSONs (outside git — **never commit**). |
 
 **Required environment variables** (never print or log secrets):
 - `KANKA_API_TOKEN`
 - `WORLDANVIL_RAW_APP_KEY`
 - `WORLDANVIL_RAW_AUTH_TOKEN`
+- `HOSTGATOR_USER` and `HOSTGATOR_PASSWORD` (for FTPS deploy to `adventures.kostadis.com`)
 
 > **Invocation rule:** Always execute `CampaignGenerator` sync scripts **directly** (they use `#!/usr/bin/env -S uv run --script` shebangs with inline PEP 723 dependencies) — never via `python3`.
 
@@ -79,21 +80,24 @@ Run only the worlds whose campaigns had changes in Step 1 (or all three if unsur
 
 - **Interconnected Realms (`443045` — `todq`, `stormgiants`, `Phandalin`, `out-of-the-abyss`):**
   ```bash
-  /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
+  CAMPAIGNS_PUBLIC_DIR=/home/antigravity/campaigns-public \
+    /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
     --campaign-id 443045 \
     --campaigns todq,stormgiants,Phandalin,out-of-the-abyss \
     --config /home/antigravity/kostadis/campaigns/kanka/kanka-world.yaml
   ```
 - **Temple of Elemental Evil (`443487` — `toee`):**
   ```bash
-  /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
+  CAMPAIGNS_PUBLIC_DIR=/home/antigravity/campaigns-public \
+    /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
     --campaign-id 443487 \
     --campaigns toee \
     --config /home/antigravity/kostadis/campaigns/kanka/kanka-toee.yaml
   ```
 - **Hillsfar (`443499` — `Hillsfar`):**
   ```bash
-  /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
+  CAMPAIGNS_PUBLIC_DIR=/home/antigravity/campaigns-public \
+    /home/antigravity/kostadis/CampaignGenerator/kanka/sync-to-kanka.py \
     --campaign-id 443499 \
     --campaigns Hillsfar \
     --config /home/antigravity/kostadis/campaigns/kanka/kanka-hillsfar.yaml
@@ -101,7 +105,27 @@ Run only the worlds whose campaigns had changes in Step 1 (or all three if unsur
 
 If any campaign's `player_calendar.json` or `docs/arcs/calendar.md` changed, also run `CampaignGenerator/kanka/sync-calendar-to-kanka.py` for that Kanka world. *(Never send a partial `PATCH` to Kanka `/calendars/{id}` — always let `sync-calendar-to-kanka.py` send the full month/weekday/leap-year payload.)*
 
-### 4. Commit, PR, and merge `campaigns-public`
+### 4. Build and deploy Player Dashboard (`https://adventures.kostadis.com`)
+
+Publishes player-safe summaries, quest logs, comic strips (`*comic*.png`), player maps (excluding `*_gm.*` and any map listed in `exclude_maps` or `<campaign>/notes/handouts/dashboard.yaml`), NPC sidekicks, treasure ledgers (`docs/treasure/ledger.json`), and interactive calendars (`player_calendar.html`):
+
+```bash
+rm -rf /tmp/player-dashboard-dist
+/home/antigravity/kostadis/CampaignGenerator/player-dashboard/build-dashboard.py \
+  --campaigns-repo /home/antigravity/kostadis/campaigns \
+  --public-repo /home/antigravity/campaigns-public \
+  --out /tmp/player-dashboard-dist
+
+/home/antigravity/kostadis/CampaignGenerator/player-dashboard/deploy-hostgator.py \
+  --dist /tmp/player-dashboard-dist \
+  --host adventures.kostadis.com \
+  --protocol ftps \
+  --remote-dir /
+```
+
+> **Spoiler guardrail:** Before deploying, confirm no newly added `notes/location_maps/*player*.png` is unreleased to players; hold back unreleased maps via `<campaign>/notes/handouts/dashboard.yaml` (`exclude_maps: [...]`) or `CAMPAIGN_META[slug]["exclude_maps"]` in `build-dashboard.py`.
+
+### 5. Commit, PR, and merge `campaigns-public`
 
 Follow the feature-branch → PR → merge workflow (never push directly to `main`):
 
@@ -118,11 +142,11 @@ git checkout main && git pull origin main
 
 > **Portrait URL safety:** Never delete the `worldanvil/interconnected-realms` branch in `campaigns-public` while World Anvil portrait URLs reference it.
 
-### 5. Report concisely
+### 6. Report concisely
 
 Summarize:
 - New/updated chapters and NPCs mirrored to `campaigns-public` (with PR link).
-- What was created/updated in World Anvil and each touched Kanka world.
+- What was created/updated in World Anvil, each touched Kanka world, and `https://adventures.kostadis.com`.
 - Any newly added NPCs that still need portraits (if applicable).
 
 ## What this skill is NOT for
