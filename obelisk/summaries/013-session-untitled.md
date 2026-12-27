@@ -317,7 +317,7 @@ Zenvon’s ranged weapon during the inn battle. From hiding, he shot Nosk for 14
 
 Goblin shortbows also wounded Maela twice, dealing 5 damage on each successful hit.
 
-### Morning Star
+### Morningstar
 The heavy, spiked weapon used by the bugbear that vaulted the bar. Its successful strike dealt Pip 12 damage, bringing his accumulated injuries to 19 damage.
 
 ### Veyra's Notebook

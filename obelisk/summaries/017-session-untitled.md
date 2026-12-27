@@ -76,7 +76,7 @@ Finally, Gundren drafted the mining contract with Sildar and Toblen as witnesses
 - Wave Echo Cave is now placed on the party’s map, fairly close to Phandalin. Its previous absence reflected the party’s lack of knowledge of its location.
 - The Black Spider is confirmed absent from Cragmaw Castle; Wave Echo Cave becomes the party’s suspected next place to look.
 - The DM presents three options: return to Phandalin, head directly to the cave, or investigate the outstanding Thundertree treasure lead.
-- Reviewing the quest log connects that treasure lead to Daran, whom the party found at Tresendar Manor.
+- Reviewing the quest log connects that treasure lead to Mirna Dendrar, whom the party found at Tresendar Manor.
 - The party chooses to return to Phandalin with Gundren.
 
 ### Departure from Cragmaw Castle
