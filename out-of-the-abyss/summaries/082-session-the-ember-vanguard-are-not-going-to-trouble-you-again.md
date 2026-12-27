@@ -46,7 +46,7 @@ Yantha reckoned they had a few hours before Ghuldur arrived with his troops. The
 
 The factions of Mantol-Derith had been building toward a confrontation for some time. The Zhentarim maintained the fragile peace through their control of trade, transporting goods through the Black Network and collecting a profit from every transaction. Beneath that profitable arrangement lay considerable mutual hatred. The adventurers had just supplied the excuse several factions had been waiting for.
 
-Rainaldus advised them that, among the drow, only the faction's leader needed to survive. For Daz, the stakes were even more personal. Rainaldus speculated that House Baenre might have been responsible for the destruction of the historical house from which Daz was descended. If Daz was indeed who he believed himself to be, his continued existence could pose a considerable danger to House Baenre. Whoever was protecting him remained unidentified.
+Rainaldus advised them that, among the drow, only the faction's leader needed to survive. For Daz, the stakes were even more personal. Out of character at the end of the session, the GM reminded Mike that House Baenre was the house he had been told may have been behind the elimination of his kin, and that if Daz was indeed who he believed himself to be, his continued existence could pose a considerable danger to House Baenre. Whoever was protecting him remained unidentified.
 
 Daz's earlier discomfort with the impending assault gave way to a much simpler response. "Alright, let's go get them."
 
@@ -214,7 +214,7 @@ The road to the drow quarter of Mantol-Derith had become a rescue mission, a des
 - The network is largely indifferent to the nature of the merchandise. Ordinary foodstuffs and torture devices are equally welcome.
 - Daz compares the entire arrangement to a pressure cooker. The GM confirms the assessment.
 - The party settles on visiting the drow next, with Flink's rescue and the prevention of the impending assault as immediate priorities.
-- Rainaldus wonders whether House Baenre had a hand in the fall of House DeVir. Daz suspects he descends from that house. Who else survived is unknown.
+- Out of character, the GM reminds Mike that House Baenre is the house he was told may have been behind eliminating possibly all of Daz’s kin except for him. Who else survived is unknown. (The destroyed house is not named at the table.)
 - If Daz is who he believes himself to be, his survival could threaten House Baenre and potentially turn other drow against them. The identity of whoever has been protecting him remains unknown.
 - Daz expresses an interest in letting the impending conflict work against House Baenre. His response to the reminder of their possible involvement is immediate. "Alright, let's go get them."
 - The GM awards Thorin an inspiration point for his roleplaying and the unexpected direction his improvised deception took the session.
@@ -291,7 +291,7 @@ He is initially bewildered by the adventurers' strategy and asks Thorin to expla
 
 Rainaldus has made clear that Ghuldur's death would collapse the existing peace arrangements. Among the drow, only their faction leader needs to survive, although he makes a personal exception for Daz.
 
-Rainaldus suspects House Baenre may have played a part in House DeVir’s destruction. Daz's continued existence could pose a serious threat to them if his understanding of his own identity proves correct.
+Rainaldus warned that only the drow faction's leader needs to survive for the negotiations. *(The end-of-session reminder about House Baenre was spoken out of character by the GM, not by Rainaldus.)*
 
 ### Octavia
 
@@ -633,7 +633,7 @@ The party still needs to escort Yantha safely back to the deep gnomes, rescue Fl
 
 The repeated movement of shadows toward the Zhentarim pavilion remains unexplained. Octavia has stolen a duergar gemstone, which Gyrgum has recorded in his ledger. The party has yet to investigate either the Zhentarim or drow headquarters.
 
-Rainaldus’s theory about House Baenre’s role in the fall of House DeVir, possibly Daz’s ancestral house, gives the upcoming encounter a deeply personal dimension. Daz's survival may threaten the ruling house of Menzoberranzan, and the identity of whoever has been protecting him remains unknown.
+The GM’s out-of-character reminder about House Baenre’s possible role in the elimination of Daz’s kin gives the upcoming encounter a deeply personal dimension. Daz's survival may threaten the ruling house of Menzoberranzan, and the identity of whoever has been protecting him remains unknown. (The destroyed house was not named at the table.)
 
 The broader peace negotiations remain unresolved. The party intends to head to the drow next.
 
